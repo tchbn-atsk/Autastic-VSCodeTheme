@@ -1,0 +1,21 @@
+{
+  "name": "atsk-theme",
+  "displayName": "atsk-theme",
+  "description": "new theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.145.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "atsk-theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atsk-theme-color-theme.json"
+      }
+    ]
+  }
+}
