@@ -3,6 +3,18 @@
   "displayName": "atsk-theme",
   "description": "new theme",
   "version": "0.0.1",
+
+  "publisher": "tchbn-atsk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tchbn-atsk/Autastic-VSCodeTheme"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "minimalistic",
+    "tchbn-atsk"
+  ],
   "engines": {
     "vscode": "^1.145.0"
   },
@@ -19,3 +31,4 @@
     ]
   }
 }
+  
