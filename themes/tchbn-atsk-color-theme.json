@@ -1,5 +1,5 @@
 {
-	"name": "autastic",
+	"name": "autastic",	// EDITOR things
 	"type": "dark",
 	"colors": {
 
@@ -667,36 +667,74 @@
 		"peekViewEditorStickyScroll.background": 		"#000000",		// PeekViewEdi, BG,	_________,
 		"peekViewEditorStickyScrollGutter.background": 	"#000000",		// PeekViewEdi, BG,	_________,
 
+		// ===========================
+		// MINIMAP -------------------
+		// ===========================
 
-		// GIT COLORS					... (/)
+		"minimap.background":					"#99999900",
+		"minimap.foregroundOpacity":			"#000000ff",
+		"minimap.findMatchHighlight":			"#ffffff",		//find
+		"minimap.selectionHighlight":			"#aea79f7f",	//selection
+		// "minimap.errorHighlight":			"#ff00ff",		 // error
+		// "minimap.warningHighlight":			"#00ff00",		 // warning
 
-		// "gitDecoration.addedResourceForeground": "#ff0000",
-		// "gitDecoration.modifiedResourceForeground": "#ff0000",
-		// "gitDecoration.deletedResourceForeground": "#ff0000",
-		// "gitDecoration.renamedResourceForeground": "#ff0000",
-		// "gitDecoration.stageModifiedResourceForeground": "#ff0000",
-		// "gitDecoration.stageDeletedResourceForeground": "#ff0000",
-		// "gitDecoration.untrackedResourceForeground": "#ff0000",
-		// "gitDecoration.ignoredResourceForeground": "#ff0000",
-		// "gitDecoration.conflictingResourceForeground": "#ff0000",
-		// "gitDecoration.submoduleResourceForeground": "#ff0000",
-		// "git.blame.editorDecorationForeground": "#ff0000",
+		"minimapSlider.background":				"#2f2f2f7f",
+		"minimapSlider.hoverBackground":		"#2f2f2f7f",
+		"minimapSlider.activeBackground":		"#2f2f2f7f",
+
+		// "minimapGutter.addedBackground":		"#ff00ff",	// git
+		// "minimapGutter.modifiedBackground":	"#00ff00",	// git
+		// "minimapGutter.deletedBackground":	"#00ff00",	// git
+
+		// ===========================
+		// DEBUG + DEBUG ICONS -------
+		// ===========================
+
+		"debugToolBar.background":			"#1f1f1f",
+        "debugView.valueChangedHighlight":	"#4a7bb5",
+        "debugTokenExpression.name":		"#cf9363",
+        "debugTokenExpression.value":		"#4bbd9b",
+        "debugTokenExpression.string":		"#4bbd9b",
+        "debugTokenExpression.boolean":		"#4bbd9b",
+        "debugTokenExpression.number":		"#4bbd9b",
+
+        // "debugIcon.breakpointForeground":				"#00ff00",
+        "debugIcon.breakpointDisabledForeground":			"#2f2f2f",
+        "debugIcon.breakpointUnverifiedForeground":			"#2f2f2f",
+        "debugIcon.breakpointCurrentStackframeForeground":	"#ffffff",
 		
+        "debugIcon.startForeground":						"#ffffff",
+        "debugIcon.pauseForeground":						"#ffffff",
+        "debugIcon.stopForeground":							"#ffffff",
+        "debugIcon.disconnectForeground":					"#ffffff",
+        "debugIcon.restartForeground":						"#ffffff",
+        "debugIcon.stepOverForeground":						"#ffffff",
+        "debugIcon.stepIntoForeground":						"#ffffff",
+        "debugIcon.stepOutForeground":						"#ffffff",
+        "debugIcon.continueForeground":						"#ffffff",
+        "debugIcon.stepBackForeground":						"#ffffff",
+		
+        "debugConsole.infoForeground":						"#4a7bb5",
+		// "debugConsole.warningForeground":				"#00ff00",		// warning,
+        // "debugConsole.errorForeground":					"#00ff00",		// error
 
-		// MINIMAP						...
-		// DEBUG ICONS COLORS			...
-		// SNIPPETS COLORS				... 
+
+		
+		
+		
+		// GIT COLORS					... (/)
 		// MERGE CONFLICTS COLORS		... (/)
 		// DIFF EDITOR COLORS			... (/)
 		// SOURCE CONTROL GRAPH COLORS	... (/)
+		
+		// SNIPPETS COLORS				... 
+		
 		// CHAT COLORS					... (X)
 		// AGENT SESSIONS COLORS		... (X)
 		// INLINE CHAT COLORS			... (X)
 		// PANEL CHAT COLORS			... (X)
 		// INTEGRATED TERMINAL			... (X)
-		// DEGUB COLORS					... (X)
-		"debugToolBar.background": "#1f1f1f",
-
+	
 		// TESTING COLORS				... (X)
 		// NOTEBOOK COLORS				... (X)
 		// CHART COLORS					... (X)
@@ -706,204 +744,9 @@
 		// SIMPLE FIND WIDGET COLORS	... (X)
 		// GAUGE						... (X)
 		// MARKDOWN						... (X)
-		// WINDOW BORDER 				... (X) custom
 
 
-
-		
-		// "modernEditorTab.activeActionBackground": "#ff0000",		// ?
-		// "modernEditorTab.inactiveBackground": "#ff0000",			// ?
-		// "modernEditorTab.hoverBackground": "#ff0000",			// ?
-		// "modernEditorTab.activeHoverBackground": "#ff0000",		// ?
-		// "modernEditorTab.selectedActionBackground": "#ff0000",	// ?
-
-
-		// "textCodeBlock.background": "#00FF00",	// ?
-		// "textPreformat.border": "#ff00ff"		// ?
-		// "textSeparator.foreground": "#00ff00",	// ?
-
-		// "extensionBadge.remoteForeground": "#00ff00",
-        // "extensionBadge.remoteBackground": "#00ff00",
-        // "extensionIcon.privateForeground": "#00ff00",
-        // "mcpIcon.starForeground": "#00ff00",
-
-
-		// "editorActionList.background":		"#ff0000",	// ?
-		// "editorActionList.foreground":		"#ff0000",	// ?
-		// "editorActionList.focusForeground":	"#ff0000",	// ?
-		// "editorActionList.focusBackground":	"#ff0000",	// ?
-
-
-		// "checkbox.selectBackground":	"#ff0000", // ?
-		// "checkbox.selectBorder":		"#ff0000", // ?
-
-		// "radio.activeForeground": "#ff0000",
-		// "radio.activeBackground": "#ff0000",
-		// "radio.activeBorder": "#ff0000",
-		// "radio.inactiveForeground": "#ff0000",
-		// "radio.inactiveBackground": "#ff0000",
-		// "radio.inactiveBorder": "#ff0000",
-		// "radio.inactiveHoverBackground": "#ff0000",
-
-
-		// "inputValidation.errorBackground": "#ff0000",
-		// "inputValidation.errorForeground": "#ff0000",
-		// "inputValidation.errorBorder": "#ff0000",
-		// "inputValidation.infoBackground": "#ff0000",
-		// "inputValidation.infoForeground": "#ff0000",
-		// "inputValidation.infoBorder": "#ff0000",
-		// "inputValidation.warningBackground": "#ff0000",
-		// "inputValidation.warningForeground": "#ff0000",
-		// "inputValidation.warningBorder": "#ff0000",
-
-
-		// "list.focusHighlightForeground":	"#f0f0f0", // ?
-		// "list.highlightForeground":		"#ff0000", // ?
-		
-		// "list.invalidItemForeground":		"default", // ?
-		// "list.errorForeground":				"default", // ?
-		// "list.warningForeground":			"default", // ?
-		// "listFilterWidget.background":		"#00ff00", // ?
-		// "listFilterWidget.outline":			"#00ff00", // ?
-		// "listFilterWidget.noMatchesOutline":	"#00ff00", // ?
-		// "listFilterWidget.shadow":			"#00ff00", // ?
-		
-		// "list.filterMatchBackground":		"#00ff00", // ?
-		// "list.filterMatchBorder":			"#00ff00", // ?
-		// "list.deemphasizedForeground":		"#00ff00", // ?
-		// "list.dropBetweenBackground":		"#00ff00", // ?
-
-
-		// "activityWarningBadge.foreground": "#ff0000",
-		// "activityWarningBadge.background": "#ff0000",
-		// "activityErrorBadge.foreground": "#ff0000",
-		// "activityErrorBadge.background": "#ff0000",
-
-		// "modernActivityBarItem.activeBackground": "#00ff00",  // BG, ACTIVE _____ ITEM (doesn't work)
-		
-		// "activityBar.foreground": "#ffffff", // (overwritten by 'modernActivityBar')
-		// "activityBar.background": "#ff0000", // (overwritten by 'modernActivityBar')
-
-		// "activityBarTop.background":			"#000000",	// BG (doesn't work))
-		// "activityBar.border":			"#ff0000",	// (doesn't work)
-		// "activityBar.activeBorder":		"#ff0000",	// (doesn't work)
-		// "activityBar.activeFocusBorder":	"#ff0000",	// (doesn't work)
-		// "activityBarTop.activeBackground":		"#99999900",	// (doesn't work)
-		// "activityBarTop.activeBorder": "#ff0000",	// (doesn't work)
-
-
-		// "sideBar.border": "#00ff00", // (doesn't work)
-		// "sideBarSectionHeader.background": "#ff00ff", // (doesn't work)
-		// "sideBarActivityBarTop.border": "#FF00FF", // ?
-
-
-		// "profileBadge.background": "#ff0000", // ?
-    	// "profileBadge.foreground": "#ff0000", // ?
-
-
-				// "tab.lastPinnedBorder":				"#ff0000",	// (doesn't work)
-		// "tab.selectedBorderTop":				"#ff00ff",	// (doesn't work)
-
-		// "tab.activeBorderTop":				"#ff0000",	// ?
-		// "tab.unfocusedActiveBorderTop":		"#ff0000",	// ?
-		
-		// "tab.activeBackground":				"#ff0000",	// (doesn't work)
-		// "tab.inactiveBackground":			"#ff0000",	// (doesn't work)
-		// "tab.unfocusedActiveBackground":		"#ff0000",	// (doesn't work)
-		// "tab.unfocusedInactiveBackground":	"#ff0000",	// (doesn't work)
-		// "tab.unfocusedActiveForeground":		"#ff0000",	// (doesn't work)
-		// "tab.unfocusedInactiveForeground":	"#ff0000",	// (doesn't work)
-		// "tab.hoverBackground":				"#ff0000",	// (doesn't work)
-		// "tab.unfocusedHoverBackground":		"#ff0000",	// (doesn't work)
-		// "tab.hoverForeground":				"#ff0000",	// (doesn't work)
-		// "tab.unfocusedHoverForeground":		"#ff0000",	// (doesn't work)
-		
-		// "tab.activeModifiedBorder":				"#ff0000",	// (doesn't work)
-		// "tab.inactiveModifiedBorder":			"#ff0000",	// (doesn't work)
-		// "tab.unfocusedActiveModifiedBorder":		"#ff0000",	// (doesn't work)
-		// "tab.unfocusedInactiveModifiedBorder":	"#ff0000",	// (doesn't work)
-
-		// "editorPane.background":					"#ff0000",	// (doesn't work)
-
-		// "editorGroupHeader.tabsBorder":			"#2f2f2f",		// BR (around tab) (doesn't work?)
-		// "editorGroupHeader.noTabsBackground":	"#ff0000",	// ?
-		// "editorGroup.focusedEmptyBorder":		"#ff0000",	// ?
-
-		// "tab.activeForeground":			"#aea79f",	// FG (not active - auto darker) <--
-
-		// "tab.selectedBackground": "#e95420",	// BG (selected tabs) (doesn't work)
-		// "tab.selectedForeground": "#ffffff",	// FG (selected tabs) (doesn't work)
-
-
-		// "panelSectionHeader.background":	"#00ff00", // ?
-        // "panelSectionHeader.border":		"#00ff00", // ?
-		
-        // "panelTitle.activeForeground":	"#00ff00", // ?
-        // "panelTitle.activeBorder":		"#00ff00", // ?
-
-
-		// // Wskaźnik Remote (lewy dolny róg: WSL, SSH, Dev Containers)
-        // "statusBarItem.remoteBackground": "#00ffff",
-        // "statusBarItem.remoteForeground": "#00ffff",
-        // "statusBarItem.remoteHoverBackground": "#00ffff",
-        // "statusBarItem.remoteHoverForeground": "#00ffff",
-
-        // // Błędy i ostrzeżenia na pasku stanu (overwritten somehow, no effect)
-        // "statusBarItem.errorBackground": "#C7162B",
-        // "statusBarItem.errorForeground": "#ffffff",
-        // "statusBarItem.errorHoverBackground": "#ffffff",
-        // "statusBarItem.errorHoverForeground": "#C7162B",
-
-        // "statusBarItem.warningBackground": "#EFB328",
-        // "statusBarItem.warningForeground": "#000000",
-        // "statusBarItem.warningHoverBackground": "#ffffff",
-        // "statusBarItem.warningHoverForeground": "#000000",
-		
-        // // Tryb offline (overwritten somehow, no effect)
-        // "statusBarItem.offlineBackground": "#ff0000",
-        // "statusBarItem.offlineForeground": "#7f7f7f",
-        // "statusBarItem.offlineHoverBackground": "#ffffff",
-        // "statusBarItem.offlineHoverForeground": "#000000",
-
-        // "statusBar.border":			"#ff0000", // (doesn't work)
-        // "statusBar.noFolderBorder":	"#ff0000", // (doesn't work)
-        // "statusBar.debuggingBorder":	"#00ff00", // (doesn't work)
-
-
-		// "titleBar.border": "#00ff00", // (doesn't work)
-
-
-		// "menu.selectionBackground":	"#00ff00",	// (overwritten)
-        // "menu.selectionForeground":	"#00ff00",	// (overwritten)
-        // "menu.selectionBorder":		"#00ff00",	// (overwritten)
-
-
-		// "commandCenter.background":			"#ff0000",	// (overwritten / doesn't work)
-        // "commandCenter.activeBackground":	"#ff0000",	// (doesn't work)
-        // "commandCenter.activeBorder":		"#ff0000",	// (doesn't work)
-        // "commandCenter.inactiveBorder":		"#1f1f1f",	// (doesn't work)
-        // "commandCenter.inactiveForeground":	"#ff0000",	// (doesn't work)
-        // "commandCenter.debuggingBackground":	"#ff0000",	// (doesn't work)
-
-
-		// "notificationToast.border":	"#00ff00",
-        // "notificationsErrorIcon.foreground":		"#C7162B",
-        // "notificationsWarningIcon.foreground":	"#EFB328",
-        // "notificationsInfoIcon.foreground":		"#19B6EE",
-
-
-		// "quickInputTitle.background":	"#ff0000",	// ?
-        // "pickerGroup.foreground":		"#ff0000",	// ?
-
-
-		// "walkThrough.embeddedEditorBackground": "#ff0000", // ?
-
-
-		// "settings.headerBorder":			"#ff00ff",	// (doesn't work)
-        // "settings.dropdownListBorder":	"#00ff00",	// (doesn't work)
-
-
-
+		// WINDOW BORDER 				... (X) CUSTOM
 	},
 
     // GRAY     "#2f2f2f"
@@ -1468,3 +1311,223 @@
 		}
 	]
 }
+
+// "modernEditorTab.activeActionBackground": "#ff0000",		// ?
+// "modernEditorTab.inactiveBackground": "#ff0000",			// ?
+// "modernEditorTab.hoverBackground": "#ff0000",			// ?
+// "modernEditorTab.activeHoverBackground": "#ff0000",		// ?
+// "modernEditorTab.selectedActionBackground": "#ff0000",	// ?
+
+
+// "textCodeBlock.background": "#00FF00",	// ?
+// "textPreformat.border": "#ff00ff"		// ?
+// "textSeparator.foreground": "#00ff00",	// ?
+
+// "extensionBadge.remoteForeground": "#00ff00",
+// "extensionBadge.remoteBackground": "#00ff00",
+// "extensionIcon.privateForeground": "#00ff00",
+// "mcpIcon.starForeground": "#00ff00",
+
+
+// "editorActionList.background":		"#ff0000",	// ?
+// "editorActionList.foreground":		"#ff0000",	// ?
+// "editorActionList.focusForeground":	"#ff0000",	// ?
+// "editorActionList.focusBackground":	"#ff0000",	// ?
+
+
+// "checkbox.selectBackground":	"#ff0000", // ?
+// "checkbox.selectBorder":		"#ff0000", // ?
+
+// "radio.activeForeground": "#ff0000",
+// "radio.activeBackground": "#ff0000",
+// "radio.activeBorder": "#ff0000",
+// "radio.inactiveForeground": "#ff0000",
+// "radio.inactiveBackground": "#ff0000",
+// "radio.inactiveBorder": "#ff0000",
+// "radio.inactiveHoverBackground": "#ff0000",
+
+
+// "inputValidation.errorBackground": "#ff0000",
+// "inputValidation.errorForeground": "#ff0000",
+// "inputValidation.errorBorder": "#ff0000",
+// "inputValidation.infoBackground": "#ff0000",
+// "inputValidation.infoForeground": "#ff0000",
+// "inputValidation.infoBorder": "#ff0000",
+// "inputValidation.warningBackground": "#ff0000",
+// "inputValidation.warningForeground": "#ff0000",
+// "inputValidation.warningBorder": "#ff0000",
+
+
+// "list.focusHighlightForeground":	"#f0f0f0", // ?
+// "list.highlightForeground":		"#ff0000", // ?
+
+// "list.invalidItemForeground":		"default", // ?
+// "list.errorForeground":				"default", // ?
+// "list.warningForeground":			"default", // ?
+// "listFilterWidget.background":		"#00ff00", // ?
+// "listFilterWidget.outline":			"#00ff00", // ?
+// "listFilterWidget.noMatchesOutline":	"#00ff00", // ?
+// "listFilterWidget.shadow":			"#00ff00", // ?
+
+// "list.filterMatchBackground":		"#00ff00", // ?
+// "list.filterMatchBorder":			"#00ff00", // ?
+// "list.deemphasizedForeground":		"#00ff00", // ?
+// "list.dropBetweenBackground":		"#00ff00", // ?
+
+
+// "activityWarningBadge.foreground": "#ff0000",
+// "activityWarningBadge.background": "#ff0000",
+// "activityErrorBadge.foreground": "#ff0000",
+// "activityErrorBadge.background": "#ff0000",
+
+// "modernActivityBarItem.activeBackground": "#00ff00",  // BG, ACTIVE _____ ITEM (doesn't work)
+
+// "activityBar.foreground": "#ffffff", // (overwritten by 'modernActivityBar')
+// "activityBar.background": "#ff0000", // (overwritten by 'modernActivityBar')
+
+// "activityBarTop.background":			"#000000",	// BG (doesn't work))
+// "activityBar.border":			"#ff0000",	// (doesn't work)
+// "activityBar.activeBorder":		"#ff0000",	// (doesn't work)
+// "activityBar.activeFocusBorder":	"#ff0000",	// (doesn't work)
+// "activityBarTop.activeBackground":		"#99999900",	// (doesn't work)
+// "activityBarTop.activeBorder": "#ff0000",	// (doesn't work)
+
+
+// "sideBar.border": "#00ff00", // (doesn't work)
+// "sideBarSectionHeader.background": "#ff00ff", // (doesn't work)
+// "sideBarActivityBarTop.border": "#FF00FF", // ?
+
+
+// "profileBadge.background": "#ff0000", // ?
+// "profileBadge.foreground": "#ff0000", // ?
+
+
+		// "tab.lastPinnedBorder":				"#ff0000",	// (doesn't work)
+// "tab.selectedBorderTop":				"#ff00ff",	// (doesn't work)
+
+// "tab.activeBorderTop":				"#ff0000",	// ?
+// "tab.unfocusedActiveBorderTop":		"#ff0000",	// ?
+
+// "tab.activeBackground":				"#ff0000",	// (doesn't work)
+// "tab.inactiveBackground":			"#ff0000",	// (doesn't work)
+// "tab.unfocusedActiveBackground":		"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveBackground":	"#ff0000",	// (doesn't work)
+// "tab.unfocusedActiveForeground":		"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveForeground":	"#ff0000",	// (doesn't work)
+// "tab.hoverBackground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedHoverBackground":		"#ff0000",	// (doesn't work)
+// "tab.hoverForeground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedHoverForeground":		"#ff0000",	// (doesn't work)
+
+// "tab.activeModifiedBorder":				"#ff0000",	// (doesn't work)
+// "tab.inactiveModifiedBorder":			"#ff0000",	// (doesn't work)
+// "tab.unfocusedActiveModifiedBorder":		"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveModifiedBorder":	"#ff0000",	// (doesn't work)
+
+// "editorPane.background":					"#ff0000",	// (doesn't work)
+
+// "editorGroupHeader.tabsBorder":			"#2f2f2f",		// BR (around tab) (doesn't work?)
+// "editorGroupHeader.noTabsBackground":	"#ff0000",	// ?
+// "editorGroup.focusedEmptyBorder":		"#ff0000",	// ?
+
+// "tab.activeForeground":			"#aea79f",	// FG (not active - auto darker) <--
+
+// "tab.selectedBackground": "#e95420",	// BG (selected tabs) (doesn't work)
+// "tab.selectedForeground": "#ffffff",	// FG (selected tabs) (doesn't work)
+
+
+// "panelSectionHeader.background":	"#00ff00", // ?
+// "panelSectionHeader.border":		"#00ff00", // ?
+
+// "panelTitle.activeForeground":	"#00ff00", // ?
+// "panelTitle.activeBorder":		"#00ff00", // ?
+
+
+// // Wskaźnik Remote (lewy dolny róg: WSL, SSH, Dev Containers)
+// "statusBarItem.remoteBackground": "#00ffff",
+// "statusBarItem.remoteForeground": "#00ffff",
+// "statusBarItem.remoteHoverBackground": "#00ffff",
+// "statusBarItem.remoteHoverForeground": "#00ffff",
+
+// // Błędy i ostrzeżenia na pasku stanu (overwritten somehow, no effect)
+// "statusBarItem.errorBackground": "#C7162B",
+// "statusBarItem.errorForeground": "#ffffff",
+// "statusBarItem.errorHoverBackground": "#ffffff",
+// "statusBarItem.errorHoverForeground": "#C7162B",
+
+// "statusBarItem.warningBackground": "#EFB328",
+// "statusBarItem.warningForeground": "#000000",
+// "statusBarItem.warningHoverBackground": "#ffffff",
+// "statusBarItem.warningHoverForeground": "#000000",
+
+// // Tryb offline (overwritten somehow, no effect)
+// "statusBarItem.offlineBackground": "#ff0000",
+// "statusBarItem.offlineForeground": "#7f7f7f",
+// "statusBarItem.offlineHoverBackground": "#ffffff",
+// "statusBarItem.offlineHoverForeground": "#000000",
+
+// "statusBar.border":			"#ff0000", // (doesn't work)
+// "statusBar.noFolderBorder":	"#ff0000", // (doesn't work)
+// "statusBar.debuggingBorder":	"#00ff00", // (doesn't work)
+
+
+// "titleBar.border": "#00ff00", // (doesn't work)
+
+
+// "menu.selectionBackground":	"#00ff00",	// (overwritten)
+// "menu.selectionForeground":	"#00ff00",	// (overwritten)
+// "menu.selectionBorder":		"#00ff00",	// (overwritten)
+
+
+// "commandCenter.background":			"#ff0000",	// (overwritten / doesn't work)
+// "commandCenter.activeBackground":	"#ff0000",	// (doesn't work)
+// "commandCenter.activeBorder":		"#ff0000",	// (doesn't work)
+// "commandCenter.inactiveBorder":		"#1f1f1f",	// (doesn't work)
+// "commandCenter.inactiveForeground":	"#ff0000",	// (doesn't work)
+// "commandCenter.debuggingBackground":	"#ff0000",	// (doesn't work)
+
+
+// "notificationToast.border":	"#00ff00",
+// "notificationsErrorIcon.foreground":		"#C7162B",
+// "notificationsWarningIcon.foreground":	"#EFB328",
+// "notificationsInfoIcon.foreground":		"#19B6EE",
+
+
+// "quickInputTitle.background":	"#ff0000",	// ?
+// "pickerGroup.foreground":		"#ff0000",	// ?
+
+
+// "walkThrough.embeddedEditorBackground": "#ff0000", // ?
+
+
+// "settings.headerBorder":			"#ff00ff",	// (doesn't work)
+// "settings.dropdownListBorder":	"#00ff00",	// (doesn't work)
+
+
+
+
+
+// "minimap.selectionOccurrenceHighlight": "#ff00ff",
+// "minimap.infoHighlight": "#ff00ff", // ???
+// "minimap.chatEditHighlight": "#00ff00", // ???
+
+// "editorMinimap.inlineChatInserted": "#00ff00", // ???
+
+
+// "debugToolBar.border": "#00ff00",
+// "editor.stackFrameHighlightBackground": "#e5e2b13f",
+// "editor.focusedStackFrameHighlightBackground": "#00ff00",
+// "editor.inlineValuesForeground": "#00ff00",
+// "editor.inlineValuesBackground": "#00ff00",
+// "debugView.exceptionLabelForeground": "#00ff00",
+// "debugView.exceptionLabelBackground": "#00ff00",
+// "debugView.stateLabelForeground": "#00ff00",
+// "debugView.stateLabelBackground": "#00ff00",
+// "debugTokenExpression.error": "#00ff00",
+// "debugTokenExpression.type": "#00ff00",
+
+
+// "debugIcon.breakpointStackframeForeground": "#00ff00", // ???
+
+// "debugConsole.sourceForeground": "#00ff00", // ???
+// "debugConsoleInputIcon.foreground": "#00ff00" // ???
