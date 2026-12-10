@@ -1,2 +1,2 @@
-# Autastic-VSCodeTheme
+# [Au]tastic
 -

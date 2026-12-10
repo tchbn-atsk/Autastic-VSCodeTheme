@@ -1,8 +1,8 @@
 {
-  "name": "atsk-theme",
-  "displayName": "atsk-theme",
-  "description": "new theme",
-  "version": "0.0.2",
+  "name": "autastic",
+  "displayName": "[Au]tastic",
+  "description": "new minimalistic theme",
+  "version": "0.1.0",
 
   "publisher": "tchbn-atsk",
   "repository": {
@@ -24,9 +24,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "atsk-theme",
+        "label": "[Au]tastic",
         "uiTheme": "vs-dark",
-        "path": "./themes/atsk-theme-color-theme.json"
+        "path": "./themes/tchbn-atsk-color-theme.json"
       }
     ]
   }
