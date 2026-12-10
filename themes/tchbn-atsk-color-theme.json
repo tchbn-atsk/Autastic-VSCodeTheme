@@ -1,6 +1,4 @@
 {
-	//<< (???)
-
 	"name": "autastic",
 	"type": "dark",
 	"colors": {
@@ -8,7 +6,7 @@
 		// ===========================
 		// BASE COLORS + MODERN UI + ACTION + BADGE + PROGRESS BAR + SCROLLBAR CONTROL + PROFILES + Badges
 		// ===========================
-
+		
 		"focusBorder":									"#99999900",	// ___________,	BR,	_________,	-"focus"
 		"foreground":									"#ffffff",		// ___________,	FG	_________,	
 		"disabledForeground":							"#4f4f4f",		// ___________,	FG,	_________,	-"disabled"
@@ -175,7 +173,7 @@
 		"editorGroup.border":							"#aea79f",		// EditorGroup,	BR,	____[2nd],	-"editor split"
 		"editorGroup.dropBackground":					"#e95420bf",	// EditorGroup,	BG,	_[accent],	-"drop"
 		"editorGroupHeader.tabsBackground":				"#000000",		// EditorGroup,	BG,	_________,	-"header; tabs"
-		"editorGroupHeader.border":						"#2f2f2f",		// EditorGroup,	BR,	_________,	-"header; top of editor"
+		"editorGroupHeader.border":						"#aea79f",		// EditorGroup,	BR,	____[2nd],	-"header; top of editor"
 		"editorGroup.emptyBackground":					"#000000",		// EditorGroup,	BG,	_________,	-"no tabs open"
 
 		"modernTab.activeBackground":					"#000000",		// Tab________,	BG,	_________,	-"active"
@@ -187,7 +185,7 @@
 		"modernEditorTab.activeHoverActionBackground":	"#e95420", 	// EditorTab__,	BG, _[accent],	-"active, hover, X"
 		"modernEditorTab.hoverForeground":				"#ffffff",		// EditorTab__,	FG, _________,	-"active, hover"
 		"modernEditorTab.hoverActionBackground":		"#e95420",		// EditorTab__,	BG, _[accent],	-"active, hover, X"
-		"tab.activeBorder":								"#373737", 	// Tab________,	BR,	____[3rd],	-"active"
+		"tab.activeBorder":								"#000000", 	// Tab________,	BR,	____[3rd],	-"active"
 		"tab.unfocusedActiveBorder":					"#aea79f",		// Tab________,	BR,	____[2nd],	-"active unfocused"
 		"tab.inactiveForeground":						"#7f7f7f", 	// Tab________,	FG,	_________,	-"inactive"
 		"tab.dragAndDropBorder":						"#ffffff",		// Tab________,	BR,	_________,	-"drop"
@@ -934,7 +932,7 @@
 				"variable",
 				"variable.other",				// normal variables
 				"variable.other.property",		// properties and class variables
-				"variable.other.enummember",	// enum variables
+				"variable.other.enummember"	// enum variables
 			],
 			"settings": {
 				"foreground": "#ffffff"
@@ -943,6 +941,8 @@
 		{
 		"name": "ROOT",
 		"scope": [
+				"punctuation.section",
+				"punctuation.definition",
 				"punctuation.definition.directive",	// #include, #define
 				"keyword.control.directive",		// # in #include
 
@@ -960,15 +960,20 @@
 				"keyword.operator.comparison",	// == != < > <= >=
 				"keyword.operator.logical",		// && ||
 				"keyword.operator.ternary",		// ? :
+
+				"entity.name.type",
+				"entity.other.inherited-class",
 				
-				"punctuation.section.block.begin.bracket.curly",
-				"punctuation.section.block.end.bracket.curly",
-				"punctuation.definition.begin.bracket.square",
-				"punctuation.definition.end.bracket.square",
-				"punctuation.section.angle-brackets.begin",
-				"punctuation.section.angle-brackets.end",
-				"punctuation.section.arguments.begin.bracket.round",
-				"punctuation.section.arguments.end.bracket.round"
+				// "punctuation.section.block.begin.bracket.curly",
+				// "punctuation.section.block.end.bracket.curly",
+				// "punctuation.definition.begin.bracket.square",
+				// "punctuation.definition.end.bracket.square",
+			// 	"punctuation.section.angle-brackets.begin",
+			// 	"punctuation.section.angle-brackets.end",
+			// 	"punctuation.section.arguments.begin.bracket.round",
+			// 	"punctuation.section.arguments.end.bracket.round",
+			// 	"punctuation.section.parameters.begin.bracket.round",
+			// 	"punctuation.section.parameters.end.bracket.round",
 			],
 			"settings": {
 				"foreground": "#cf9363"
@@ -978,12 +983,9 @@
 			"name": "CHERRY",
 			"scope": [
 				"entity.name.function",	// function name
-
-				"punctuation.section.parameters.begin.bracket.round",
-				"punctuation.section.parameters.end.bracket.round",
 			],
 			"settings": {
-				"foreground": "#b5327c" //c53185
+				"foreground": "#b5327c" //b5327c
 			}
 		},
 		{
@@ -997,7 +999,7 @@
 				"keyword.other.unit",				// 0x, f			
 			],
 			"settings": {
-				"foreground": "#4bbd9b"
+				"foreground": "#4bbd9b" //4bbd9b
 			}
 		},
 		{
@@ -1014,18 +1016,18 @@
 				"constant.character.escape.cpp",
 
 				"punctuation.section.parens.begin.bracket.round",
-				"punctuation.section.parens.end.bracket.round"			
+				"punctuation.section.parens.end.bracket.round",
+				
+				"storage.type.modifier.access",
+				"punctuation.separator.colon.access",
 			],
 			"settings": {
-				"foreground": "#4a7bb5"
+				"foreground": "#4a7bb5" //4a7bb5
 			}
 		},
 		{
 			"name": "CREAM",
 			"scope": [
-				"entity.name.type",	// class name  CREAM?
-				"entity.other.inherited-class",
-
 				"entity.name.function.preprocessor",	// defined variables by #define
 				"variable.parameter"
 			],
