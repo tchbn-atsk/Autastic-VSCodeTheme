@@ -1,4 +1,10 @@
 {
+	// RAINBOW:
+	// "scmGraph.foreground1": "#007fff",
+	// "scmGraph.foreground2": "#ffaf00",
+	// "scmGraph.foreground3": "#ff6f00",
+	// "scmGraph.foreground4": "#ff007f",
+	// "scmGraph.foreground5": "#7f00ff",
 	"name": "autastic",	// EDITOR things
 	"type": "dark",
 	"colors": {
@@ -33,9 +39,9 @@
 
 		"scrollbar.background":							"#99999900",	// ScrollBar__,	BG, _________,
 		"scrollbar.shadow":								"#99999900",	// ScrollBar__,	SW, _________,
-		"scrollbarSlider.background":					"#2f2f2f",		// ScrollBar__,	BG, _________,	-"slider"
-		"scrollbarSlider.activeBackground":				"#2f2f2f",		// ScrollBar__,	BG, _________,	-"slider; active"
-		"scrollbarSlider.hoverBackground":				"#2f2f2f",		// ScrollBar__,	BG, _________,	-"slider; hover"
+		"scrollbarSlider.background":					"#3737377f",	// ScrollBar__,	BG, ____[3rd],	-"slider"
+		"scrollbarSlider.activeBackground":				"#3737377f",	// ScrollBar__,	BG,	____[3rd],	-"slider; active"
+		"scrollbarSlider.hoverBackground":				"#3737377f",	// ScrollBar__,	BG, ____[3rd],	-"slider; hover"
 
 		"profiles.sashBorder":							"#2f2f2f",		// Sash_______,	BR,	_________,
 
@@ -52,8 +58,8 @@
 
 		"textBlockQuote.background":				"#1f1f1f",	// BlockQuote_,	BG,	_________,
 		"textBlockQuote.border":					"#2f2f2f",	// BlockQuote_,	BR,	_________,
-		"textLink.foreground":						"#19B6EE",	// Link_______,	FG,	_________,
-		"textLink.activeForeground":				"#19B6EE",	// Link_______,	FG,	_________,	-"active"
+		"textLink.foreground":						"#00cfff",	// Link_______,	FG,	_________,
+		"textLink.activeForeground":				"#00cfff",	// Link_______,	FG,	_________,	-"active"
 		"textPreformat.foreground":					"#e9aa4c",	// Preformat__,	FG,	_________,
 		"textPreformat.background":					"#1f1f1f",	// Preformat__,	BG,	_________,
 
@@ -102,7 +108,7 @@
 		"inputOption.activeBackground": 	"#373737",		// InputOption,	BG,	_________,	-"active"	<< (???)
 		"inputOption.activeForeground":		"#ffffff",		// InputOption,	FG,	_________,	-"active"
 		"inputOption.hoverBackground":		"#2f2f2f",		// InputOption,	BG,	_________,	-"hover"
-		"inputOption.activeBorder": 		"#aea79f",		// InputOption,	BR,	____[2nd],	-"active"
+		"inputOption.activeBorder": 		"#99999900",	// InputOption,	BR,	____[2nd],	-"active"
 
 		// ===========================
 		// LISTS & TREES -------------
@@ -372,12 +378,12 @@
 		"editorLineNumber.dimmedForeground":	"#1f1f1f",		// END FG
 		"editorGutter.background":				"#99999900",	// BG
 
-        "editorGutter.modifiedBackground":			"#00ffff7f",	// git
-		"editorGutter.addedBackground":				"#00ff007f",	// git
-		"editorGutter.deletedBackground":			"#ff00007f",	// git
-		"editorGutter.modifiedSecondaryBackground":	"#00ffff7f",	// git
-		"editorGutter.addedSecondaryBackground":	"#00ff007f",	// git
-		"editorGutter.deletedSecondaryBackground":	"#ff00007f",	// git
+		"editorGutter.addedBackground":				"#7fff00cf",	// git
+        "editorGutter.modifiedBackground":			"#00ffffcf",	// git
+		"editorGutter.deletedBackground":			"#ff007fcf",	// git
+		"editorGutter.modifiedSecondaryBackground":	"#00ffffcf",	// git
+		"editorGutter.addedSecondaryBackground":	"#7fff00cf",	// git
+		"editorGutter.deletedSecondaryBackground":	"#ff007fcf",	// git
 		"editorGutter.foldingControlForeground":	"#2f2f2f",
 		
 		"editorCursor.background": "#99999900",
@@ -448,9 +454,9 @@
 		// "editorOverviewRuler.wordHighlightStrongForeground": "#ff00ff",
 		// "editorOverviewRuler.wordHighlightTextForeground": "#ff00ff",
 		// ---
-		"editorOverviewRuler.modifiedForeground":	"#00ffff7f",	// git
-		"editorOverviewRuler.addedForeground":		"#00ff007f",	// git
-		"editorOverviewRuler.deletedForeground":	"#ff00007f",	// git
+		"editorOverviewRuler.addedForeground":		"#7fff00cf",	// git
+		"editorOverviewRuler.modifiedForeground":	"#00ffffcf",	// git
+		"editorOverviewRuler.deletedForeground":	"#ff007fcf",	// git
 		// ---
 		"editorOverviewRuler.errorForeground":		"#ff0000cf",
 		"editorOverviewRuler.warningForeground":	"#ffff00cf",
@@ -685,20 +691,20 @@
 		// MINIMAP -------------------
 		// ===========================
 
-		"minimap.background":					"#99999900",
+		"minimap.background":					"#000000",
 		"minimap.foregroundOpacity":			"#000000ff",
 		"minimap.findMatchHighlight":			"#ffffff",		//find
 		"minimap.selectionHighlight":			"#aea79f7f",	//selection
 		"minimap.errorHighlight":				"#ff0000cf",
 		"minimap.warningHighlight":				"#ffff00cf",
 
-		"minimapSlider.background":				"#2f2f2f7f",
-		"minimapSlider.hoverBackground":		"#2f2f2f7f",
-		"minimapSlider.activeBackground":		"#2f2f2f7f",
+		"minimapSlider.background":				"#3737377f", //3rd
+		"minimapSlider.hoverBackground":		"#3737377f", //3rd
+		"minimapSlider.activeBackground":		"#3737377f", //3rd
 
-		// "minimapGutter.addedBackground":		"#00ff00",	// git
-		// "minimapGutter.modifiedBackground":	"#0000ff",	// git
-		// "minimapGutter.deletedBackground":	"#ff0000",	// git
+		"minimapGutter.addedBackground":		"#7fff00cf",	// git
+		"minimapGutter.modifiedBackground":		"#00ffffcf",	// git
+		"minimapGutter.deletedBackground":		"#ff007fcf",	// git
 
 		// ===========================
 		// DEBUG + DEBUG ICONS -------
@@ -736,44 +742,122 @@
 		
 		
 		
-		// GIT COLORS					... (/)
-		// "gitDecoration.addedResourceForeground": "#ff00ff",
-        // "gitDecoration.modifiedResourceForeground": "#ffff00",
-        // "gitDecoration.deletedResourceForeground": "#ff0000",
-        // "gitDecoration.renamedResourceForeground": "#00ffff",
-        // "gitDecoration.stageModifiedResourceForeground": "#00ff00",
-        // "gitDecoration.stageDeletedResourceForeground": "#ff0000",
-        // "gitDecoration.untrackedResourceForeground": "#00ffff",
-        // // "gitDecoration.ignoredResourceForeground": "#555555",
-        // "gitDecoration.conflictingResourceForeground": "#ff00ff",
-        // "gitDecoration.submoduleResourceForeground": "#0000ff",
-        // "git.blame.editorDecorationForeground": "#00ffff"
+		// ===========================
+		// GIT + SOURCE CONTROL GRAPH + DIFF EDITOR + MERGE CONFLICTS -----------------------
+		// ===========================
+        "gitDecoration.addedResourceForeground":			"#7fff00cf",
+        "gitDecoration.untrackedResourceForeground":		"#7fff00cf",
+        "gitDecoration.submoduleResourceForeground":		"#7fff00cf",
+        "gitDecoration.modifiedResourceForeground":			"#00ffffcf",
+        "gitDecoration.renamedResourceForeground":			"#00ffffcf",
+        "gitDecoration.stageModifiedResourceForeground":	"#00ffffcf",
+        "gitDecoration.deletedResourceForeground":			"#ff007fcf",
+        "gitDecoration.stageDeletedResourceForeground":		"#ff007fcf",
+        "gitDecoration.ignoredResourceForeground":			"#4f4f4f",		// disabled
+        "gitDecoration.conflictingResourceForeground":		"#ff0000cf",	// error
+        // "git.blame.editorDecorationForeground":			"#ff00ff" 		 //  ???
+
+        "scmGraph.foreground1": "#007fff",//ffaf00
+        "scmGraph.foreground2": "#ffaf00",//ff007f
+        "scmGraph.foreground3": "#ff6f00",//00cfff
+        "scmGraph.foreground4": "#ff007f",//007fff
+        "scmGraph.foreground5": "#7f00ff",//7f00ff
+        "scmGraph.historyItemRefColor": "#007fff",
+        "scmGraph.historyItemRemoteRefColor": "#00cfff",    // link/remote
+        // "scmGraph.historyItemBaseRefColor": "#ff00ff",
+        "scmGraph.historyItemHoverAdditionsForeground": "#7fff00cf",
+        "scmGraph.historyItemHoverDeletionsForeground": "#ff0000cf",
+        "scmGraph.historyItemHoverLabelForeground":        "#ffffff",
+        "scmGraph.historyItemHoverDefaultLabelForeground": "#ffffff",
+        "scmGraph.historyItemHoverDefaultLabelBackground": "#007fffcf", // info
+    
+        "diffEditor.insertedTextBorder": "#99999900",
+        "diffEditor.insertedTextBackground": "#7fff003f",
+        "diffEditor.insertedLineBackground": "#7fff003f",
+        "diffEditorOverview.insertedForeground": "#7fff003f",
+        "diffEditorGutter.insertedLineBackground": "#99999900",
+        "diffEditor.removedTextBorder": "#99999900",
+        "diffEditor.removedTextBackground": "#ff00003f",
+        "diffEditor.removedLineBackground": "#ff00003f",
+        "diffEditorOverview.removedForeground": "#ff00003f",
+        "diffEditorGutter.removedLineBackground": "#99999900",
+        "diffEditor.border": "#aea79f",
+        "diffEditor.diagonalFill": "#2f2f2f",
+        // "diffEditor.move.border": "#ff00ff",
+        // "diffEditor.moveActive.border": "#ff00ff",
+        // "diffEditor.unchangedRegionBackground": "#ff00ff",
+        // "diffEditor.unchangedRegionForeground": "#ff00ff",
+        // "diffEditor.unchangedRegionShadow": "#ff00ff",
+        // "diffEditor.unchangedCodeBackground": "#ff00ff",
+		
+
+ 		"merge.currentHeaderBackground": "#7fff007f",
+        "merge.currentContentBackground": "default",
+        "merge.incomingHeaderBackground": "#00ffff7f",
+        "merge.incomingContentBackground": "default",
+        // "merge.commonHeaderBackground": "#ff00ff",
+        // "merge.commonContentBackground": "#ff00ff",
+        "merge.border": "#99999900",
+        // "mergeEditor.change.background": "#ff00ff",
+        // "mergeEditor.change.wordBackground": "#ff00ff",
+        // "mergeEditor.changeBase.background": "#ff00ff",
+        // "mergeEditor.changeBase.wordBackground": "#ff00ff",
+        // "mergeEditor.conflict.handled.minimapOverViewRuler": "#ff00ff",
+        // "mergeEditor.conflict.handled.unfocused": "#ff00ff",
+        // "mergeEditor.conflict.handled.focused": "#ff00ff",
+        // "mergeEditor.conflict.unhandled.minimapOverViewRuler": "#ff00ff",
+        // "mergeEditor.conflict.unhandled.unfocused": "#ff00ff",
+        // "mergeEditor.conflict.unhandled.focused": "#ff00ff",
+        // "mergeEditor.conflictingLines.background": "#ff00ff"
 
 
-		// MERGE CONFLICTS COLORS		... (/)
-		// DIFF EDITOR COLORS			... (/)
-		// SOURCE CONTROL GRAPH COLORS	... (/)
+
+
+
+
 		
-		// SNIPPETS COLORS				... 
 		
+		// SNIPPETS COLORS
+        "editor.snippetTabstopHighlightBackground": "#373737",
+        "editor.snippetTabstopHighlightBorder": "#99999900",
+        "editor.snippetFinalTabstopHighlightBackground": "#99999900",
+        "editor.snippetFinalTabstopHighlightBorder": "#373737",
+
+        // ACTION BAR COLORS
+        "actionBar.toggledBackground": "#373737",
+
+        // SIMPLE FIND WIDGET COLORS
+        "simpleFindWidget.sashBorder": "#99999900",
+
+        // GAUGE COLORS
+        // "gauge.background": "#ff00ff",
+        // "gauge.foreground": "#ff00ff",
+        // "gauge.border": "#ff00ff",
+        // "gauge.warningBackground": "#ff00ff",
+        // "gauge.warningForeground": "#ff00ff",
+        // "gauge.errorBackground": "#ff00ff",
+        // "gauge.errorForeground": "#ff00ff",
+
+        // COMMENTS VIEW COLORS
+        // "commentsView.resolvedIcon": "#ff00ff",
+        // "commentsView.unresolvedIcon": "#ff00ff"
+		
+
+		// WINDOW BORDER 				... (X) CUSTOM
+
 		// CHAT COLORS					... (X)
 		// AGENT SESSIONS COLORS		... (X)
-		// INLINE CHAT COLORS			... (X)
 		// PANEL CHAT COLORS			... (X)
-		// INTEGRATED TERMINAL			... (X)
-	
+		// INLINE CHAT COLORS			... (X)
+		
 		// TESTING COLORS				... (X)
+		// INTEGRATED TERMINAL			... (X)
+
 		// NOTEBOOK COLORS				... (X)
 		// CHART COLORS					... (X)
 		// PORTS COLORS					... (X)
-		// COMMENTS VIEW				... (X)
-		// ACTION BAR					... (X)
-		// SIMPLE FIND WIDGET COLORS	... (X)
-		// GAUGE						... (X)
+
 		// MARKDOWN						... (X)
-
-
-		// WINDOW BORDER 				... (X) CUSTOM
 	},
 
     // GRAY     "#2f2f2f"
@@ -833,17 +917,6 @@
 
 				"entity.name.type",
 				"entity.other.inherited-class",
-				
-				// "punctuation.section.block.begin.bracket.curly",
-				// "punctuation.section.block.end.bracket.curly",
-				// "punctuation.definition.begin.bracket.square",
-				// "punctuation.definition.end.bracket.square",
-			// 	"punctuation.section.angle-brackets.begin",
-			// 	"punctuation.section.angle-brackets.end",
-			// 	"punctuation.section.arguments.begin.bracket.round",
-			// 	"punctuation.section.arguments.end.bracket.round",
-			// 	"punctuation.section.parameters.begin.bracket.round",
-			// 	"punctuation.section.parameters.end.bracket.round",
 			],
 			"settings": {
 				"foreground": "#cf9363"
