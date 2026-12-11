@@ -14,7 +14,7 @@
 		"widget.shadow":								"#99999900",	// Widget_____,	SW,	_________,	
 		"selection.background":							"#e95420",		// Selection__,	BG,	_[accent],
 		"descriptionForeground":						"#aea79f",		// Description,	FG,	____[2nd],
-		"errorForeground":								"#c7162b",		// Error______, __,	_________,	(to change)
+		"errorForeground":								"#ff0000cf",	// Error______, __,	_________,	(to change)
 		"icon.foreground":								"#ffffff",		// Icons______,	__,	_________,
 		"sash.hoverBorder":								"#ffffff",		// Sash_______,	BR,	_________,
 		
@@ -43,7 +43,7 @@
 		"badge.foreground":								"#ffffff",		// Badge______,	FG,	_________,
 		"activityBarBadge.background":					"#1f1f1f",		// Badge______,	BG,	_________,
 		"activityBarBadge.foreground":					"#ffffff",		// Badge______,	FG,	_________,
-		"panelTitleBadge.background":					"#c7162b",		// Badge______,	BG,	_________,	-"problem counter"
+		"panelTitleBadge.background":					"#ff0000cf",	// Badge______,	BG,	_________,	-"problem counter"
         "panelTitleBadge.foreground":					"#ffffff",		// Badge______,	FG,	_________,	-"problem counter"
 		
 		// ===========================
@@ -131,6 +131,9 @@
 		"tree.inactiveIndentGuidesStroke":		"#2f2f2f",		// Tree_______,	__,	_________,	-"indent guide lines"
 		"tree.tableColumnsBorder":				"#99999900",	// Tree_______,	BR,	_________,	-"PORTS table tree"
 		"tree.tableOddRowsBackground":			"#99999900",	// Tree_______,	BG,	_________,	-"PORTS table tree"
+
+		"list.errorForeground":					"#ff0000cf",
+        "list.warningForeground":				"#ffff00cf",
 
 		// ===========================
 		// ACTIVITY BAR + SIDE BAR ---
@@ -290,17 +293,21 @@
         // NOTIFICATIONS + BANNER ("trust pop-up")
         // ===========================
 
-        "notificationCenter.border":			"#aea79f",	// NtfctCenter, BR,	____[2nd],
-        "notificationCenterHeader.background":	"#000000",	// NtfctCenter, BG,	_________,
-        "notificationCenterHeader.foreground":	"#ffffff",	// NtfctCenter, FG,	_________,
-        "notifications.background":				"#000000",	// NtfctCenter, BG,	_________,
-        "notifications.foreground":				"#ffffff",	// NtfctCenter, FG,	_________,
-        "notifications.border":					"#aea79f",	// NtfctCenter, BR,	____[2nd],
-        "notificationLink.foreground":			"default",	 // NtfctCenter, FG, _________,  -"link"
+        "notificationCenter.border":			"#aea79f",		// NtfctCenter, BR,	____[2nd],
+        "notificationCenterHeader.background":	"#000000",		// NtfctCenter, BG,	_________,
+        "notificationCenterHeader.foreground":	"#ffffff",		// NtfctCenter, FG,	_________,
+        "notifications.background":				"#000000",		// NtfctCenter, BG,	_________,
+        "notifications.foreground":				"#ffffff",		// NtfctCenter, FG,	_________,
+        "notifications.border":					"#aea79f",		// NtfctCenter, BR,	____[2nd],
+        "notificationLink.foreground":			"default",	 	 // NtfctCenter, FG, _________,  -"link"
 	
-        "banner.background":					"#000000",	// Banner_____,	BG,	 _________,
-        "banner.foreground":					"#ffffff",	// Banner_____,	FG,	 _________,
-        "banner.iconForeground":				"#C7162B",	// Banner_____, FG,	 _________,	-"icon"
+        "banner.background":					"#000000",		// Banner_____,	BG,	 _________,
+        "banner.foreground":					"#ffffff",		// Banner_____,	FG,	 _________,
+        "banner.iconForeground":				"#ff0000cf",	// Banner_____, FG,	 _________,	-"icon"
+
+		"notificationsErrorIcon.foreground":	"#ff0000cf",
+		"notificationsWarningIcon.foreground":	"#ffff00cf",
+		"notificationsInfoIcon.foreground":		"#007fffcf",
 
 		// ===========================
         // WELCOME PAGE --------------
@@ -364,13 +371,14 @@
 		"editorLineNumber.foreground":			"#2f2f2f",		// FG
 		"editorLineNumber.dimmedForeground":	"#1f1f1f",		// END FG
 		"editorGutter.background":				"#99999900",	// BG
-		// "editorGutter.modifiedBackground": "#4a7bb5", // git
-		// "editorGutter.addedBackground": "#4bbd9b",  // git
-		// "editorGutter.deletedBackground": "#b5327c",  // git
-		// "editorGutter.modifiedSecondaryBackground": "#ff0000",
-		// "editorGutter.addedSecondaryBackground": "#ff0000",
-		// "editorGutter.deletedSecondaryBackground": "#ff0000",
-		"editorGutter.foldingControlForeground": "#2f2f2f",
+
+        "editorGutter.modifiedBackground":			"#00ffff7f",	// git
+		"editorGutter.addedBackground":				"#00ff007f",	// git
+		"editorGutter.deletedBackground":			"#ff00007f",	// git
+		"editorGutter.modifiedSecondaryBackground":	"#00ffff7f",	// git
+		"editorGutter.addedSecondaryBackground":	"#00ff007f",	// git
+		"editorGutter.deletedSecondaryBackground":	"#ff00007f",	// git
+		"editorGutter.foldingControlForeground":	"#2f2f2f",
 		
 		"editorCursor.background": "#99999900",
 		"editorCursor.foreground": "#ffffff",
@@ -430,40 +438,46 @@
 
 		"editorOverviewRuler.background": "#99999900",
 		"editorOverviewRuler.border": "#99999900",
-		// "editorOverviewRuler.findMatchForeground": "#ffffff",
-		// "editorOverviewRuler.rangeHighlightForeground": "#ff0000",
-		// "editorOverviewRuler.selectionHighlightForeground": "#ff0000",
-		// "editorOverviewRuler.wordHighlightForeground": "#ff0000",
-		// "editorOverviewRuler.wordHighlightStrongForeground": "#ff0000",
-		// "editorOverviewRuler.wordHighlightTextForeground": "#ff0000",
-		// ---
-		// "editorOverviewRuler.modifiedForeground": "#ff0000",
-		// "editorOverviewRuler.addedForeground": "#ff0000",
-		// "editorOverviewRuler.deletedForeground": "#ff0000",
-		// ---
-		// "editorOverviewRuler.errorForeground": "#ff0000",
-		// "editorOverviewRuler.warningForeground": "#ff0000",
-		// "editorOverviewRuler.infoForeground": "#ff0000",
-		// ---
-		// "editorOverviewRuler.bracketMatchForeground": "#ff0000",
-		// "editorOverviewRuler.inlineChatInserted": "#ff0000",
-		// "editorOverviewRuler.inlineChatRemoved": "#ff0000",
-		// "editorOverviewRuler.commentDraftForeground": "#ff0000",
 
-		// "editorError.foreground": "#ff0000",
-		// "editorError.border": "#ff0000",
-		// "editorError.background": "#ff0000",
-		// "editorWarning.foreground": "#ff0000",
-		// "editorWarning.border": "#ff0000",
-		// "editorWarning.background": "#ff0000",
-		// "editorInfo.foreground": "#ff0000",
-		// "editorInfo.border": "#ff0000",
-		// "editorInfo.background": "#ff0000",
-		// "editorHint.foreground": "#ff0000",
-		// "editorHint.border": "#ff0000",
-		// "problemsErrorIcon.foreground": "#ff0000",
-		// "problemsWarningIcon.foreground": "#ff0000",
-		// "problemsInfoIcon.foreground": "#ff0000",
+
+
+		"editorOverviewRuler.findMatchForeground": "#ffffffcf",
+		// "editorOverviewRuler.rangeHighlightForeground": "#ff00ff",
+		// "editorOverviewRuler.selectionHighlightForeground": "#ff00ff",
+		// "editorOverviewRuler.wordHighlightForeground": "#ff00ff",
+		// "editorOverviewRuler.wordHighlightStrongForeground": "#ff00ff",
+		// "editorOverviewRuler.wordHighlightTextForeground": "#ff00ff",
+		// ---
+		"editorOverviewRuler.modifiedForeground":	"#00ffff7f",	// git
+		"editorOverviewRuler.addedForeground":		"#00ff007f",	// git
+		"editorOverviewRuler.deletedForeground":	"#ff00007f",	// git
+		// ---
+		"editorOverviewRuler.errorForeground":		"#ff0000cf",
+		"editorOverviewRuler.warningForeground":	"#ffff00cf",
+		"editorOverviewRuler.infoForeground":		"#007fffcf",
+		// ---
+		// "editorOverviewRuler.bracketMatchForeground": "#ff00ff",
+		// "editorOverviewRuler.inlineChatInserted": "#ff00ff",
+		// "editorOverviewRuler.inlineChatRemoved": "#ff00ff",
+		// "editorOverviewRuler.commentDraftForeground": "#ff00ff",
+	
+
+        "editorError.foreground":		"#ff0000cf",
+		"editorError.border":			"#99999900",
+		"editorError.background":		"#99999900",
+		"editorWarning.foreground":		"#ffff00cf",
+		"editorWarning.border":			"#99999900",
+		"editorWarning.background":		"#99999900",
+		"editorInfo.foreground":		"#007fffcf",
+		"editorInfo.border":			"#99999900",
+		"editorInfo.background":		"#99999900",
+		// "editorHint.foreground": "#ff00ff",
+		// "editorHint.border": "#99999900",
+
+		"problemsErrorIcon.foreground":		"#ff0000cf",
+		"problemsWarningIcon.foreground":	"#ffff00cf",
+		"problemsInfoIcon.foreground":		"#007fffcf",
+
 
 		"editorUnnecessaryCode.border": "#99999900",
 		"editorUnnecessaryCode.opacity": "#0000007f",
@@ -675,16 +689,16 @@
 		"minimap.foregroundOpacity":			"#000000ff",
 		"minimap.findMatchHighlight":			"#ffffff",		//find
 		"minimap.selectionHighlight":			"#aea79f7f",	//selection
-		// "minimap.errorHighlight":			"#ff00ff",		 // error
-		// "minimap.warningHighlight":			"#00ff00",		 // warning
+		"minimap.errorHighlight":				"#ff0000cf",
+		"minimap.warningHighlight":				"#ffff00cf",
 
 		"minimapSlider.background":				"#2f2f2f7f",
 		"minimapSlider.hoverBackground":		"#2f2f2f7f",
 		"minimapSlider.activeBackground":		"#2f2f2f7f",
 
-		// "minimapGutter.addedBackground":		"#ff00ff",	// git
-		// "minimapGutter.modifiedBackground":	"#00ff00",	// git
-		// "minimapGutter.deletedBackground":	"#00ff00",	// git
+		// "minimapGutter.addedBackground":		"#00ff00",	// git
+		// "minimapGutter.modifiedBackground":	"#0000ff",	// git
+		// "minimapGutter.deletedBackground":	"#ff0000",	// git
 
 		// ===========================
 		// DEBUG + DEBUG ICONS -------
@@ -714,15 +728,28 @@
         "debugIcon.continueForeground":						"#ffffff",
         "debugIcon.stepBackForeground":						"#ffffff",
 		
-        "debugConsole.infoForeground":						"#4a7bb5",
-		// "debugConsole.warningForeground":				"#00ff00",		// warning,
-        // "debugConsole.errorForeground":					"#00ff00",		// error
+        "debugConsole.infoForeground":						"#007fffcf",
+		"debugConsole.warningForeground":					"#ffff00cf",
+        "debugConsole.errorForeground":						"#ff0000cf",
 
 
 		
 		
 		
 		// GIT COLORS					... (/)
+		// "gitDecoration.addedResourceForeground": "#ff00ff",
+        // "gitDecoration.modifiedResourceForeground": "#ffff00",
+        // "gitDecoration.deletedResourceForeground": "#ff0000",
+        // "gitDecoration.renamedResourceForeground": "#00ffff",
+        // "gitDecoration.stageModifiedResourceForeground": "#00ff00",
+        // "gitDecoration.stageDeletedResourceForeground": "#ff0000",
+        // "gitDecoration.untrackedResourceForeground": "#00ffff",
+        // // "gitDecoration.ignoredResourceForeground": "#555555",
+        // "gitDecoration.conflictingResourceForeground": "#ff00ff",
+        // "gitDecoration.submoduleResourceForeground": "#0000ff",
+        // "git.blame.editorDecorationForeground": "#00ffff"
+
+
 		// MERGE CONFLICTS COLORS		... (/)
 		// DIFF EDITOR COLORS			... (/)
 		// SOURCE CONTROL GRAPH COLORS	... (/)
@@ -1362,8 +1389,6 @@
 // "list.highlightForeground":		"#ff0000", // ?
 
 // "list.invalidItemForeground":		"default", // ?
-// "list.errorForeground":				"default", // ?
-// "list.warningForeground":			"default", // ?
 // "listFilterWidget.background":		"#00ff00", // ?
 // "listFilterWidget.outline":			"#00ff00", // ?
 // "listFilterWidget.noMatchesOutline":	"#00ff00", // ?
@@ -1488,9 +1513,7 @@
 
 
 // "notificationToast.border":	"#00ff00",
-// "notificationsErrorIcon.foreground":		"#C7162B",
-// "notificationsWarningIcon.foreground":	"#EFB328",
-// "notificationsInfoIcon.foreground":		"#19B6EE",
+
 
 
 // "quickInputTitle.background":	"#ff0000",	// ?
@@ -1526,8 +1549,28 @@
 // "debugTokenExpression.error": "#00ff00",
 // "debugTokenExpression.type": "#00ff00",
 
-
 // "debugIcon.breakpointStackframeForeground": "#00ff00", // ???
 
 // "debugConsole.sourceForeground": "#00ff00", // ???
 // "debugConsoleInputIcon.foreground": "#00ff00" // ???
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
