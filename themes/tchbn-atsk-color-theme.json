@@ -1,466 +1,508 @@
 {
-	// RAINBOW:
-	// "scmGraph.foreground1": "#007fff",
-	// "scmGraph.foreground2": "#ffaf00",
-	// "scmGraph.foreground3": "#ff6f00",
-	// "scmGraph.foreground4": "#ff007f",
-	// "scmGraph.foreground5": "#7f00ff",
-	"name": "autastic",	// EDITOR things
+	// ======================
+	// INFORMATION
+	// ======================
+	// _____[web]	#00cfff
+	// ---
+	// ___[error]	#ff0000cf
+	// _[warning]	#ffff00cf
+	// ____[info]	#007fffcf
+	// ---
+	// [disabled]	#4f4f4f
+	// __[border]	#2f2f2f
+	// ____[bg-2]	#1f1f1f
+	// ----------	#99999900
+	// ----------------------
+
+	// ======================
+	// GIT
+	// ======================
+	// _____[new]	#7fff00cf
+	// [modified]	#00ffffcf
+	// __[delete]	#ff007fcf
+	// ---
+	// ____[BLUE]	#007fff
+	// __[YELLOW]	#ffaf00
+	// __[ORANGE]	#ff6f00
+	// ____[PINK]	#ff007f
+	// __[PURPLE]	#7f00ff
+	// ----------------------
+
+	// ======================
+	// TOKEN
+	// ======================
+	// Comments		#2f2f2f
+	// Variables	#ffffff
+	// ---
+    // 'Rain"		#4a7bb5
+    // ---
+	// 'Cherry'		#b5327c
+	// 'Cream'		#e5e2b1
+    // 'Leaves'		#4bbd9b
+	// ---
+	// 'Root'		#cf9363
+	// ----------------------
+
+	"name": "autastic",
 	"type": "dark",
 	"colors": {
 
-		// ===========================
-		// BASE COLORS + MODERN UI + ACTION + BADGE + PROGRESS BAR + SCROLLBAR CONTROL + PROFILES + Badges
-		// ===========================
+		// ==========================================================================================
+		// BASE + MODERN UI + ACTION + BADGE + PROGRESS BAR + SCROLLBAR CONTROL + PROFILES + Badges -
+		// ==========================================================================================
 		
-		"focusBorder":									"#99999900",	// ___________,	BR,	_________,	-"focus"
-		"foreground":									"#ffffff",		// ___________,	FG	_________,	
-		"disabledForeground":							"#4f4f4f",		// ___________,	FG,	_________,	-"disabled"
-		"widget.border":								"#aea79f",		// Widget_____,	BR,	____[2nd],
-		"widget.shadow":								"#99999900",	// Widget_____,	SW,	_________,	
-		"selection.background":							"#e95420",		// Selection__,	BG,	_[accent],
-		"descriptionForeground":						"#aea79f",		// Description,	FG,	____[2nd],
-		"errorForeground":								"#ff0000cf",	// Error______, __,	_________,	(to change)
-		"icon.foreground":								"#ffffff",		// Icons______,	__,	_________,
-		"sash.hoverBorder":								"#ffffff",		// Sash_______,	BR,	_________,
+		"foreground":							"#ffffff",		// Text__________________________, FG, __________,
+		"icon.foreground":						"#ffffff",		// Icons_________________________, __, __________,
+		"descriptionForeground":				"#aea79f",		// Text:Description______________, FG, _____[2nd],
+		"disabledForeground":					"#4f4f4f",		// Text:Disabled_________________, FG, [disabled],
+		"errorForeground":						"#ff0000cf",	// Text:Error____________________, FG, __________,
 		
-		"modernSash.gripForeground":					"#aea79f",		// Sash_______,	__,	____[2nd],	-"... icons"
-		"modernUI.shellBackground":						"#000000",		// Shell______, BG,	_________,
-		"modernUI.inactiveShellBackground":				"#000000",		// Shell______, BG,	_________,
-		"surface.background":							"#99999900",	// Surface____,	BG,	_________,
-		"surface.foreground":							"#ffffff",		// Surface____,	FG,	_________,	-"text on PROBLEMS"
-		"surface.border":								"#aea79f",		// Surface____,	BR,	____[2nd],
+		"focusBorder":							"#99999900",	// Focused_______________________, BR, ----------,
 
-		"toolbar.hoverBackground":						"#e95420",		// Toolbar____,	BG,	_[accent],	-"hover"
-		"toolbar.activeBackground": 					"#e95420",		// Toolbar____,	BG,	_[accent],	-"active"
-		"toolbar.hoverOutline":							"#99999900",	// Toolbar____,	BR,	_________,	-"cut"
+		"selection.background":					"#e95420",		// Selection_____________________, BG, __[accent],
 
-		"progressBar.background":						"#ffffff",		// ProgressBar,	BG,	_________,
-
-		"scrollbar.background":							"#99999900",	// ScrollBar__,	BG, _________,
-		"scrollbar.shadow":								"#99999900",	// ScrollBar__,	SW, _________,
-		"scrollbarSlider.background":					"#3737377f",	// ScrollBar__,	BG, ____[3rd],	-"slider"
-		"scrollbarSlider.activeBackground":				"#3737377f",	// ScrollBar__,	BG,	____[3rd],	-"slider; active"
-		"scrollbarSlider.hoverBackground":				"#3737377f",	// ScrollBar__,	BG, ____[3rd],	-"slider; hover"
-
-		"profiles.sashBorder":							"#2f2f2f",		// Sash_______,	BR,	_________,
-
-		"badge.background":								"#1f1f1f",		// Badge______,	BG,	_________,
-		"badge.foreground":								"#ffffff",		// Badge______,	FG,	_________,
-		"activityBarBadge.background":					"#1f1f1f",		// Badge______,	BG,	_________,
-		"activityBarBadge.foreground":					"#ffffff",		// Badge______,	FG,	_________,
-		"panelTitleBadge.background":					"#ff0000cf",	// Badge______,	BG,	_________,	-"problem counter"
-        "panelTitleBadge.foreground":					"#ffffff",		// Badge______,	FG,	_________,	-"problem counter"
+		"widget.border":						"#aea79f",		// Widget________________________, BR, _____[2nd],
+		"widget.shadow":						"#99999900",	// Widget________________________, SW, ----------,	
+		"simpleFindWidget.sashBorder":			"#99999900",	// Widget:TerminalFind___________, BR, ----------,
 		
-		// ===========================
-		// TEXT + EXTENSIONS VIEW ----
-		// ===========================
+		"modernUI.shellBackground":				"#000000",		// Shell_________________________, BG, __________,
+		"modernUI.inactiveShellBackground":		"#000000",		// Shell_________________________, BG, __________,
 
-		"textBlockQuote.background":				"#1f1f1f",	// BlockQuote_,	BG,	_________,
-		"textBlockQuote.border":					"#2f2f2f",	// BlockQuote_,	BR,	_________,
-		"textLink.foreground":						"#00cfff",	// Link_______,	FG,	_________,
-		"textLink.activeForeground":				"#00cfff",	// Link_______,	FG,	_________,	-"active"
-		"textPreformat.foreground":					"#e9aa4c",	// Preformat__,	FG,	_________,
-		"textPreformat.background":					"#1f1f1f",	// Preformat__,	BG,	_________,
+		"surface.background":					"#99999900",	// Surface_______________________, BG, __________,
+		"surface.foreground":					"#ffffff",		// Surface_______________________, FG, __________, -"text on PROBLEMS"
+		"surface.border":						"#aea79f",		// Surface_______________________, BR, _____[2nd],
 
-        "extensionIcon.starForeground":				"#e9aa4c",	// Extension__,	__,	_________,	-"star"
-        "extensionIcon.verifiedForeground":			"#19B6EE",	// Extension__,	__,	_________,	-"verified"
-        "extensionIcon.sponsorForeground":			"#FF5370",	// Extension__,	__,	_________,	-"heart"
-		"extensionIcon.preReleaseForeground":		"#e9aa4c", // Extension__,	__,	_________,	-"some icon"
-        "extensionButton.prominentBackground":		"default",
-        "extensionButton.prominentForeground":		"default",
-        "extensionButton.prominentHoverBackground":	"default",
-        "extensionButton.background":				"default",
-        "extensionButton.foreground":				"default",
-        "extensionButton.border":					"default",
-        "extensionButton.separator":				"default",
-        "extensionButton.hoverBackground":			"default",
+		"toolbar.hoverBackground":				"#e95420",		// ToolBar_______________________, BG, __[accent], -"hover"
+		"toolbar.activeBackground": 			"#e95420",		// ToolBar_______________________, BG, __[accent], -"active"
+		"toolbar.hoverOutline":					"#99999900",	// ToolBar_______________________, BR, ----------, -"cut line"
+		"actionBar.toggledBackground":			"#373737",		// ActionBar_____________________, BG, _____[3rd],
+		
+		"progressBar.background":				"#ffffff",		// ProgressBar___________________, BG, __________,
+		
+		"scrollbar.background":					"#99999900",	// ScrollBar_____________________, BG, ----------,
+		"scrollbar.shadow":						"#99999900",	// ScrollBar_____________________, SW, ----------,
+		"scrollbarSlider.background":			"#3737377f",	// ScrollBar_____________________, BG, _____[3rd],
+		"scrollbarSlider.activeBackground":		"#3737377f",	// ScrollBar_____________________, BG, _____[3rd], -"active"
+		"scrollbarSlider.hoverBackground":		"#3737377f",	// ScrollBar_____________________, BG, _____[3rd], -"hover"
+		
+		"sash.hoverBorder":						"#ffffff",		// Sash__________________________, BR, __________,
+		"modernSash.gripForeground":			"#aea79f",		// Sash__________________________, FG, _____[2nd], -"'...' icons"
+		"profiles.sashBorder":					"#2f2f2f",		// Sash:Profiles_________________, BR, __[border],
 
-		// ===========================
-		// BUTTON + CHECKBOX + DROPDOWN + INPUT
-		// ===========================
+		"badge.background":						"#1f1f1f",		// Badge_________________________, BG, ____[bg-2],
+		"badge.foreground":						"#ffffff",		// Badge_________________________, FG, __________,
+		"activityBarBadge.background":			"#1f1f1f",		// Badge:Activity________________, BG, ____[bg-2],
+		"activityBarBadge.foreground":			"#ffffff",		// Badge:Activity________________, FG, __________,
+		"panelTitleBadge.background":			"#ff0000cf",	// Badge:Problems________________, BG, ___[error],
+        "panelTitleBadge.foreground":			"#ffffff",		// Badge:Problems________________, FG, __________,
 
-		"button.background":				"#000000",		// Button_____,	BG,	_________,
-		"button.secondaryBackground":		"#000000", 	// Button_____,	BG,	_________,	-"secondary"
-		"button.foreground":				"#ffffff", 	// Button_____,	FG,	_________,
-		"button.secondaryForeground":		"#ffffff", 	// Button_____,	FG,	_________,	-"secondary"
-		"button.border":					"#aea79f", 	// Button_____,	BR,	____[2nd],
-		"button.secondaryBorder":			"#aea79f", 	// Button_____,	BR,	____[2nd],	-"secondary"
-		"button.separator":					"#aea79f", 	// Button_____,	BR,	____[2nd],	-"separator"
-		"button.hoverBackground":			"#e95420", 	// Button_____,	BG,	_[accent],	-"hover"
-		"button.secondaryHoverBackground":	"#e95420", 	// Button_____,	BG,	_[accent],	-"secondary; hover"
+		// ==========================================================================================
+		// TEXT + EXTENSIONS VIEW -------------------------------------------------------------------
+		// ==========================================================================================
 
-		"checkbox.background":				"#000000",		// Checkbox___,	BG,	_________,
-		"checkbox.foreground":				"#ffffff", 	// Checkbox___,	FG,	_________,
-		"checkbox.disabled.background":		"#1f1f1f", 	// Checkbox___,	BG,	_________,	-"disabled"
-		"checkbox.disabled.foreground":		"#7f7f7f", 	// Checkbox___,	FG,	_________,	-"disabled"
-		"checkbox.border":					"#aea79f", 	// Checkbox___,	BR,	____[2nd],
+		"textBlockQuote.background":				"#1f1f1f",	// BlockQuote____________________, BG, ____[bg-2],
+		"textBlockQuote.border":					"#2f2f2f",	// BlockQuote____________________, BR, __[border],
 
-		"dropdown.background":				"#000000",		// Dropdown___,	BG,	_________,
-		"dropdown.listBackground":			"#000000", 	// Dropdown___,	BG,	_________,	-"list"
-		"dropdown.border":					"#aea79f", 	// Dropdown___,	BR,	____[2nd],
-		"dropdown.foreground":				"#ffffff", 	// Dropdown___,	FG,	_________,
+		"textLink.foreground":						"#00cfff",	// Text:Link_____________________, FG, _____[web],
+		"textLink.activeForeground":				"#00cfff",	// Text:Link_____________________, FG, _____[web], -"active"
 
-		"input.background":					"#000000",		// Input______,	BG,	_________,
-		"input.border":						"#aea79f",		// Input______,	BR,	____[2nd],
-		"input.foreground":					"#ffffff",		// Input______,	FG,	_________,
-		"input.placeholderForeground":		"#4f4f4f",		// Input______,	FG,	_________,	-"placeholder"
-		"inputOption.activeBackground": 	"#373737",		// InputOption,	BG,	_________,	-"active"	<< (???)
-		"inputOption.activeForeground":		"#ffffff",		// InputOption,	FG,	_________,	-"active"
-		"inputOption.hoverBackground":		"#2f2f2f",		// InputOption,	BG,	_________,	-"hover"
-		"inputOption.activeBorder": 		"#99999900",	// InputOption,	BR,	____[2nd],	-"active"
+		"textPreformat.foreground":					"#e9aa4c",	// Text:Preformat________________, FG, __________,
+		"textPreformat.background":					"#1f1f1f",	// Text:Preformat________________, BG, ____[bg-2],
 
-		// ===========================
-		// LISTS & TREES -------------
-		// ===========================
+        "extensionIcon.starForeground":				"#e9aa4c",	// ExtensionIcon:Star____________, __, __________,
+        "extensionIcon.verifiedForeground":			"#19B6EE",	// ExtensionIcon:Verified________, __, __________,
+        "extensionIcon.sponsorForeground":			"#FF5370",	// ExtensionIcon:Heart___________, __, __________,
+		"extensionIcon.preReleaseForeground":		"#e9aa4c", // ExtensionIcon:PreRelease______, __, __________,
+
+        "extensionButton.prominentBackground":		"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.prominentForeground":		"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.prominentHoverBackground":	"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.background":				"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.foreground":				"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.border":					"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.separator":				"default",	 // ExtensionButton_______________, __, __________,
+        "extensionButton.hoverBackground":			"default",	 // ExtensionButton_______________, __, __________,
+
+		// ==========================================================================================
+		// BUTTON + CHECKBOX + DROPDOWN + INPUT -----------------------------------------------------
+		// ==========================================================================================
+
+		"button.background":				"#000000",		// Button________________________, BG, __________,
+		"button.secondaryBackground":		"#000000", 	// Button:Secondary______________, BG, __________,
+		"button.foreground":				"#ffffff", 	// Button________________________, FG, __________,
+		"button.secondaryForeground":		"#ffffff", 	// Button:Secondary______________, FG, __________,
+		"button.border":					"#aea79f", 	// Button________________________, BR, _____[2nd],
+		"button.secondaryBorder":			"#aea79f", 	// Button:Secondary______________, BR, _____[2nd],
+		"button.separator":					"#aea79f", 	// Button________________________, BR, _____[2nd], -"separator"
+		"button.hoverBackground":			"#e95420", 	// Button________________________, BG, __[accent], -"hover"
+		"button.secondaryHoverBackground":	"#e95420", 	// Button:Secondary______________, BG, __[accent], -"hover"
+
+		"checkbox.background":				"#000000",		// Checkbox______________________, BG, __________,
+		"checkbox.foreground":				"#ffffff", 	// Checkbox______________________, FG, __________,
+		"checkbox.disabled.background":		"#1f1f1f", 	// Checkbox______________________, BG, ____[bg-2], -"disabled"
+		"checkbox.disabled.foreground":		"#7f7f7f", 	// Checkbox______________________, FG, __________, -"disabled"
+		"checkbox.border":					"#aea79f", 	// Checkbox______________________, BR, _____[2nd],
+
+		"dropdown.background":				"#000000",		// Dropdown______________________, BG, __________,
+		"dropdown.listBackground":			"#000000", 	// Dropdown______________________, BG, __________, -"list"
+		"dropdown.border":					"#aea79f", 	// Dropdown______________________, BR, _____[2nd],
+		"dropdown.foreground":				"#ffffff", 	// Dropdown______________________, FG, __________,
+
+		"input.background":					"#000000",		// Input_________________________, BG, __________,
+		"input.border":						"#aea79f",		// Input_________________________, BR, _____[2nd],
+		"input.foreground":					"#ffffff",		// Input_________________________, FG, __________,
+		"input.placeholderForeground":		"#4f4f4f",		// Input_________________________, FG, [disabled], -"placeholder"
+		"inputOption.activeBackground": 	"#373737",		// InputOption___________________, BG, _____[3rd], -"active"
+		"inputOption.activeForeground":		"#ffffff",		// InputOption___________________, FG, __________, -"active"
+		"inputOption.hoverBackground":		"#2f2f2f",		// InputOption___________________, BG, __[border], -"hover"
+		"inputOption.activeBorder": 		"#99999900",	// InputOption___________________, BR, ----------, -"active"
+
+		// ==========================================================================================
+		// LISTS & TREES ----------------------------------------------------------------------------
+		// ==========================================================================================
 		// Desc: {Lists like in Explorer, Extensions}
 
-		"list.hoverBackground":					"#2f2f2f",		// List_______,	BG, _________,	-"hover"
-		"list.hoverForeground":					"#ffffff",		// List_______,	FG, _________,	-"hover"
-		"list.focusAndSelectionOutline":		"#aea79f",		// List_______,	FG, ____[2nd],	-"focus; keyboard movement"
-		"list.dropBackground":					"#e95420bf",	// List_______,	BG, _[accent],	-"drop"
+		"list.hoverBackground":					"#2f2f2f",		// List__________________________, BG, __[border], -"hover"
+		"list.hoverForeground":					"#ffffff",		// List__________________________, FG, __________, -"hover"
+		"list.focusAndSelectionOutline":		"#aea79f",		// List__________________________, FG, _____[2nd], -"focus; keyboard movement"
+		"list.dropBackground":					"#e95420bf",	// List__________________________, BG, __[accent], -"drop"
 
-		"list.activeSelectionBackground":		"#373737",		// List_______,	BG, ____[3rd],	-"active"	<< (???)
-		"list.inactiveSelectionBackground":		"#373737",		// List_______,	BG, ____[3rd],	-"inactive"	<< (???)
-		"list.activeSelectionForeground":		"#ffffff",		// List_______,	FG, _________,	-"active"
-		"list.inactiveSelectionForeground":		"#ffffff",		// List_______,	FG, _________,	-"inactive"
-		"list.activeSelectionIconForeground":	"#ffffff", 	// List_______,	FG, _________,	-"active: arrow icons"
+		"list.activeSelectionBackground":		"#373737",		// List__________________________, BG, _____[3rd], -"active"
+		"list.inactiveSelectionBackground":		"#373737",		// List__________________________, BG, _____[3rd], -"inactive"
+		"list.activeSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"active"
+		"list.inactiveSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"inactive"
+		"list.activeSelectionIconForeground":	"#ffffff", 	// List__________________________, FG, __________, -"active: arrow icons"
 		
-		"list.focusBackground":					"#2f2f2f",		// List_______,	BG, _________,	-"focus"
-		"list.inactiveFocusBackground":			"#99999900",	// List_______,	FG, _________,	-"focus; inactive"
-		"list.focusForeground":					"#ffffff",		// List_______,	FG, _________,	-"focus"
-		"list.inactiveSelectionIconForeground":	"#ffffff",		// List_______,	FG, _________,	-"focus; arrow icons"
-		"list.focusOutline":					"#aea79f7f",	// List_______,	BR, ____[2nd],	-"focus"
-		"list.inactiveFocusOutline":			"#99999900",	// List_______,	BR, _________,	-"focus; inactive"
+		"list.focusBackground":					"#2f2f2f",		// List__________________________, BG, __[border], -"focus"
+		"list.inactiveFocusBackground":			"#99999900",	// List__________________________, FG, ----------, -"focus; inactive"
+		"list.focusForeground":					"#ffffff",		// List__________________________, FG, __________, -"focus"
+		"list.inactiveSelectionIconForeground":	"#ffffff",		// List__________________________, FG, __________, -"focus; arrow icons"
+		"list.focusOutline":					"#aea79f7f",	// List__________________________, BR, _____[2nd], -"focus"
+		"list.inactiveFocusOutline":			"#99999900",	// List__________________________, BR, ----------, -"focus; inactive"
 		
-		"tree.indentGuidesStroke":				"#2f2f2f",		// Tree_______,	__,	_________,	-"indent guide lines; active"
-		"tree.inactiveIndentGuidesStroke":		"#2f2f2f",		// Tree_______,	__,	_________,	-"indent guide lines"
-		"tree.tableColumnsBorder":				"#99999900",	// Tree_______,	BR,	_________,	-"PORTS table tree"
-		"tree.tableOddRowsBackground":			"#99999900",	// Tree_______,	BG,	_________,	-"PORTS table tree"
+		"list.errorForeground":					"#ff0000cf",	// List__________________________, FG, ___[error],
+        "list.warningForeground":				"#ffff00cf",	// List__________________________, FG, _[warning],
 
-		"list.errorForeground":					"#ff0000cf",
-        "list.warningForeground":				"#ffff00cf",
+		"tree.indentGuidesStroke":				"#2f2f2f",		// Tree__________________________, __, __[border], -"indent guide lines; active"
+		"tree.inactiveIndentGuidesStroke":		"#2f2f2f",		// Tree__________________________, __, __[border], -"indent guide lines"
+		"tree.tableColumnsBorder":				"#99999900",	// Tree:TerminalPorts____________, BR, ----------, -"table tree"
+		"tree.tableOddRowsBackground":			"#99999900",	// Tree:TerminalPorts____________, BG, ----------, -"table tree"
 
-		// ===========================
-		// ACTIVITY BAR + SIDE BAR ---
-		// ===========================
+		// ==========================================================================================
+		// ACTIVITY BAR + SIDE BAR ------------------------------------------------------------------
+		// ==========================================================================================
 
-		"modernActivityBar.background":				"#000000",		// ActivityBar,	BG,	_________,
-		"modernActivityBar.inactiveBackground": 	"#000000",		// ActivityBar,	BG,	_________,	-"inactive"
-		"modernActivityBar.border":					"#aea79f",		// ActivityBar,	BR,	____[2nd],
-		"activityBar.dropBorder":					"#ffffff", 	// ActivityBar,	BR,	_________,	-"drop"
-		"activityBarTop.dropBorder":				"#ffffff",		// ActivityBar,	BR,	_________,	-"drop"
-		"activityBar.activeBackground":				"#99999900",	// ActivityBar,	BG,	_________,	-"active"
-		"modernActivityBarItem.activeForeground":	"#ffffff",		// ActivityBar,	BG,	_________,	-"active; item"
-		"activityBar.inactiveForeground":			"#aea79f",		// ActivityBar,	FG,	____[2nd],	-"inactive"
-		"modernActivityBarItem.hoverBackground":	"#aea79f",		// ActivityBar,	BG,	____[2nd],	-"hover; item"
-		"modernActivityBarItem.hoverForeground":	"#000000",		// ActivityBar,	FG,	_________,	-"hover; item"
-		"activityBarTop.foreground":				"#aea79f",		// ActivityBar,	FG,	____[2nd],	-"when clicked"
-		"activityBarTop.inactiveForeground":		"#aea79f",		// ActivityBar,	FG,	____[2nd],	-"inactive"
+		"modernActivityBar.background":				"#000000",		// ActivityBar___________________, BG, __________,
+		"modernActivityBar.inactiveBackground": 	"#000000",		// ActivityBar___________________, BG, __________, -"inactive"
+		"modernActivityBar.border":					"#aea79f",		// ActivityBar___________________, BR, _____[2nd],
+		"activityBar.dropBorder":					"#ffffff", 	// ActivityBar___________________, BR, __________, -"drop"
+		"activityBarTop.dropBorder":				"#ffffff",		// ActivityBar:Top_______________, BR, __________, -"drop"
+		"activityBar.activeBackground":				"#99999900",	// ActivityBar___________________, BG, ----------, -"active"
+		"modernActivityBarItem.activeForeground":	"#ffffff",		// ActivityBar___________________, BG, __________, -"active; item"
+		"activityBar.inactiveForeground":			"#aea79f",		// ActivityBar___________________, FG, _____[2nd], -"inactive"
+		"modernActivityBarItem.hoverBackground":	"#aea79f",		// ActivityBar___________________, BG, _____[2nd], -"hover; item"
+		"modernActivityBarItem.hoverForeground":	"#000000",		// ActivityBar___________________, FG, __________, -"hover; item"
+		"activityBarTop.foreground":				"#aea79f",		// ActivityBar:Top_______________, FG, _____[2nd], -"when clicked"
+		"activityBarTop.inactiveForeground":		"#aea79f",		// ActivityBar:Top_______________, FG, _____[2nd], -"inactive"
 		
-		"sideBar.background":						"#000000",		// SideBar____,	BG,	_________,
-		"sideBar.foreground":						"#ffffff",		// SideBar____,	FG,	_________,	-"area"
-		"sideBar.dropBackground":					"#e95420bf",	// SideBar____,	BG,	_[accent],	-"drop"
-		"sideBarTitle.foreground":					"#ffffff",		// SideBar____,	FG,	_________,	-"title"
-		"sideBarSectionHeader.foreground":			"#ffffff",		// SideBar____,	FG,	_________,	-"section header"
-		"sideBarSectionHeader.border":				"#2f2f2f",		// SideBar____,	BR,	_________,	-"section header"
-		"sideBarTitle.background":					"#000000",		// SideBar____,	BG,	_________,	-"title"
-		"sideBarTitle.border":						"#aea79f",		// SideBar____,	BR,	____[2nd],	-"title"
-		"sideBarStickyScroll.background":			"#000000",		// SideBar____,	FG,	_________,	-"sticky scroll"
-		"sideBarStickyScroll.border":				"#aea79f",		// SideBar____,	BR,	____[2nd],	-"sticky scroll"
-		"sideBarStickyScroll.shadow":				"#99999900",	// SideBar____,	SW,	_________,	-"sticky scroll"
+		"sideBar.background":						"#000000",		// SideBar_______________________, BG, __________,
+		"sideBar.foreground":						"#ffffff",		// SideBar_______________________, FG, __________, -"area"
+		"sideBar.dropBackground":					"#e95420bf",	// SideBar_______________________, BG, __[accent], -"drop"
+		"sideBarTitle.foreground":					"#ffffff",		// SideBar_______________________, FG, __________, -"title"
+		"sideBarSectionHeader.foreground":			"#ffffff",		// SideBar_______________________, FG, __________, -"section header"
+		"sideBarSectionHeader.border":				"#2f2f2f",		// SideBar_______________________, BR, __[border], -"section header"
+		"sideBarTitle.background":					"#000000",		// SideBar_______________________, BG, __________, -"title"
+		"sideBarTitle.border":						"#aea79f",		// SideBar_______________________, BR, _____[2nd], -"title"
+		"sideBarStickyScroll.background":			"#000000",		// SideBar:StickyScroll__________, FG, __________,
+		"sideBarStickyScroll.border":				"#aea79f",		// SideBar:StickyScroll__________, BR, _____[2nd],
+		"sideBarStickyScroll.shadow":				"#99999900",	// SideBar:StickyScroll__________, SW, ----------,
 
-		// ===========================
-		// EDITOR GROUPS & TABS ------
-		// ===========================
+		// ==========================================================================================
+		// TABS & EDITOR GROUPS ---------------------------------------------------------------------
+		// ==========================================================================================
 		// Desc: {tabs}
 
-		"editorGroup.dropIntoPromptBackground":			"#000000",		// EditorGroup,	BG,	_________,	-"prompt 'Hold SHIFT to drop into editor'"
-		"editorGroup.dropIntoPromptForeground":			"#ffffff",		// EditorGroup,	FG,	_________,	-"prompt 'Hold SHIFT to drop into editor'"
-		"editorGroup.dropIntoPromptBorder":				"#ffffff",		// EditorGroup,	BR,	_________,	-"prompt 'Hold SHIFT to drop into editor'"
+		"editorGroup.dropIntoPromptBackground":			"#000000",		// EditorGroup___________________, BG, __________, -"prompt 'Hold SHIFT to drop into editor'"
+		"editorGroup.dropIntoPromptForeground":			"#ffffff",		// EditorGroup___________________, FG, __________, -"prompt 'Hold SHIFT to drop into editor'"
+		"editorGroup.dropIntoPromptBorder":				"#ffffff",		// EditorGroup___________________, BR, __________, -"prompt 'Hold SHIFT to drop into editor'"
 		
-		"editorGroup.border":							"#aea79f",		// EditorGroup,	BR,	____[2nd],	-"editor split"
-		"editorGroup.dropBackground":					"#e95420bf",	// EditorGroup,	BG,	_[accent],	-"drop"
-		"editorGroupHeader.tabsBackground":				"#000000",		// EditorGroup,	BG,	_________,	-"header; tabs"
-		"editorGroupHeader.border":						"#aea79f",		// EditorGroup,	BR,	____[2nd],	-"header; top of editor"
-		"editorGroup.emptyBackground":					"#000000",		// EditorGroup,	BG,	_________,	-"no tabs open"
+		"editorGroup.border":							"#aea79f",		// EditorGroup___________________, BR, _____[2nd], -"editor split"
+		"editorGroup.dropBackground":					"#e95420bf",	// EditorGroup___________________, BG, __[accent], -"drop"
+		"editorGroupHeader.tabsBackground":				"#000000",		// EditorGroup:Header____________, BG, __________, -"tabs"
+		"editorGroupHeader.border":						"#aea79f",		// EditorGroup:Header____________, BR, _____[2nd], -"top of editor"
+		"editorGroup.emptyBackground":					"#000000",		// EditorGroup___________________, BG, __________, -"no tabs open"
 
-		"modernTab.activeBackground":					"#000000",		// Tab________,	BG,	_________,	-"active"
-		"modernTab.activeForeground":					"#ffffff",		// Tab________,	FG,	_________,	-"active"
-		"modernTab.hoverBackground":					"#aea79f",		// Tab________, BG,	____[2nd],	-"hover",
-		"modernTab.hoverForeground":					"#000000",		// Tab________, FG, _________,	-"hover"
-		"modernEditorTab.activeBackground":				"#99999900",	// EditorTab__, BG, _________,	-"active"
-		"modernEditorTab.activeForeground":				"#ffffff",		// EditorTab__, FG, _________,	-"active"
-		"modernEditorTab.activeHoverActionBackground":	"#e95420", 	// EditorTab__,	BG, _[accent],	-"active, hover, X"
-		"modernEditorTab.hoverForeground":				"#ffffff",		// EditorTab__,	FG, _________,	-"active, hover"
-		"modernEditorTab.hoverActionBackground":		"#e95420",		// EditorTab__,	BG, _[accent],	-"active, hover, X"
-		"tab.activeBorder":								"#000000", 	// Tab________,	BR,	____[3rd],	-"active"
-		"tab.unfocusedActiveBorder":					"#aea79f",		// Tab________,	BR,	____[2nd],	-"active unfocused"
-		"tab.inactiveForeground":						"#7f7f7f", 	// Tab________,	FG,	_________,	-"inactive"
-		"tab.dragAndDropBorder":						"#ffffff",		// Tab________,	BR,	_________,	-"drop"
+		"modernTab.activeBackground":					"#000000",		// Tab___________________________, BG, __________, -"active"
+		"modernTab.activeForeground":					"#ffffff",		// Tab___________________________, FG, __________, -"active"
+		"modernTab.hoverBackground":					"#aea79f",		// Tab___________________________, BG, _____[2nd], -"hover",
+		"modernTab.hoverForeground":					"#000000",		// Tab___________________________, FG, __________, -"hover"
+		"modernEditorTab.activeBackground":				"#99999900",	// EditorTab_____________________, BG, __________, -"active"
+		"modernEditorTab.activeForeground":				"#ffffff",		// EditorTab_____________________, FG, __________, -"active"
+		"modernEditorTab.activeHoverActionBackground":	"#e95420", 	// EditorTab_____________________, BG, __[accent], -"active, hover, X"
+		"modernEditorTab.hoverForeground":				"#ffffff",		// EditorTab_____________________, FG, __________, -"active, hover"
+		"modernEditorTab.hoverActionBackground":		"#e95420",		// EditorTab_____________________, BG, __[accent], -"active, hover, X"
+		"tab.activeBorder":								"#000000", 	// Tab___________________________, BR, _____[3rd], -"active"
+		"tab.unfocusedActiveBorder":					"#aea79f",		// Tab___________________________, BR, _____[2nd], -"active unfocused"
+		"tab.inactiveForeground":						"#aea79f", 	// Tab___________________________, FG, _____[2nd], -"inactive"
+		"tab.dragAndDropBorder":						"#ffffff",		// Tab___________________________, BR, __________, -"drop"
 
-		"sideBySideEditor.horizontalBorder":			"#aea79f",		// SideEditor_,	BR,	_________,	-"split in the same tab"
-		"sideBySideEditor.verticalBorder":				"#aea79f",		// SideEditor_,	BR,	_________,	-"split in the same tab"
+		"sideBySideEditor.horizontalBorder":			"#aea79f",		// SideEditor____________________, BR, _____[2nd], -"split in the same tab"
+		"sideBySideEditor.verticalBorder":				"#aea79f",		// SideEditor____________________, BR, _____[2nd], -"split in the same tab"
 		
-		"tab.border":									"#2f2f2f",		// Tab________,	BR,	_________,	-"between tabs/icons '|'"
-		"tab.hoverBorder":								"default",
-		"tab.unfocusedHoverBorder":						"default",
+		"tab.border":									"#2f2f2f",		// Tab___________________________, BR, __[border], -"between tabs/icons '|'"
+		"tab.hoverBorder":								"default",		 // Tab___________________________, BR, __________,
+		"tab.unfocusedHoverBorder":						"default",		 // Tab___________________________, BR, __________,
 
-		// ===========================
-        // PANEL ---------------------
-        // ===========================
+		// ==========================================================================================
+        // PANEL ------------------------------------------------------------------------------------
+        // ==========================================================================================
 		// Desc: {terminal}
 
-		"modernPanel.border":					"#aea79f",		// Panel______,	BR,	____[2nd],
-
-        "panel.background":						"#000000",		// Panel______,	BG,	_________,	-"tabs"
-        "panel.border":							"#2f2f2f",		// Panel______,	BR,	_________,	-"split terminal"
-        "panel.dropBorder":						"#ffffff",		// Panel______,	BR,	_________,	-"drop"
+		"modernPanel.border":					"#aea79f",		// Panel_________________________, BR, _____[2nd],
+        "panel.background":						"#000000",		// Panel_________________________, BG, __________, -"tabs"
+        "panel.border":							"#2f2f2f",		// Panel_________________________, BR, __[border], -"split terminal"
+        "panel.dropBorder":						"#ffffff",		// Panel_________________________, BR, __________, -"drop"
 		
-        "panelTitle.inactiveForeground":		"#aea79f",		// PanelTitle_,	FG,	____[2nd],	-"inactive"
-        "panelTitle.border":					"#aea79f",		// PanelTitle_,	BR,	____[2nd],	-"under main panel 'buttons'"
-        "panelSection.dropBackground":			"#e95420bf",	// PanelSec___,	BG,	_[accent],	-"drop"
-
-        "panelSection.border":					"#2f2f2f",		// PanelSec___,	BR,	_________,  -"when we move into panel something like OUTLINE"
-        "panelSectionHeader.foreground":		"default",		 // PanelSecH__, FG, _________,	 -"when we move into panel something like OUTLINE"
-        "panelInput.border":					"default",		 // PanelInput_, BR, _________,	 (!!! same as normal input.border !!!)
+        "panelTitle.inactiveForeground":		"#aea79f",		// PanelTitle____________________, FG, _____[2nd], -"inactive"
+        "panelTitle.border":					"#aea79f",		// PanelTitle____________________, BR, _____[2nd], -"under main panel 'buttons'"
+        
+		"panelSection.dropBackground":			"#e95420bf",	// PanelSection__________________, BG, __[accent], -"drop"
+        "panelSection.border":					"#2f2f2f",		// PanelSection__________________, BR, __[border], -"when we move into panel something like OUTLINE"
+		"panelSectionHeader.foreground":		"default",		 // PanelSectionHeader____________, FG, __________, -"when we move into panel something like OUTLINE"
+        
+		"panelInput.border":					"default",		 // PanelInput____________________, BR, __________, (!!! same as normal input.border !!!)
 		
-        "outputView.background":				"default",		 // OutputView_, BG, _________,	 -"output"
-        "outputViewStickyScroll.background":	"default",		 // OutputView_, BG, _________,	 -"output"
-        "panelStickyScroll.background":			"default",		 // PanelScroll, BG, _________,	 -"panel"
-        "panelStickyScroll.border":				"#aea79f",		// PanelScroll,	BR,	____[2nd],	-"panel"
-        "panelStickyScroll.shadow":				"#99999900",	// PanelScroll,	SW,	_________,	-"panel"
+        "outputView.background":				"default",		 // OutputView____________________, BG, __________, -"output"
+        "outputViewStickyScroll.background":	"default",		 // OutputView:StickyScroll_______, BG, __________, -"output"
 
-		// ===========================
-        // STATUS BAR ----------------
-        // ===========================
+        "panelStickyScroll.background":			"default",		 // PanelStickyScroll_____________, BG, __________, -"panel"
+        "panelStickyScroll.border":				"#aea79f",		// PanelStickyScroll_____________, BR, _____[2nd], -"panel"
+        "panelStickyScroll.shadow":				"#99999900",	// PanelStickyScroll_____________, SW, ----------, -"panel"
 
-        "statusBar.background":						"#99999900",	// StatusBar__,	BG,	_________,
-        "statusBar.noFolderBackground": 			"#99999900",	// StatusBar__,	BG,	_________,
-        "statusBar.debuggingBackground":			"#99999900",	// StatusBar__,	BG,	_________,
-        "statusBar.foreground":						"#ffffff",		// StatusBar__,	FG,	_________,
-        "statusBar.noFolderForeground":				"#ffffff",		// StatusBar__,	FG,	_________,
-        "statusBar.debuggingForeground":			"#ffffff",		// StatusBar__,	FG,	_________,
+		// ==========================================================================================
+        // STATUS BAR -------------------------------------------------------------------------------
+        // ==========================================================================================
 
-        "statusBarItem.prominentBackground":		"#99999900",	// StatusBarI_,	BG,	_________,	-"'button' (Tab Moves Focus)"
-        "statusBarItem.prominentForeground":		"#ffffff",		// StatusBarI_,	FG,	_________,	-"'button' (Tab Moves Focus)"
+        "statusBar.background":						"#99999900",	// StatusBar_____________________, BG, ----------,
+        "statusBar.noFolderBackground": 			"#99999900",	// StatusBar_____________________, BG, ----------,
+        "statusBar.debuggingBackground":			"#99999900",	// StatusBar_____________________, BG, ----------,
+        "statusBar.foreground":						"#ffffff",		// StatusBar_____________________, FG, __________,
+        "statusBar.noFolderForeground":				"#ffffff",		// StatusBar_____________________, FG, __________,
+        "statusBar.debuggingForeground":			"#ffffff",		// StatusBar_____________________, FG, __________,
 
-        "statusBarItem.activeBackground":			"#e95420",		// StatusBarI_,	BG,	_[accent],	-"active"
-        "statusBarItem.hoverBackground":			"#e95420",		// StatusBarI_,	BG,	_[accent],	-"hover"
-        "statusBarItem.prominentHoverBackground":	"#e95420", 	// StatusBarI_,	BG,	_[accent],	-"hover" (Tab Moves Focus)
-        "statusBarItem.hoverForeground":			"#ffffff",		// StatusBarI_,	FG,	_________,	-"hover"
-        "statusBarItem.prominentHoverForeground":	"#ffffff", 	// StatusBarI_,	FG,	_________,	-"hover" (Tab Moves Focus)
-
-        "statusBarItem.compactHoverBackground":		"#e95420", 	// StatusBarI_,	BG,	_[accent],	-"statusBarItem.hoverBackground"
+        "statusBarItem.prominentBackground":		"#99999900",	// StatusBarItem_________________, BG, ----------, -"'button' (Tab Moves Focus)"
+        "statusBarItem.prominentForeground":		"#ffffff",		// StatusBarItem_________________, FG, __________, -"'button' (Tab Moves Focus)"
+        "statusBarItem.activeBackground":			"#e95420",		// StatusBarItem_________________, BG, __[accent], -"active"
+        "statusBarItem.hoverBackground":			"#e95420",		// StatusBarItem_________________, BG, __[accent], -"hover"
+        "statusBarItem.prominentHoverBackground":	"#e95420", 	// StatusBarItem_________________, BG, __[accent], -"hover" (Tab Moves Focus)
+        "statusBarItem.hoverForeground":			"#ffffff",		// StatusBarItem_________________, FG, __________, -"hover"
+        "statusBarItem.prominentHoverForeground":	"#ffffff", 	// StatusBarItem_________________, FG, __________, -"hover" (Tab Moves Focus)
+        "statusBarItem.compactHoverBackground":		"#e95420", 	// StatusBarItem_________________, BG, __[accent], -"statusBarItem.hoverBackground"
+        "statusBarItem.focusBorder":				"#ffffff",		// StatusBarItem_________________, FG, __________, -"focus; keyboard movement"
+        "statusBar.focusBorder":					"default",	 	 // StatusBar_____________________, FG, __________, -"focus; keyboard movement"(bigger area)
 		
-        "statusBarItem.focusBorder":				"#ffffff",		// StatusBarI_,	FG,	_________, 	-"focus; keyboard movement"
-        "statusBar.focusBorder":					"default",	 	 // StatusBar__, FG, _________,	 -"focus; keyboard movement"(bigger area)
-		
-        // ===========================
-        // TITLE BAR + MENU BAR ------
-        // ===========================
+        // ==========================================================================================
+        // TITLE BAR + MENU BAR ---------------------------------------------------------------------
+        // ==========================================================================================
 
-		"titleBar.activeBackground":	"#000000",		// TitleBar___,	BG,	_________,
-		"titleBar.inactiveBackground":	"#000000",		// TitleBar___,	BG,	_________,
-		"titleBar.activeForeground":	"#ffffff",		// TitleBar___,	FG,	_________,
-		"titleBar.inactiveForeground":	"#ffffff",		// TitleBar___,	FG,	_________,
+		"titleBar.activeBackground":	"#000000",		// TitleBar______________________, BG, __________,
+		"titleBar.inactiveBackground":	"#000000",		// TitleBar______________________, BG, __________,
+		"titleBar.activeForeground":	"#ffffff",		// TitleBar______________________, FG, __________,
+		"titleBar.inactiveForeground":	"#ffffff",		// TitleBar______________________, FG, __________,
 
-        "menubar.selectionForeground":	"#ffffff",		// MenuBar____,	FG,	_________,	-"button"
-        "menubar.selectionBackground":	"#e95420",		// MenuBar____,	BG,	_[accent],	-"button"
-        "menubar.selectionBorder":		"#99999900",	// MenuBar____,	BR,	_________,	-"button"
-        "menu.background":				"#1f1f1f", 	// MenuBar____,	BG,	_________,	-"pop-up"
-        "menu.foreground":				"#ffffff", 	// Menu_______,	FG,	_________,	-"pop-up"
-        "menu.border":					"#aea79f", 	// Menu_______,	BR,	____[2nd],	-"pop-up"
-        "menu.separatorBackground":		"#99999900",	// Menu_______,	BG,	_________,	-"separator"
+        "menubar.selectionForeground":	"#ffffff",		// MenuBar_______________________, FG, __________, -"button"
+        "menubar.selectionBackground":	"#e95420",		// MenuBar_______________________, BG, __[accent], -"button"
+        "menubar.selectionBorder":		"#99999900",	// MenuBar_______________________, BR, ----------, -"button"
+        "menu.background":				"#1f1f1f", 	// MenuBar_______________________, BG, ____[bg-2], -"pop-up"
+        "menu.foreground":				"#ffffff", 	// Menu__________________________, FG, __________, -"pop-up"
+        "menu.border":					"#aea79f", 	// Menu__________________________, BR, _____[2nd], -"pop-up"
+        "menu.separatorBackground":		"#99999900",	// Menu__________________________, BG, ----------, -"separator"
 
-		// ===========================
-        // COMMAND CENTER + QUICK PICKER + KEYBINDING LABELS & TABLE
-        // ===========================
+		// ==========================================================================================
+        // COMMAND CENTER + QUICK PICKER + KEYBINDING LABELS & TABLE --------------------------------
+        // ==========================================================================================
 
-        "commandCenter.foreground":				"#ffffff",	// CmmndCenter, FG,	_________,
-        "commandCenter.activeForeground":		"default",	 // CmmndCenter, FG, _________,	-"active"
-        "commandCenter.border":					"#aea79f",	// CmmndCenter, FG,	_________,
+        "commandCenter.foreground":				"#ffffff",	// CommandCenter_________________, FG, __________,
+        "commandCenter.activeForeground":		"default",	 // CommandCenter_________________, FG, __________, -"active"
+        "commandCenter.border":					"#aea79f",	// CommandCenter_________________, FG, _____[2nd],
 
-        "quickInput.background":				"#1f1f1f",	// QuickInput_, BG,	 _________,
-        "pickerGroup.border":					"#2f2f2f",	// PickerGroup, BG,	 _________,	-"menu separator"
-        "quickInputList.focusBackground":		"#e95420",	// QuickInput_, BG,	 _________,	-"focus"
-        "quickInputList.focusForeground":		"#ffffff",	// QuickInput_, FG,	 _________,	-"focus"
-        "quickInputList.focusIconForeground":	"#ffffff",	// QuickInput_, FG,	 _________,	-"focus; icon"
-        "quickInput.foreground": 				"default",
+        "quickInput.background":				"#1f1f1f",	// QuickInput____________________, BG, ____[bg-2],
+        "pickerGroup.border":					"#2f2f2f",	// PickerGroup___________________, BG, __[border], -"menu separator"
+        "quickInputList.focusBackground":		"#e95420",	// QuickInput____________________, BG, __[accent], -"focus"
+        "quickInputList.focusForeground":		"#ffffff",	// QuickInput____________________, FG, __________, -"focus"
+        "quickInputList.focusIconForeground":	"#ffffff",	// QuickInput____________________, FG, __________, -"focus; icon"
+        "quickInput.foreground": 				"default",	 // QuickInput____________________, FG, __________,
 
-        "keybindingLabel.background":			"default",
-        "keybindingLabel.foreground":			"default",
-        "keybindingLabel.border":				"default",
-        "keybindingLabel.bottomBorder":			"default",
-        "keybindingTable.headerBackground":		"#0f0f0f",
-        "keybindingTable.rowsBackground":		"#0f0f0f",
+        "keybindingLabel.background":			"default",	 // keybinding____________________, BG, __________,
+        "keybindingLabel.foreground":			"default",	 // keybinding____________________, FG, __________,
+        "keybindingLabel.border":				"default",	 // keybinding____________________, BR, __________,
+        "keybindingLabel.bottomBorder":			"default",	 // keybinding____________________, BR, __________,
+        "keybindingTable.headerBackground":		"#0f0f0f",	// keybinding____________________, BG, __________,
+        "keybindingTable.rowsBackground":		"#0f0f0f",	// keybinding____________________, BG, __________,
 
-		// ===========================
-        // NOTIFICATIONS + BANNER ("trust pop-up")
-        // ===========================
+		// ==========================================================================================
+        // NOTIFICATIONS + BANNER ("trust pop-up") --------------------------------------------------
+        // ==========================================================================================
 
-        "notificationCenter.border":			"#aea79f",		// NtfctCenter, BR,	____[2nd],
-        "notificationCenterHeader.background":	"#000000",		// NtfctCenter, BG,	_________,
-        "notificationCenterHeader.foreground":	"#ffffff",		// NtfctCenter, FG,	_________,
-        "notifications.background":				"#000000",		// NtfctCenter, BG,	_________,
-        "notifications.foreground":				"#ffffff",		// NtfctCenter, FG,	_________,
-        "notifications.border":					"#aea79f",		// NtfctCenter, BR,	____[2nd],
-        "notificationLink.foreground":			"default",	 	 // NtfctCenter, FG, _________,  -"link"
+        "notificationCenter.border":			"#aea79f",		// NotificationCenter____________, BR, _____[2nd],
+        "notificationCenterHeader.background":	"#000000",		// NotificationCenter____________, BG, __________,
+        "notificationCenterHeader.foreground":	"#ffffff",		// NotificationCenter____________, FG, __________,
+        "notifications.background":				"#000000",		// Notification__________________, BG, __________,
+        "notifications.foreground":				"#ffffff",		// Notification__________________, FG, __________,
+        "notifications.border":					"#aea79f",		// Notification__________________, BR, _____[2nd],
+        "notificationLink.foreground":			"default",	 	 // Notification:Link_____________, FG, __________,
 	
-        "banner.background":					"#000000",		// Banner_____,	BG,	 _________,
-        "banner.foreground":					"#ffffff",		// Banner_____,	FG,	 _________,
-        "banner.iconForeground":				"#ff0000cf",	// Banner_____, FG,	 _________,	-"icon"
+		"notificationsErrorIcon.foreground":	"#ff0000cf",	// Notification:Error____________, __, ___[error],
+		"notificationsWarningIcon.foreground":	"#ffff00cf",	// Notification:Warning__________, __, _[warning],
+		"notificationsInfoIcon.foreground":		"#007fffcf",	// Notification:Info_____________, __, ____[info],
 
-		"notificationsErrorIcon.foreground":	"#ff0000cf",
-		"notificationsWarningIcon.foreground":	"#ffff00cf",
-		"notificationsInfoIcon.foreground":		"#007fffcf",
+        "banner.background":					"#000000",		// Banner________________________, BG, __________,
+        "banner.foreground":					"#ffffff",		// Banner________________________, FG, __________,
+        "banner.iconForeground":				"#ff0000cf",	// Banner________________________, FG, ___[error], -"icon"
 
-		// ===========================
-        // WELCOME PAGE --------------
-        // ===========================
+		// ==========================================================================================
+        // WELCOME PAGE -----------------------------------------------------------------------------
+        // ==========================================================================================
 
-        "welcomePage.background":			"default",	 // WelcomePage, FG,  _________,
-        "welcomePage.tileBackground":		"#1f1f1f",	// WelcomePage, FG,	 _________,
-        "welcomePage.tileHoverBackground":	"#2f2f2f",	// WelcomePage, FG,	 _________,
-        "welcomePage.tileBorder":			"#2f2f2f",	// WelcomePage, FG,	 _________,
+        "welcomePage.background":			"default",	 // WelcomePage___________________, FG, __________,
+        "welcomePage.tileBackground":		"#1f1f1f",	// WelcomePage___________________, FG, ____[bg-2],
+        "welcomePage.tileHoverBackground":	"#2f2f2f",	// WelcomePage___________________, FG, _ [border],
+        "welcomePage.tileBorder":			"#2f2f2f",	// WelcomePage___________________, FG, __[border],
 
-        "welcomePage.progress.background":	"default",	 // WelcomePage, FG, _________,
-        "welcomePage.progress.foreground":	"#aea79f", // WelcomePage, FG,	____[2nd],
-        "walkthrough.stepTitle.foreground":	"default",	 // Walkthrough, FG, _________,
+        "welcomePage.progress.background":	"default",	 // WelcomePage___________________, FG, __________,
+        "welcomePage.progress.foreground":	"#aea79f", // WelcomePage___________________, FG, _____[2nd],
+        "walkthrough.stepTitle.foreground":	"default",	 // Walkthrough___________________, FG, __________,
 
-		// ===========================
-        // SETTINGS EDITOR -----------
-        // ===========================
+		// ==========================================================================================
+        // SETTINGS EDITOR --------------------------------------------------------------------------
+        // ==========================================================================================
 
-        "settings.headerForeground":				"default",	 // Settings___, FG, _________,
-        "settings.settingsHeaderHoverForeground":	"#ffffff",	// Settings___, FG,	_________,
-        "settings.sashBorder":						"#2f2f2f",	// Settings___, BR,	_________,	-sash"
-        "settings.modifiedItemIndicator":			"#e95420",	// Settings___, BR,	_[accent],	-"idenificator"
+        "settings.headerForeground":				"default",	 // Settings______________________, FG, __________,
+        "settings.settingsHeaderHoverForeground":	"#ffffff",	// Settings______________________, FG, __________,
+        "settings.sashBorder":						"#2f2f2f",	// Settings______________________, BR, __[border], -sash"
+        "settings.modifiedItemIndicator":			"#e95420",	// Settings______________________, BR, __[accent], -"idenificator"
 
-        "settings.rowHoverBackground":				"#2f2f2f",	// Settings___, BG,	_________,	-"hover"
-        "settings.focusedRowBackground":			"#373737",	// Settings___, BG,	____[3rd],	-"active"
-        "settings.focusedRowBorder":				"#aea79f",	// Settings___, BR,	____[2nd],	-"actove"
+        "settings.rowHoverBackground":				"#2f2f2f",	// Settings______________________, BG, __[border], -"hover"
+        "settings.focusedRowBackground":			"#373737",	// Settings______________________, BG, _____[3rd], -"active"
+        "settings.focusedRowBorder":				"#aea79f",	// Settings______________________, BR, _____[2nd], -"actIve"
 		
-        "settings.dropdownBackground":				"default",
-        "settings.dropdownForeground":				"default",
-        "settings.dropdownBorder":					"default",
-        "settings.checkboxBackground":				"default",
-        "settings.checkboxForeground":				"default",
-        "settings.checkboxBorder":					"default",
-        "settings.textInputBackground":				"default",
-        "settings.textInputForeground": 			"default",
-        "settings.textInputBorder":					"default",
-        "settings.numberInputBackground":			"default",
-        "settings.numberInputForeground":			"default",
-        "settings.numberInputBorder":				"default",
+        "settings.dropdownBackground":				"default",	 // Settings______________________, __, __________,
+        "settings.dropdownForeground":				"default",	 // Settings______________________, __, __________,
+        "settings.dropdownBorder":					"default",	 // Settings______________________, __, __________,
+        "settings.checkboxBackground":				"default",	 // Settings______________________, __, __________,
+        "settings.checkboxForeground":				"default",	 // Settings______________________, __, __________,
+        "settings.checkboxBorder":					"default",	 // Settings______________________, __, __________,
+        "settings.textInputBackground":				"default",	 // Settings______________________, __, __________,
+        "settings.textInputForeground": 			"default",	 // Settings______________________, __, __________,
+        "settings.textInputBorder":					"default",	 // Settings______________________, __, __________,
+        "settings.numberInputBackground":			"default",	 // Settings______________________, __, __________,
+        "settings.numberInputForeground":			"default",	 // Settings______________________, __, __________,
+        "settings.numberInputBorder":				"default",	 // Settings______________________, __, __________,
 
-        // ===========================
-        // BREADCRUMBS ---------------
-        // ===========================
+        // ==========================================================================================
+        // BREADCRUMBS ------------------------------------------------------------------------------
+        // ==========================================================================================
 		// Desc: {path above editor}
 
-        "breadcrumb.background":				"#000000",	// Settings___, BG,	_________,
-        "breadcrumb.foreground":				"#aea79f",	// Settings___, FG,	____[2nd],
-        "breadcrumb.focusForeground":			"#ffffff",	// Settings___, FG,	_________,	-"hover"
-        "breadcrumb.activeSelectionForeground":	"#ffffff",	// Settings___, FG,	_________,	-"clicked"
-        "breadcrumbPicker.background":			"#1f1f1f",	// Settings___, BG,	_________,	-"pop-up window"
+        "breadcrumb.background":				"#000000",	// Settings______________________, BG, __________,
+        "breadcrumb.foreground":				"#aea79f",	// Settings______________________, FG, _____[2nd],
+        "breadcrumb.focusForeground":			"#ffffff",	// Settings______________________, FG, __________, -"hover"
+        "breadcrumb.activeSelectionForeground":	"#ffffff",	// Settings______________________, FG, __________, -"clicked"
+        "breadcrumbPicker.background":			"#1f1f1f",	// Settings______________________, BG, ____[bg-2], -"pop-up window"
 
-		// ===========================
-        // EDITOR COLORS -------------
-        // ===========================
+		// ==========================================================================================
+        // EDITOR -----------------------------------------------------------------------------------
+        // ==========================================================================================
 		
-		"editor.background":	"#000000",	// EDITOR, BG
-		"editor.foreground":	"#ffffff",	// EDITOR, FG
-		"editor.border":								"#aea79f",		// Editor_____,	BR,	____[2nd],
+		"editor.background":						"#000000",		// Editor________________________, BG, __________,
+		"editor.foreground":						"#ffffff",		// Editor________________________, FG, __________,
+		"editor.border":							"#aea79f",		// Editor________________________, BR, _____[2nd],
 
-		"editorLineNumber.activeForeground":	"#ffffff",		// ACTIVE FG
-		"editorLineNumber.foreground":			"#2f2f2f",		// FG
-		"editorLineNumber.dimmedForeground":	"#1f1f1f",		// END FG
-		"editorGutter.background":				"#99999900",	// BG
+		"editorLineNumber.activeForeground":		"#ffffff",		// EditorLineNumber______________, FG, __________, -"active:
+		"editorLineNumber.foreground":				"#2f2f2f",		// EditorLineNumber______________, FG, __[border],
+		"editorLineNumber.dimmedForeground":		"#1f1f1f",		// EditorLineNumber______________, FG, ____[bg-2], -"end"
 
-		"editorGutter.addedBackground":				"#7fff00cf",	// git
-        "editorGutter.modifiedBackground":			"#00ffffcf",	// git
-		"editorGutter.deletedBackground":			"#ff007fcf",	// git
-		"editorGutter.modifiedSecondaryBackground":	"#00ffffcf",	// git
-		"editorGutter.addedSecondaryBackground":	"#7fff00cf",	// git
-		"editorGutter.deletedSecondaryBackground":	"#ff007fcf",	// git
-		"editorGutter.foldingControlForeground":	"#2f2f2f",
+		"editorGutter.background":					"#99999900",	// EditorGutter__________________, BG, ----------,
+		"editorGutter.addedBackground":				"#7fff00cf",	// EditorGutter__________________, BG, _____[new],
+        "editorGutter.modifiedBackground":			"#00ffffcf",	// EditorGutter__________________, BG, [modified],
+		"editorGutter.deletedBackground":			"#ff007fcf",	// EditorGutter__________________, BG, _[deleted],
+		"editorGutter.modifiedSecondaryBackground":	"#00ffffcf",	// EditorGutter__________________, BG, [modified],
+		"editorGutter.addedSecondaryBackground":	"#7fff00cf",	// EditorGutter__________________, BG, _____[new],
+		"editorGutter.deletedSecondaryBackground":	"#ff007fcf",	// EditorGutter__________________, BG, _[deleted],
+		"editorGutter.foldingControlForeground":	"#2f2f2f",		// EditorGutter__________________, FG, __[border],
 		
-		"editorCursor.background": "#99999900",
-		"editorCursor.foreground": "#ffffff",
+		"editorCursor.background":					"#99999900",	// EditorCursor__________________, BG, ----------,
+		"editorCursor.foreground":					"#ffffff",		// EditorCursor__________________, FG, __________,
 		
-		"editor.selectionBackground": "#aea79f7f",
-		"editor.inactiveSelectionBackground": "#99999900",
-		"editor.selectionHighlightBackground": "#aea79f3f", // other selections
-		"editor.selectionHighlightBorder": "#99999900", // other selections	
+		"editor.selectionBackground":				"#aea79f7f",	// Editor________________________, BG, _____[2nd],
+		"editor.inactiveSelectionBackground":		"#99999900",	// Editor________________________, BG, ----------,
+		"editor.selectionHighlightBackground":		"#aea79f3f",	// Editor________________________, BG, _____[2nd], -"other selections"
+		"editor.selectionHighlightBorder":			"#99999900",	// Editor________________________, BR, ----------, -"other selections"
 
-		"editor.wordHighlightBackground": "#99999900",
-		"editor.wordHighlightBorder": "#99999900",
+		"editor.wordHighlightBackground":			"#99999900",	// Editor________________________, BG, ----------,
+		"editor.wordHighlightBorder":				"#99999900",	// Editor________________________, BR, ----------,
 
-		"editor.findMatchForeground": "#ffffff",
-		"editor.findMatchHighlightForeground": "#ffffff",
-		"editor.findMatchBackground": "#e95420",
-		"editor.findMatchHighlightBackground": "#99999900",
-		"editor.findMatchBorder": "#99999900",
-		"editor.findMatchHighlightBorder": "#ffffff",
-		"editor.findRangeHighlightBackground": "#99999900",
-		"editor.findRangeHighlightBorder": "#99999900",
+		"editor.findMatchForeground":				"#ffffff",		// Editor________________________, FG, __________,
+		"editor.findMatchHighlightForeground":		"#ffffff",		// Editor________________________, FG, __________,
+		"editor.findMatchBackground":				"#e95420",		// Editor________________________, BG, __[accent],
+		"editor.findMatchHighlightBackground":		"#99999900",	// Editor________________________, BG, ----------,
+		"editor.findMatchBorder":					"#99999900",	// Editor________________________, BR, ----------,
+		"editor.findMatchHighlightBorder":			"#ffffff",		// Editor________________________, BR, __________,
+		"editor.findRangeHighlightBackground":		"#99999900",	// Editor________________________, BG, ----------,
+		"editor.findRangeHighlightBorder":			"#99999900",	// Editor________________________, BR, ----------,
 
-		"search.resultsInfoForeground": "#ffffff", // "X results in Y file"
+		"search.resultsInfoForeground":				"#ffffff",		// Search________________________, FG, __________, -"X results in Y file"
 
-		"searchEditor.findMatchBackground": "#aea79f7f",
-		"searchEditor.findMatchBorder": "#aea79f",
-		"searchEditor.textInputBorder": "default",
+		"searchEditor.findMatchBackground":			"#aea79f7f",	// SearchEditor__________________, BG, _____[2nd],
+		"searchEditor.findMatchBorder":				"#aea79f",		// SearchEditor__________________, BR, _____[2nd],
+		"searchEditor.textInputBorder":				"default",		 // SearchEditor__________________, BR, __________,
 
-		"editor.hoverHighlightBackground": "#aea79f3f", // hover
+		"editor.hoverHighlightBackground":			"#aea79f3f",	// Editor________________________, BG, _____[2nd], -"hover"
 
-		"editor.lineHighlightBackground": "#99999900",
-		"editor.inactiveLineHighlightBackground": "#99999900",
-		"editor.lineHighlightBorder": "#99999900",
+		"editor.lineHighlightBackground":			"#99999900",	// Editor________________________, BG, ----------,
+		"editor.inactiveLineHighlightBackground":	"#99999900",	// Editor________________________, BG, ----------,
+		"editor.lineHighlightBorder":				"#99999900",	// Editor________________________, BR, ----------,
 
-		"editorUnicodeHighlight.border": "default",
-		"editorUnicodeHighlight.background": "default",
+		"editorUnicodeHighlight.border":			"default",		 // EditorUnicode_________________, BR, __________,
+		"editorUnicodeHighlight.background":		"default",		 // EditorUnicode_________________, BG, __________,
 
-		"editorLink.activeForeground": "default",
+		"editorLink.activeForeground":				"default",		 // EditorLink____________________, FG, __________,
 
-		"editor.rangeHighlightBackground": "#99999900",
-		"editor.rangeHighlightBorder": "#1f1f1f",
+		"editor.rangeHighlightBackground":			"#99999900",	// Editor________________________, BG, ----------,
+		"editor.rangeHighlightBorder":				"#1f1f1f",		// Editor________________________, BR, ____[bg-2],
 
-		"editor.symbolHighlightBackground": "#99999900",
-		"editor.symbolHighlightBorder": "#1f1f1f",
+		"editor.symbolHighlightBackground":			"#99999900",	// Editor________________________, BG, ----------,
+		"editor.symbolHighlightBorder":				"#1f1f1f",		// Editor________________________, BR, ____[bg-2],
 
-		"editorWhitespace.foreground": "#cf93633f",
+		"editorWhitespace.foreground":				"#cf93633f",	//EditorWhitespace_______________, FG, ____[ROOT],
 
-		"editorRuler.foreground": "#7f7f7f",			// unused
-		"editor.linkedEditingBackground": "#e954207f",	// unused
-		"editorCodeLens.foreground": "#373737",		// unused
+		"editorRuler.foreground":					"#7f7f7f",		// EditorRuler___________________, FG, ----------, -"unused' (???)
+		"editor.linkedEditingBackground":			"#e954207f",	// Editor________________________, BG, __[accent], -"unused"
+		"editorCodeLens.foreground":				"#373737",		// EditorCodeLens________________, FG, _____[3rd], -"unused"
 
-		"editorLightBulb.foreground": "#ffffff",
-		"editorLightBulbAutoFix.foreground": "#ffffff",
-		"editorLightBulbAi.foreground": "#ffffff",
+		"editorLightBulb.foreground":				"#ffffff",		// EditorLightBulb_______________, FG, __________,
+		"editorLightBulbAutoFix.foreground":		"#ffffff",		// EditorLightBulbAutoFix________, FG, __________,
+		"editorLightBulbAi.foreground":				"#ffffff",		// EditorLightBulbAI_____________, FG, __________,
 
-		"editor.foldBackground": "#101010",
-		"editor.foldPlaceholderForeground": "#2f2f2f",
+		"editor.foldBackground":					"#101010",		// Editor________________________, BG, __________, (???)
+		"editor.foldPlaceholderForeground":			"#2f2f2f",		// Editor________________________, FG, __[border],
 
-		"editorOverviewRuler.background": "#99999900",
-		"editorOverviewRuler.border": "#99999900",
-
-
-
-		"editorOverviewRuler.findMatchForeground": "#ffffffcf",
+		"editorOverviewRuler.background":			"#99999900",	// EditorOverviewRuler:Find_______, BG, ----------,
+		"editorOverviewRuler.border":				"#99999900",	// EditorOverviewRuler:Find_______, BR, ----------,
+		"editorOverviewRuler.findMatchForeground":	"#ffffffcf",	// EditorOverviewRuler:Find_______, FG, __________,
 		// "editorOverviewRuler.rangeHighlightForeground": "#ff00ff",
 		// "editorOverviewRuler.selectionHighlightForeground": "#ff00ff",
 		// "editorOverviewRuler.wordHighlightForeground": "#ff00ff",
 		// "editorOverviewRuler.wordHighlightStrongForeground": "#ff00ff",
 		// "editorOverviewRuler.wordHighlightTextForeground": "#ff00ff",
 		// ---
-		"editorOverviewRuler.addedForeground":		"#7fff00cf",	// git
-		"editorOverviewRuler.modifiedForeground":	"#00ffffcf",	// git
-		"editorOverviewRuler.deletedForeground":	"#ff007fcf",	// git
+		"editorOverviewRuler.addedForeground":		"#7fff00cf",	// EditorOverviewRuler___________, FG, _____[new],
+		"editorOverviewRuler.modifiedForeground":	"#00ffffcf",	// EditorOverviewRuler___________, FG, [modified],
+		"editorOverviewRuler.deletedForeground":	"#ff007fcf",	// EditorOverviewRuler___________, FG, _[deleted],
 		// ---
-		"editorOverviewRuler.errorForeground":		"#ff0000cf",
-		"editorOverviewRuler.warningForeground":	"#ffff00cf",
-		"editorOverviewRuler.infoForeground":		"#007fffcf",
+		"editorOverviewRuler.errorForeground":		"#ff0000cf",	// EditorOverviewRuler___________, FG, ___[error],
+		"editorOverviewRuler.warningForeground":	"#ffff00cf",	// EditorOverviewRuler___________, FG, _[warning],
+		"editorOverviewRuler.infoForeground":		"#007fffcf",	// EditorOverviewRuler___________, FG, ____[info],
 		// ---
 		// "editorOverviewRuler.bracketMatchForeground": "#ff00ff",
 		// "editorOverviewRuler.inlineChatInserted": "#ff00ff",
@@ -468,25 +510,25 @@
 		// "editorOverviewRuler.commentDraftForeground": "#ff00ff",
 	
 
-        "editorError.foreground":		"#ff0000cf",
-		"editorError.border":			"#99999900",
-		"editorError.background":		"#99999900",
-		"editorWarning.foreground":		"#ffff00cf",
-		"editorWarning.border":			"#99999900",
-		"editorWarning.background":		"#99999900",
-		"editorInfo.foreground":		"#007fffcf",
-		"editorInfo.border":			"#99999900",
-		"editorInfo.background":		"#99999900",
+        "editorError.foreground":					"#ff0000cf",	// Editor________________________, FG, ___[error],
+		"editorWarning.foreground":					"#ffff00cf",	// Editor________________________, FG, _[warning],
+		"editorInfo.foreground":					"#007fffcf",	// Editor________________________, FG, ____[info],
+		"editorError.border":						"#99999900",	// Editor________________________, BR, ----------,
+		"editorError.background":					"#99999900",	// Editor________________________, BG, ----------,
+		"editorWarning.border":						"#99999900",	// Editor________________________, BR, ----------,
+		"editorWarning.background":					"#99999900",	// Editor________________________, BG, ----------,
+		"editorInfo.border":						"#99999900",	// Editor________________________, BR, ----------,
+		"editorInfo.background":					"#99999900",	// Editor________________________, BG, ----------,
 		// "editorHint.foreground": "#ff00ff",
 		// "editorHint.border": "#99999900",
 
-		"problemsErrorIcon.foreground":		"#ff0000cf",
-		"problemsWarningIcon.foreground":	"#ffff00cf",
-		"problemsInfoIcon.foreground":		"#007fffcf",
+		"problemsErrorIcon.foreground":				"#ff0000cf",	// ProblemsIcon__________________, FG, ___[error],
+		"problemsWarningIcon.foreground":			"#ffff00cf",	// ProblemsIcon__________________, FG, _[warning],
+		"problemsInfoIcon.foreground":				"#007fffcf",	// ProblemsIcon__________________, FG, ____[info],
 
 
-		"editorUnnecessaryCode.border": "#99999900",
-		"editorUnnecessaryCode.opacity": "#0000007f",
+		"editorUnnecessaryCode.border":				"#99999900",	// EditorUnnecessaryCode_________, BR, ----------,
+		"editorUnnecessaryCode.opacity":			"#0000007f",	// EditorUnnecessaryCode_________, __, __________,
 
 		// "editorCommentsWidget.resolvedBorder": "#ff0000",
 		// "editorCommentsWidget.unresolvedBorder": "#ff0000",
@@ -494,12 +536,12 @@
 		// "editorCommentsWidget.rangeActiveBackground": "#ff0000",
 		// "editorCommentsWidget.replyInputBackground": "#ff0000",
 
-		"editorIndentGuide.background": "default",
-		"editorIndentGuide.activeBackground1": "#cf9363",
+		"editorIndentGuide.background":				"default",		 // EditorIndentGuide_____________, BG, __________,
+		"editorIndentGuide.activeBackground1":		"#cf9363",		// EditorIndentGuide_____________, BG, ____[ROOT],
 		
-		"editorBracketMatch.background": "#2f2f2f",
-		"editorBracketMatch.border": "#99999900",
-		"editorBracketMatch.foreground": "default",
+		"editorBracketMatch.background":			"#2f2f2f",		// EditorBracketMatch____________, BG, __[border],
+		"editorBracketMatch.border":				"#99999900",	// EditorBracketMatch____________, BR, ----------,
+		"editorBracketMatch.foreground":			"default",		 // EditorBracketMatch____________, FG, __________,
 
 
 		// UNUSED
@@ -578,26 +620,26 @@
 		// "editorGutter.itemGlyphForeground": "#ff0000",
 		// "editorGutter.itemBackground": "#ff0000",
 
-		// ===========================
-		//  EDITOR WIDGET COLORS -----
-		// ===========================
+		// ==========================================================================================
+		//  EDITOR WIDGET ---------------------------------------------------------------------------
+		// ==========================================================================================
 
-		"editorWidget.foreground": "default",
-		"editorWidget.background": "#1f1f1f",
-		"editorWidget.border": "#99999900",
-		"editorWidget.resizeBorder": "#99999900",
+		"editorWidget.foreground":					"default",		 // Editor________________________, FG, __________,
+		"editorWidget.background":					"#1f1f1f",		// Editor________________________, BG, _____[bg-2],
+		"editorWidget.border":						"#99999900",	// Editor________________________, BR, ----------,
+		"editorWidget.resizeBorder":				"#99999900",	// Editor________________________, BR, ----------,
 
-		"editorHoverWidget.foreground": "#ffffff",
-		"editorHoverWidget.background": "#1f1f1f",
-		"editorHoverWidget.border": "#99999900",
-		"editorHoverWidget.highlightForeground": "default",
-		"editorHoverWidget.statusBarBackground": "default",
+		"editorHoverWidget.foreground":				"#ffffff",		// Editor________________________, FG, __________,
+		"editorHoverWidget.background":				"#1f1f1f",		// Editor________________________, BG, _____[bg-2],
+		"editorHoverWidget.border":					"#99999900",	// Editor________________________, BR, ----------,
+		"editorHoverWidget.highlightForeground":	"default",		 // Editor________________________, FG, __________,
+		"editorHoverWidget.statusBarBackground":	"default",		 // Editor________________________, BG, __________,
 
-		"editorStickyScroll.background": "#000000",
-		"editorStickyScroll.border": "#1f1f1f",
-		"editorStickyScroll.shadow": "#99999900",
-		"editorStickyScrollGutter.background": "default",
-		"editorStickyScrollHover.background": "default",
+		"editorStickyScroll.background":			"#000000",		// Editor________________________, BG, __________,
+		"editorStickyScroll.border":				"#1f1f1f",		// Editor________________________, BR, _____[bg-2],
+		"editorStickyScroll.shadow":				"#99999900",	// Editor________________________, SW, ----------,
+		"editorStickyScrollGutter.background":		"default",		 // Editor________________________, BG, __________,
+		"editorStickyScrollHover.background":		"default",		 // Editor________________________, BG, __________,
 
 		// UNUSED
 
@@ -626,224 +668,162 @@
 		// "editorMarkerNavigationWarning.headerBackground": "#ff0000",
 		// "editorMarkerNavigationInfo.headerBackground": "#ff0000",
 
-		// ===========================
-		// SYMBOL ICONS COLORS -------
-		// ===========================
+		// ==========================================================================================
+		// SYMBOL ICONS -----------------------------------------------------------------------------
+		// ==========================================================================================
 		
-		"symbolIcon.nullForeground":             "#ffffff",
-		"symbolIcon.textForeground":             "#ffffff",
-		"symbolIcon.constantForeground":         "#e5e2b1",
-		"symbolIcon.fileForeground":             "#aea79f",
-		"symbolIcon.folderForeground":           "#aea79f",
-		"symbolIcon.enumeratorMemberForeground": "#cf9363",
-		"symbolIcon.fieldForeground":            "#cf9363",
-		"symbolIcon.propertyForeground":         "#cf9363",
-		"symbolIcon.variableForeground":         "#cf9363",
-		"symbolIcon.interfaceForeground":        "#cf9363",
-		"symbolIcon.classForeground":            "#cf9363",
-		"symbolIcon.structForeground":           "#cf9363",
-		"symbolIcon.enumeratorForeground":       "#cf9363",
-		"symbolIcon.namespaceForeground":        "#cf9363",
-		"symbolIcon.typeParameterForeground":    "#cf9363",
-		"symbolIcon.arrayForeground":            "#cf9363",
-		"symbolIcon.objectForeground":           "#cf9363",
-		"symbolIcon.moduleForeground":           "#cf9363",
-		"symbolIcon.keywordForeground":          "#cf9363",
-		"symbolIcon.operatorForeground":         "#cf9363",
-		"symbolIcon.packageForeground":          "#cf9363",
-		"symbolIcon.booleanForeground":          "#4bbd9b",
-		"symbolIcon.numberForeground":           "#4bbd9b",
-		"symbolIcon.stringForeground":           "#4bbd9b",
-		"symbolIcon.keyForeground":              "#4bbd9b",
-		"symbolIcon.colorForeground":            "#4bbd9b",
-		"symbolIcon.unitForeground":             "#4bbd9b",
-		"symbolIcon.snippetForeground":          "#4a7bb5",
-		"symbolIcon.referenceForeground":        "#4a7bb5",
-		"symbolIcon.eventForeground":            "#4a7bb5",
-		"symbolIcon.methodForeground":           "#b5327c",
-		"symbolIcon.functionForeground":         "#b5327c",
-		"symbolIcon.constructorForeground":      "#b5327c",
+		"symbolIcon.nullForeground":             "#ffffff",	// SymbolIcon____________________, FG, __________,
+		"symbolIcon.textForeground":             "#ffffff",	// SymbolIcon____________________, FG, __________,
+		"symbolIcon.fileForeground":             "#aea79f",	// SymbolIcon____________________, FG, _____[2nd],
+		"symbolIcon.folderForeground":           "#aea79f",	// SymbolIcon____________________, FG, _____[2nd],
+		"symbolIcon.constantForeground":         "#e5e2b1",	// SymbolIcon____________________, FG, ___[CREAM],
+		"symbolIcon.enumeratorMemberForeground": "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.fieldForeground":            "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.propertyForeground":         "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.variableForeground":         "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.interfaceForeground":        "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.classForeground":            "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.structForeground":           "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.enumeratorForeground":       "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.namespaceForeground":        "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.typeParameterForeground":    "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.arrayForeground":            "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.objectForeground":           "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.moduleForeground":           "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.keywordForeground":          "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.operatorForeground":         "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.packageForeground":          "#cf9363",	// SymbolIcon____________________, FG, ____[ROOT],
+		"symbolIcon.booleanForeground":          "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.numberForeground":           "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.stringForeground":           "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.keyForeground":              "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.colorForeground":            "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.unitForeground":             "#4bbd9b",	// SymbolIcon____________________, FG, __[LEAVES],
+		"symbolIcon.snippetForeground":          "#4a7bb5",	// SymbolIcon____________________, FG, ____[RAIN],
+		"symbolIcon.referenceForeground":        "#4a7bb5",	// SymbolIcon____________________, FG, ____[RAIN],
+		"symbolIcon.eventForeground":            "#4a7bb5",	// SymbolIcon____________________, FG, ____[RAIN],
+		"symbolIcon.methodForeground":           "#b5327c",	// SymbolIcon____________________, FG, __[CHERRY],
+		"symbolIcon.functionForeground":         "#b5327c",	// SymbolIcon____________________, FG, __[CHERRY],
+		"symbolIcon.constructorForeground":      "#b5327c",	// SymbolIcon____________________, FG, __[CHERRY],
 		
-		// ===========================
-		// PEEK VIEW COLORS ----------
-		// ===========================
+		// ==========================================================================================
+		// PEEK VIEW --------------------------------------------------------------------------------
+		// ==========================================================================================
 
-		"peekView.border": 								"#aea79f",		// PeekViewEdi, BR,	____[2nd],
-		"peekViewEditor.background": 					"#000000",		// PeekViewEdi, BG,	_________,
-		"peekViewEditorGutter.background": 				"#000000",		// PeekViewEdi, BG,	_________,
-		"peekViewEditor.matchHighlightBackground":		"#99999900",	// PeekViewEdi, BG,	_________,
-		"peekViewEditor.matchHighlightBorder": 			"#aea79f",		// PeekViewEdi, BR,	____[2nd],
+		"peekView.border": 								"#aea79f",		// PeekView______________________, BR, _____[2nd],
+		"peekViewEditor.background": 					"#000000",		// PeekViewEditor________________, BG, __________,
+		"peekViewEditorGutter.background": 				"#000000",		// PeekViewEditor________________, BG, __________,
+		"peekViewEditor.matchHighlightBackground":		"#99999900",	// PeekViewEditor________________, BG, ----------,
+		"peekViewEditor.matchHighlightBorder": 			"#aea79f",		// PeekViewEditor________________, BR, _____[2nd],
 
-		"peekViewResult.background": 					"#000000",		// PeekViewRes, BG,	_________,
-		"peekViewResult.fileForeground": 				"#ffffff",		// PeekViewRes, FG,	_________,
-		"peekViewResult.lineForeground": 				"#ffffff",		// PeekViewRes, BG,	_________,
-		"peekViewResult.matchHighlightBackground": 		"#99999900",	// PeekViewRes, BG,	_________,
-		"peekViewResult.selectionBackground": 			"#e95420",		// PeekViewRes, BG,	_[accent],
-		"peekViewResult.selectionForeground": 			"default",		 // PeekViewRes, FG, _________,
+		"peekViewResult.background": 					"#000000",		// PeekViewResult________________, BG, __________,
+		"peekViewResult.fileForeground": 				"#ffffff",		// PeekViewResult________________, FG, __________,
+		"peekViewResult.lineForeground": 				"#ffffff",		// PeekViewResult________________, BG, __________,
+		"peekViewResult.matchHighlightBackground": 		"#99999900",	// PeekViewResult________________, BG, ----------,
+		"peekViewResult.selectionBackground": 			"#e95420",		// PeekViewResult________________, BG, __[accent],
+		"peekViewResult.selectionForeground": 			"default",		 // PeekViewResult________________, FG, __________,
 
-		"peekViewTitle.background": 					"#000000",		// PeekViewTtl, BG,	_________,
-		"peekViewTitleDescription.foreground": 			"#aea79f",		// PeekViewTtl, FG,	____[2nd],
-		"peekViewTitleLabel.foreground": 				"#ffffff",		// PeekViewTtl, FG,	_________,
-		"peekViewEditorStickyScroll.background": 		"#000000",		// PeekViewEdi, BG,	_________,
-		"peekViewEditorStickyScrollGutter.background": 	"#000000",		// PeekViewEdi, BG,	_________,
+		"peekViewTitle.background": 					"#000000",		// PeekView______________________, BG, __________,
+		"peekViewTitleDescription.foreground": 			"#aea79f",		// PeekView______________________, FG, _____[2nd],
+		"peekViewTitleLabel.foreground": 				"#ffffff",		// PeekViewEditor________________, FG, __________,
+		"peekViewEditorStickyScroll.background": 		"#000000",		// PeekViewEditor:StickyScroll___, BG, __________,
+		"peekViewEditorStickyScrollGutter.background": 	"#000000",		// PeekViewEditor:StickyScroll___, BG, __________,
 
-		// ===========================
-		// MINIMAP -------------------
-		// ===========================
+		// ==========================================================================================
+		// MINIMAP ----------------------------------------------------------------------------------
+		// ==========================================================================================
 
-		"minimap.background":					"#000000",
-		"minimap.foregroundOpacity":			"#000000ff",
-		"minimap.findMatchHighlight":			"#ffffff",		//find
-		"minimap.selectionHighlight":			"#aea79f7f",	//selection
-		"minimap.errorHighlight":				"#ff0000cf",
-		"minimap.warningHighlight":				"#ffff00cf",
+		"minimap.background":					"#000000",		// Minimap_______________________, BG, __________,
+		"minimap.foregroundOpacity":			"#000000ff",	// Minimap_______________________, BG, __________,
+		"minimap.findMatchHighlight":			"#ffffff",		// Minimap:Find__________________, BG, __________,
+		"minimap.selectionHighlight":			"#aea79f7f",	// Minimap:Selection_____________, BG, _____[2nd],
+		"minimap.errorHighlight":				"#ff0000cf",	// Minimap_______________________, BG, ___[error],
+		"minimap.warningHighlight":				"#ffff00cf",	// Minimap_______________________, BG, _[warning],
 
-		"minimapSlider.background":				"#3737377f", //3rd
-		"minimapSlider.hoverBackground":		"#3737377f", //3rd
-		"minimapSlider.activeBackground":		"#3737377f", //3rd
+		"minimapSlider.background":				"#3737377f",	// Minimap_______________________, BG, _____[3rd],
+		"minimapSlider.hoverBackground":		"#3737377f",	// Minimap_______________________, BG, _____[3rd],
+		"minimapSlider.activeBackground":		"#3737377f",	// Minimap_______________________, BG, _____[3rd],
 
-		"minimapGutter.addedBackground":		"#7fff00cf",	// git
-		"minimapGutter.modifiedBackground":		"#00ffffcf",	// git
-		"minimapGutter.deletedBackground":		"#ff007fcf",	// git
+		"minimapGutter.addedBackground":		"#7fff00cf",	// Minimap_______________________, BG, _____[new],
+		"minimapGutter.modifiedBackground":		"#00ffffcf",	// Minimap_______________________, BG, [modified],
+		"minimapGutter.deletedBackground":		"#ff007fcf",	// Minimap_______________________, BG, _[deleted],
 
-		// ===========================
-		// DEBUG + DEBUG ICONS -------
-		// ===========================
+		// ==========================================================================================
+		// DEBUG + DEBUG ICONS ----------------------------------------------------------------------
+		// ==========================================================================================
 
-		"debugToolBar.background":			"#1f1f1f",
-        "debugView.valueChangedHighlight":	"#4a7bb5",
-        "debugTokenExpression.name":		"#cf9363",
-        "debugTokenExpression.value":		"#4bbd9b",
-        "debugTokenExpression.string":		"#4bbd9b",
-        "debugTokenExpression.boolean":		"#4bbd9b",
-        "debugTokenExpression.number":		"#4bbd9b",
+		"debugToolBar.background":							"#1f1f1f",		// Debug_________________________, FG, ____[bg-2],
+        "debugView.valueChangedHighlight":					"#00ffffcf",	// Debug_________________________, FG, [modified],
+        "debugTokenExpression.name":						"#cf9363",		// Debug_________________________, FG, ____[ROOT],
+        "debugTokenExpression.value":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
+        "debugTokenExpression.string":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
+        "debugTokenExpression.boolean":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
+        "debugTokenExpression.number":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
 
         // "debugIcon.breakpointForeground":				"#00ff00",
-        "debugIcon.breakpointDisabledForeground":			"#2f2f2f",
-        "debugIcon.breakpointUnverifiedForeground":			"#2f2f2f",
-        "debugIcon.breakpointCurrentStackframeForeground":	"#ffffff",
+        "debugIcon.breakpointDisabledForeground":			"#2f2f2f",		// DebugIcon_____________________, FG, __[border],
+        "debugIcon.breakpointUnverifiedForeground":			"#2f2f2f",		// DebugIcon_____________________, FG, __[border],
+        "debugIcon.breakpointCurrentStackframeForeground":	"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.startForeground":						"#ffffff",		// Debug_________________________, FG, __________,
+        "debugIcon.pauseForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stopForeground":							"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.disconnectForeground":					"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.restartForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepOverForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepIntoForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepOutForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.continueForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepBackForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
 		
-        "debugIcon.startForeground":						"#ffffff",
-        "debugIcon.pauseForeground":						"#ffffff",
-        "debugIcon.stopForeground":							"#ffffff",
-        "debugIcon.disconnectForeground":					"#ffffff",
-        "debugIcon.restartForeground":						"#ffffff",
-        "debugIcon.stepOverForeground":						"#ffffff",
-        "debugIcon.stepIntoForeground":						"#ffffff",
-        "debugIcon.stepOutForeground":						"#ffffff",
-        "debugIcon.continueForeground":						"#ffffff",
-        "debugIcon.stepBackForeground":						"#ffffff",
-		
-        "debugConsole.infoForeground":						"#007fffcf",
-		"debugConsole.warningForeground":					"#ffff00cf",
-        "debugConsole.errorForeground":						"#ff0000cf",
+        "debugConsole.infoForeground":						"#007fffcf",	// DebugConsole__________________, FG, ____[info],
+		"debugConsole.warningForeground":					"#ffff00cf",	// DebugConsole__________________, FG, _[warning],
+        "debugConsole.errorForeground":						"#ff0000cf",	// DebugConsole__________________, FG, ___[error],
 
+		// ==========================================================================================
+		// GIT + SOURCE CONTROL GRAPH + DIFF EDITOR + MERGE CONFLICTS -------------------------------
+		// ==========================================================================================
+        "gitDecoration.addedResourceForeground":			"#7fff00cf",	// Git___________________________, FG, _____[new],
+        "gitDecoration.untrackedResourceForeground":		"#7fff00cf",	// Git___________________________, FG, _____[new],
+        "gitDecoration.submoduleResourceForeground":		"#7fff00cf",	// Git___________________________, FG, _____[new],
+        "gitDecoration.modifiedResourceForeground":			"#00ffffcf",	// Git___________________________, FG, [modified],
+        "gitDecoration.renamedResourceForeground":			"#00ffffcf",	// Git___________________________, FG, [modified],
+        "gitDecoration.stageModifiedResourceForeground":	"#00ffffcf",	// Git___________________________, FG, [modified],
+        "gitDecoration.deletedResourceForeground":			"#ff007fcf",	// Git___________________________, FG, _[deleted],
+        "gitDecoration.stageDeletedResourceForeground":		"#ff007fcf",	// Git___________________________, FG, _[deleted],
+        "gitDecoration.ignoredResourceForeground":			"#4f4f4f",		// Git___________________________, FG, [disabled],
+        "gitDecoration.conflictingResourceForeground":		"#ff0000cf",	// Git___________________________, FG, ___[error],
 
-		
-		
-		
-		// ===========================
-		// GIT + SOURCE CONTROL GRAPH + DIFF EDITOR + MERGE CONFLICTS -----------------------
-		// ===========================
-        "gitDecoration.addedResourceForeground":			"#7fff00cf",
-        "gitDecoration.untrackedResourceForeground":		"#7fff00cf",
-        "gitDecoration.submoduleResourceForeground":		"#7fff00cf",
-        "gitDecoration.modifiedResourceForeground":			"#00ffffcf",
-        "gitDecoration.renamedResourceForeground":			"#00ffffcf",
-        "gitDecoration.stageModifiedResourceForeground":	"#00ffffcf",
-        "gitDecoration.deletedResourceForeground":			"#ff007fcf",
-        "gitDecoration.stageDeletedResourceForeground":		"#ff007fcf",
-        "gitDecoration.ignoredResourceForeground":			"#4f4f4f",		// disabled
-        "gitDecoration.conflictingResourceForeground":		"#ff0000cf",	// error
-        // "git.blame.editorDecorationForeground":			"#ff00ff" 		 //  ???
-
-        "scmGraph.foreground1": "#007fff",//ffaf00
-        "scmGraph.foreground2": "#ffaf00",//ff007f
-        "scmGraph.foreground3": "#ff6f00",//00cfff
-        "scmGraph.foreground4": "#ff007f",//007fff
-        "scmGraph.foreground5": "#7f00ff",//7f00ff
-        "scmGraph.historyItemRefColor": "#007fff",
-        "scmGraph.historyItemRemoteRefColor": "#00cfff",    // link/remote
-        // "scmGraph.historyItemBaseRefColor": "#ff00ff",
-        "scmGraph.historyItemHoverAdditionsForeground": "#7fff00cf",
-        "scmGraph.historyItemHoverDeletionsForeground": "#ff0000cf",
-        "scmGraph.historyItemHoverLabelForeground":        "#ffffff",
-        "scmGraph.historyItemHoverDefaultLabelForeground": "#ffffff",
-        "scmGraph.historyItemHoverDefaultLabelBackground": "#007fffcf", // info
+        "scmGraph.historyItemRefColor":						"#007fff",		// SourceControlGraph____________, __, ____[BLUE],
+        "scmGraph.foreground1":								"#007fff",		// SourceControlGraph____________, FG, ____[BLUE],
+        "scmGraph.foreground2":								"#ffaf00",		// SourceControlGraph____________, FG, __[YELLOW],
+        "scmGraph.foreground3":								"#ff6f00",		// SourceControlGraph____________, FG, __[ORANGE],
+        "scmGraph.foreground4":								"#ff007f",		// SourceControlGraph____________, FG, ____[PINK],
+        "scmGraph.foreground5":								"#7f00ff",		// SourceControlGraph____________, __, __[PURPLE],
+        "scmGraph.historyItemRemoteRefColor":				"#00cfff",		// SourceControlGraph:Remote_____, __, _____[web],
+		"scmGraph.historyItemHoverAdditionsForeground":		"#7fff00cf",	// SourceControlGraph____________, FG, _____[new],
+        "scmGraph.historyItemHoverDeletionsForeground":		"#ff0000cf",	// SourceControlGraph____________, FG, _[deleted],
+        "scmGraph.historyItemHoverLabelForeground":			"#ffffff",		// SourceControlGraph____________, FG, __________,
+        "scmGraph.historyItemHoverDefaultLabelForeground":	"#ffffff",		// SourceControlGraph____________, FG, __________,
+        "scmGraph.historyItemHoverDefaultLabelBackground":	"#007fffcf",	// SourceControlGraph____________, FG, ____[info],
     
-        "diffEditor.insertedTextBorder": "#99999900",
-        "diffEditor.insertedTextBackground": "#7fff003f",
-        "diffEditor.insertedLineBackground": "#7fff003f",
-        "diffEditorOverview.insertedForeground": "#7fff003f",
-        "diffEditorGutter.insertedLineBackground": "#99999900",
-        "diffEditor.removedTextBorder": "#99999900",
-        "diffEditor.removedTextBackground": "#ff00003f",
-        "diffEditor.removedLineBackground": "#ff00003f",
-        "diffEditorOverview.removedForeground": "#ff00003f",
-        "diffEditorGutter.removedLineBackground": "#99999900",
-        "diffEditor.border": "#aea79f",
-        "diffEditor.diagonalFill": "#2f2f2f",
-        // "diffEditor.move.border": "#ff00ff",
-        // "diffEditor.moveActive.border": "#ff00ff",
-        // "diffEditor.unchangedRegionBackground": "#ff00ff",
-        // "diffEditor.unchangedRegionForeground": "#ff00ff",
-        // "diffEditor.unchangedRegionShadow": "#ff00ff",
-        // "diffEditor.unchangedCodeBackground": "#ff00ff",
-		
+        "diffEditor.insertedTextBackground":				"#7fff003f",	// DiffEditor____________________, BG, _____[new],
+        "diffEditor.insertedLineBackground":				"#7fff003f",	// DiffEditor____________________, BG, _____[new],
+        "diffEditorOverview.insertedForeground":			"#7fff003f",	// DiffEditor____________________, FG, _____[new],
+        "diffEditor.removedTextBackground":					"#ff00003f",	// DiffEditor____________________, BG, _[deleted],
+        "diffEditor.removedLineBackground":					"#ff00003f",	// DiffEditor____________________, BG, _[deleted],
+        "diffEditorOverview.removedForeground":				"#ff00003f",	// DiffEditor____________________, FG, _[deleted],
+        "diffEditor.insertedTextBorder":					"#99999900",	// DiffEditor____________________, BR, ----------,
+        "diffEditorGutter.insertedLineBackground":			"#99999900",	// DiffEditor____________________, BG, ----------,
+        "diffEditor.removedTextBorder":						"#99999900",	// DiffEditor____________________, BR, ----------,
+        "diffEditorGutter.removedLineBackground":			"#99999900",	// DiffEditor____________________, BG, ----------,
+        "diffEditor.border":								"#aea79f",		// DiffEditor____________________, BR, _____[2nd],
+        "diffEditor.diagonalFill":							"#2f2f2f",		// DiffEditor____________________, __, __[border],
 
- 		"merge.currentHeaderBackground": "#7fff007f",
-        "merge.currentContentBackground": "default",
-        "merge.incomingHeaderBackground": "#00ffff7f",
-        "merge.incomingContentBackground": "default",
-        // "merge.commonHeaderBackground": "#ff00ff",
-        // "merge.commonContentBackground": "#ff00ff",
-        "merge.border": "#99999900",
-        // "mergeEditor.change.background": "#ff00ff",
-        // "mergeEditor.change.wordBackground": "#ff00ff",
-        // "mergeEditor.changeBase.background": "#ff00ff",
-        // "mergeEditor.changeBase.wordBackground": "#ff00ff",
-        // "mergeEditor.conflict.handled.minimapOverViewRuler": "#ff00ff",
-        // "mergeEditor.conflict.handled.unfocused": "#ff00ff",
-        // "mergeEditor.conflict.handled.focused": "#ff00ff",
-        // "mergeEditor.conflict.unhandled.minimapOverViewRuler": "#ff00ff",
-        // "mergeEditor.conflict.unhandled.unfocused": "#ff00ff",
-        // "mergeEditor.conflict.unhandled.focused": "#ff00ff",
-        // "mergeEditor.conflictingLines.background": "#ff00ff"
-
-
-
-
-
-
-		
-		
-		// SNIPPETS COLORS
-        "editor.snippetTabstopHighlightBackground": "#373737",
-        "editor.snippetTabstopHighlightBorder": "#99999900",
-        "editor.snippetFinalTabstopHighlightBackground": "#99999900",
-        "editor.snippetFinalTabstopHighlightBorder": "#373737",
-
-        // ACTION BAR COLORS
-        "actionBar.toggledBackground": "#373737",
-
-        // SIMPLE FIND WIDGET COLORS
-        "simpleFindWidget.sashBorder": "#99999900",
-
-        // GAUGE COLORS
-        // "gauge.background": "#ff00ff",
-        // "gauge.foreground": "#ff00ff",
-        // "gauge.border": "#ff00ff",
-        // "gauge.warningBackground": "#ff00ff",
-        // "gauge.warningForeground": "#ff00ff",
-        // "gauge.errorBackground": "#ff00ff",
-        // "gauge.errorForeground": "#ff00ff",
-
-        // COMMENTS VIEW COLORS
-        // "commentsView.resolvedIcon": "#ff00ff",
-        // "commentsView.unresolvedIcon": "#ff00ff"
-		
-
-		// WINDOW BORDER 				... (X) CUSTOM
+ 		"merge.currentHeaderBackground":					"#7fff007f",	// Merge_________________________, BG, _____[new],
+		"merge.incomingHeaderBackground":					"#00ffff7f",	// Merge_________________________, BG, [modified],
+        "merge.currentContentBackground":					"default",		 // Merge_________________________, BG, __________,
+        "merge.incomingContentBackground":					"default",		 // Merge_________________________, BG, __________,
+        "merge.border":										"#99999900",	// Merge_________________________, BR, ----------,
 
 		// CHAT COLORS					... (X)
 		// AGENT SESSIONS COLORS		... (X)
@@ -858,16 +838,17 @@
 		// PORTS COLORS					... (X)
 
 		// MARKDOWN						... (X)
+
+		// ==========================================================================================
+		// SNIPPETS ---------------------------------------------------------------------------------
+		// ==========================================================================================
+
+        "editor.snippetTabstopHighlightBackground":			"#373737",		// Snippet_______________________, BG, _____[3rd],
+        "editor.snippetFinalTabstopHighlightBorder":		"#373737",		// Snippet_______________________, BR, _____[3rd],
+        "editor.snippetTabstopHighlightBorder":				"#99999900",	// Snippet_______________________, BR, ----------,
+        "editor.snippetFinalTabstopHighlightBackground":	"#99999900",	// Snippet_______________________, BG, ----------,
+	
 	},
-
-    // GRAY     "#2f2f2f"
-
-	// CARAMEL  "#cf9363"
-    // CREAM    "#e5e2b1"
-
-	// CHERRY   "#b5327c" / "#c53185"
-    // MINT     "#4bbd9b"
-    // NAVY     "#4a7bb5"
 
 	"tokenColors": [
 		{
@@ -928,7 +909,7 @@
 				"entity.name.function",	// function name
 			],
 			"settings": {
-				"foreground": "#b5327c" //b5327c
+				"foreground": "#b5327c"
 			}
 		},
 		{
@@ -942,7 +923,7 @@
 				"keyword.other.unit",				// 0x, f			
 			],
 			"settings": {
-				"foreground": "#4bbd9b" //4bbd9b
+				"foreground": "#4bbd9b"
 			}
 		},
 		{
@@ -965,7 +946,7 @@
 				"punctuation.separator.colon.access",
 			],
 			"settings": {
-				"foreground": "#4a7bb5" //4a7bb5
+				"foreground": "#4a7bb5"
 			}
 		},
 		{
@@ -1412,6 +1393,8 @@
 	]
 }
 
+// WINDOW BORDER 				... (X) CUSTOM
+
 // "modernEditorTab.activeActionBackground": "#ff0000",		// ?
 // "modernEditorTab.inactiveBackground": "#ff0000",			// ?
 // "modernEditorTab.hoverBackground": "#ff0000",			// ?
@@ -1631,9 +1614,46 @@
 
 
 
+// "git.blame.editorDecorationForeground": "#ff00ff" 		 //  ???
+
+// "scmGraph.historyItemBaseRefColor": "#ff00ff",
+
+// "diffEditor.move.border": "#ff00ff",
+// "diffEditor.moveActive.border": "#ff00ff",
+// "diffEditor.unchangedRegionBackground": "#ff00ff",
+// "diffEditor.unchangedRegionForeground": "#ff00ff",
+// "diffEditor.unchangedRegionShadow": "#ff00ff",
+// "diffEditor.unchangedCodeBackground": "#ff00ff",
+
+// "merge.commonHeaderBackground": "#ff00ff",
+// "merge.commonContentBackground": "#ff00ff",
+// "mergeEditor.change.background": "#ff00ff",
+// "mergeEditor.change.wordBackground": "#ff00ff",
+// "mergeEditor.changeBase.background": "#ff00ff",
+// "mergeEditor.changeBase.wordBackground": "#ff00ff",
+// "mergeEditor.conflict.handled.minimapOverViewRuler": "#ff00ff",
+// "mergeEditor.conflict.handled.unfocused": "#ff00ff",
+// "mergeEditor.conflict.handled.focused": "#ff00ff",
+// "mergeEditor.conflict.unhandled.minimapOverViewRuler": "#ff00ff",
+// "mergeEditor.conflict.unhandled.unfocused": "#ff00ff",
+// "mergeEditor.conflict.unhandled.focused": "#ff00ff",
+// "mergeEditor.conflictingLines.background": "#ff00ff"
 
 
 
+
+// GAUGE COLORS
+// "gauge.background": "#ff00ff",
+// "gauge.foreground": "#ff00ff",
+// "gauge.border": "#ff00ff",
+// "gauge.warningBackground": "#ff00ff",
+// "gauge.warningForeground": "#ff00ff",
+// "gauge.errorBackground": "#ff00ff",
+// "gauge.errorForeground": "#ff00ff",
+
+// COMMENTS VIEW COLORS
+// "commentsView.resolvedIcon": "#ff00ff",
+// "commentsView.unresolvedIcon": "#ff00ff"
 
 
 
