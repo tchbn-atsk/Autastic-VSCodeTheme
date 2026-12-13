@@ -781,6 +781,13 @@
         "merge.incomingContentBackground":					"default",		 // Merge_________________________, BG, __________,
         "merge.border":										"#99999900",	// Merge_________________________, BR, ----------,
 
+		
+		// NOTEBOOK COLORS				... (X)
+		// CHART COLORS					... (X)
+		// PORTS COLORS					... (X)
+		
+		// MARKDOWN						... (X)
+		
 		// CHAT COLORS					... (X)
 		// AGENT SESSIONS COLORS		... (X)
 		// PANEL CHAT COLORS			... (X)
@@ -788,12 +795,6 @@
 		
 		// TESTING COLORS				... (X)
 		// INTEGRATED TERMINAL			... (X)
-
-		// NOTEBOOK COLORS				... (X)
-		// CHART COLORS					... (X)
-		// PORTS COLORS					... (X)
-
-		// MARKDOWN						... (X)
 
 		// ==========================================================================================
 		// SNIPPETS ---------------------------------------------------------------------------------

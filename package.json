@@ -1,8 +1,9 @@
 {
   "name": "autastic",
   "displayName": "[Au]tastic",
-  "description": "New minimalistic theme.",
+  "description": "Minimalistic theme",
   "version": "0.1.6",
+  "icon": "icon.png",
 
   "publisher": "tchbn-atsk",
   "repository": {
