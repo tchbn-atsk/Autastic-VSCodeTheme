@@ -2,6 +2,8 @@
 	// selection?
 	
 	// debugIcon.startForeground
+
+	// zaznaczanie ikonek, typu np tylko obramowka (LIST)
 	
 	// ======================
 	// INFORMATION
@@ -14,6 +16,8 @@
 	// ---
 	// __[accent]	#e95420
 	// _____[2nd]	#aea79f
+	// ___[hover]	#2f2f2f
+	// __[active]	#373737
 	//
 	// [disabled]	#4f4f4f
 	// __[border]	#2f2f2f
@@ -109,7 +113,7 @@
 		// ==========================================================================================
 
 		"textBlockQuote.background":				"#1f1f1f",	// BlockQuote____________________, BG, ____[bg-2],
-		"textBlockQuote.border":					"#2f2f2f",	// BlockQuote____________________, BR, __[border],
+		"textBlockQuote.border":					"#e9aa4c",	// BlockQuote____________________, BR, __[border],
 
 		"textLink.foreground":						"#00cfff",	// Text:Link_____________________, FG, _____[web],
 		"textLink.activeForeground":				"#00cfff",	// Text:Link_____________________, FG, _____[web], -"active"
@@ -162,7 +166,7 @@
 		"input.placeholderForeground":		"#4f4f4f",		// Input_________________________, FG, [disabled], -"placeholder"
 		"inputOption.activeBackground": 	"#373737",		// InputOption___________________, BG, _____[3rd], -"active"
 		"inputOption.activeForeground":		"#ffffff",		// InputOption___________________, FG, __________, -"active"
-		"inputOption.hoverBackground":		"#2f2f2f",		// InputOption___________________, BG, __[border], -"hover"
+		"inputOption.hoverBackground":		"#e95420",		// InputOption___________________, BG, __[border], -"hover"
 		"inputOption.activeBorder": 		"#99999900",	// InputOption___________________, BR, ----------, -"active"
 
 		// ==========================================================================================
@@ -356,11 +360,12 @@
         "notificationCenter.border":			"#aea79f",		// NotificationCenter____________, BR, _____[2nd],
         "notificationCenterHeader.background":	"#000000",		// NotificationCenter____________, BG, __________,
         "notificationCenterHeader.foreground":	"#ffffff",		// NotificationCenter____________, FG, __________,
-        "notifications.background":				"#000000",		// Notification__________________, BG, __________,
+        "notifications.background":				"#1f1f1f",		// Notification__________________, BG, __________,
         "notifications.foreground":				"#ffffff",		// Notification__________________, FG, __________,
         "notifications.border":					"#aea79f",		// Notification__________________, BR, _____[2nd],
         "notificationLink.foreground":			"default",	 	 // Notification:Link_____________, FG, __________,
-	
+		"notificationToast.border":				"default",		 // Notification__________________, BR, __________,
+
 		"notificationsErrorIcon.foreground":	"#ff0000cf",	// Notification:Error____________, __, ___[error],
 		"notificationsWarningIcon.foreground":	"#ffff00cf",	// Notification:Warning__________, __, _[warning],
 		"notificationsInfoIcon.foreground":		"#007fffcf",	// Notification:Info_____________, __, ____[info],
@@ -716,20 +721,19 @@
         "debugTokenExpression.boolean":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
         "debugTokenExpression.number":						"#4bbd9b",		// Debug_________________________, FG, __[LEAVES],
 
-        // "debugIcon.breakpointForeground":				"#00ff00",
         "debugIcon.breakpointDisabledForeground":			"#2f2f2f",		// DebugIcon_____________________, FG, __[border],
         "debugIcon.breakpointUnverifiedForeground":			"#2f2f2f",		// DebugIcon_____________________, FG, __[border],
         "debugIcon.breakpointCurrentStackframeForeground":	"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.startForeground":						"#ffffff",		// Debug_________________________, FG, __________,
-        // "debugIcon.pauseForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.stopForeground":							"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.disconnectForeground":					"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.restartForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.stepOverForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.stepIntoForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.stepOutForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.continueForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
-        // "debugIcon.stepBackForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.startForeground":						"#ffffff",		// Debug_________________________, FG, __________,
+        "debugIcon.pauseForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stopForeground":							"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.disconnectForeground":					"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.restartForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepOverForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepIntoForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepOutForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.continueForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
+        "debugIcon.stepBackForeground":						"#ffffff",		// DebugIcon_____________________, FG, __________,
 		
         "debugConsole.infoForeground":						"#007fffcf",	// DebugConsole__________________, FG, ____[info],
 		"debugConsole.warningForeground":					"#ffff00cf",	// DebugConsole__________________, FG, _[warning],
@@ -780,22 +784,7 @@
         "merge.currentContentBackground":					"default",		 // Merge_________________________, BG, __________,
         "merge.incomingContentBackground":					"default",		 // Merge_________________________, BG, __________,
         "merge.border":										"#99999900",	// Merge_________________________, BR, ----------,
-
 		
-		// NOTEBOOK COLORS				... (X)
-		// CHART COLORS					... (X)
-		// PORTS COLORS					... (X)
-		
-		// MARKDOWN						... (X)
-		
-		// CHAT COLORS					... (X)
-		// AGENT SESSIONS COLORS		... (X)
-		// PANEL CHAT COLORS			... (X)
-		// INLINE CHAT COLORS			... (X)
-		
-		// TESTING COLORS				... (X)
-		// INTEGRATED TERMINAL			... (X)
-
 		// ==========================================================================================
 		// SNIPPETS ---------------------------------------------------------------------------------
 		// ==========================================================================================
@@ -805,6 +794,26 @@
         "editor.snippetTabstopHighlightBorder":				"#99999900",	// Snippet_______________________, BR, ----------,
         "editor.snippetFinalTabstopHighlightBackground":	"#99999900",	// Snippet_______________________, BG, ----------,
 	
+		// ==========================================================================================
+		// NOTEBOOK ---------------------------------------------------------------------------------
+		// ==========================================================================================
+
+		"notebook.editorBackground":					"default",		 // Notebook______________________, BG, __________,
+        "notebook.cellBorderColor":						"#2f2f2f",		// Notebook______________________, BR, __[border],
+        "notebook.cellHoverBackground":					"#99999900",	// Notebook______________________, BR, ----------,
+        "notebook.cellToolbarSeparator":				"#aea79f",		// Notebook______________________, BG, _____[2nd],
+        "notebook.cellEditorBackground":				"default",		 // Notebook______________________, BG, __________,
+        "notebook.focusedCellBackground":				"#99999900",	// Notebook______________________, BG, ----------,,
+        "notebook.focusedCellBorder":					"#aea79f",		// Notebook______________________, BR, _____[2nd],
+        "notebook.focusedEditorBorder":					"#aea79f",		// Notebook______________________, BR, _____[2nd],
+        "notebook.inactiveFocusedCellBorder":			"default",		 // Notebook______________________, RG, __________,
+        "notebook.outputContainerBackgroundColor":		"#1f1f1f",		// Notebook______________________, BG, ____[bg-2],
+        "notebookStatusErrorIcon.foreground":			"#ff0000cf",	// Notebook______________________, FG, ___[error],
+        "notebookStatusSuccessIcon.foreground":			"#7fff00cf",	// Notebook______________________, FG, _____[new],
+        "notebookScrollbarSlider.activeBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
+        "notebookScrollbarSlider.background":			"default",		 // Notebook:ScrollBar____________, BG, __________,
+        "notebookScrollbarSlider.hoverBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
+        
 	},
 
 	"tokenColors": [
@@ -824,7 +833,7 @@
 				"variable",
 				"variable.other",				// normal variables
 				"variable.other.property",		// properties and class variables
-				"variable.other.enummember"	// enum variables
+				"variable.other.enummember"		// enum variables
 			],
 			"settings": {
 				"foreground": "#ffffff"
@@ -838,20 +847,20 @@
 				"punctuation.definition.directive",	// #include, #define
 				"keyword.control.directive",		// # in #include
 
-				"storage.type",	// 'enum', 'class', 'struct', 'public', 'private'
+				"storage.type",						// 'enum', 'class', 'struct', 'public', 'private'
 				"support.type",
 
-				"entity.name.namespace",	// std::
-				"punctuation.terminator",	// ;
+				"entity.name.namespace",			// std::
+				"punctuation.terminator",			// ;
 
-				"punctuation.separator",		// :: : . ->
-				"keyword.operator.arithmetic",	// +-*/
-				"keyword.operator.assignment",	// = += -=
-				"keyword.operator.increment",	// ++
+				"punctuation.separator",			// :: : . ->
+				"keyword.operator.arithmetic",		// +-*/
+				"keyword.operator.assignment",		// = += -=
+				"keyword.operator.increment",		// ++
 				
-				"keyword.operator.comparison",	// == != < > <= >=
-				"keyword.operator.logical",		// && ||
-				"keyword.operator.ternary",		// ? :
+				"keyword.operator.comparison",		// == != < > <= >=
+				"keyword.operator.logical",			// && ||
+				"keyword.operator.ternary",			// ? :
 
 				"entity.name.type",
 				"entity.other.inherited-class",
@@ -894,7 +903,6 @@
 				"storage.modifier",				// virtual, const, static, *
 				"keyword.operator.bitwise",		// &
 				"constant.character.escape",	// \n \t but as character
-				"constant.character.escape.cpp",
 
 				"punctuation.section.parens.begin.bracket.round",
 				"punctuation.section.parens.end.bracket.round",
@@ -1350,395 +1358,274 @@
 	]
 }
 
+// ==========================================================================================
+// UNUSED -----------------------------------------------------------------------------------
+// ==========================================================================================
 // WINDOW BORDER 				... (X) CUSTOM
 
-// "modernEditorTab.activeActionBackground": "#ff0000",		// ?
-// "modernEditorTab.inactiveBackground": "#ff0000",			// ?
-// "modernEditorTab.hoverBackground": "#ff0000",			// ?
-// "modernEditorTab.activeHoverBackground": "#ff0000",		// ?
-// "modernEditorTab.selectedActionBackground": "#ff0000",	// ?
-
-
-// "textCodeBlock.background": "#00FF00",	// ?
-// "textPreformat.border": "#ff00ff"		// ?
-// "textSeparator.foreground": "#00ff00",	// ?
-
-// "extensionBadge.remoteForeground": "#00ff00",
-// "extensionBadge.remoteBackground": "#00ff00",
-// "extensionIcon.privateForeground": "#00ff00",
-// "mcpIcon.starForeground": "#00ff00",
-
-
-// "editorActionList.background":		"#ff0000",	// ?
-// "editorActionList.foreground":		"#ff0000",	// ?
-// "editorActionList.focusForeground":	"#ff0000",	// ?
-// "editorActionList.focusBackground":	"#ff0000",	// ?
-
-
-// "checkbox.selectBackground":	"#ff0000", // ?
-// "checkbox.selectBorder":		"#ff0000", // ?
-
-// "radio.activeForeground": "#ff0000",
-// "radio.activeBackground": "#ff0000",
-// "radio.activeBorder": "#ff0000",
-// "radio.inactiveForeground": "#ff0000",
-// "radio.inactiveBackground": "#ff0000",
-// "radio.inactiveBorder": "#ff0000",
-// "radio.inactiveHoverBackground": "#ff0000",
-
-
-// "inputValidation.errorBackground": "#ff0000",
-// "inputValidation.errorForeground": "#ff0000",
-// "inputValidation.errorBorder": "#ff0000",
-// "inputValidation.infoBackground": "#ff0000",
-// "inputValidation.infoForeground": "#ff0000",
-// "inputValidation.infoBorder": "#ff0000",
-// "inputValidation.warningBackground": "#ff0000",
-// "inputValidation.warningForeground": "#ff0000",
-// "inputValidation.warningBorder": "#ff0000",
-
-
-// "list.focusHighlightForeground":	"#f0f0f0", // ?
-// "list.highlightForeground":		"#ff0000", // ?
-
-// "list.invalidItemForeground":		"default", // ?
-// "listFilterWidget.background":		"#00ff00", // ?
-// "listFilterWidget.outline":			"#00ff00", // ?
-// "listFilterWidget.noMatchesOutline":	"#00ff00", // ?
-// "listFilterWidget.shadow":			"#00ff00", // ?
-
-// "list.filterMatchBackground":		"#00ff00", // ?
-// "list.filterMatchBorder":			"#00ff00", // ?
-// "list.deemphasizedForeground":		"#00ff00", // ?
-// "list.dropBetweenBackground":		"#00ff00", // ?
-
-
-// "activityWarningBadge.foreground": "#ff0000",
-// "activityWarningBadge.background": "#ff0000",
-// "activityErrorBadge.foreground": "#ff0000",
-// "activityErrorBadge.background": "#ff0000",
-
-// "modernActivityBarItem.activeBackground": "#00ff00",  // BG, ACTIVE _____ ITEM (doesn't work)
-
-// "activityBar.foreground": "#ffffff", // (overwritten by 'modernActivityBar')
-// "activityBar.background": "#ff0000", // (overwritten by 'modernActivityBar')
-
-// "activityBarTop.background":			"#000000",	// BG (doesn't work))
-// "activityBar.border":			"#ff0000",	// (doesn't work)
-// "activityBar.activeBorder":		"#ff0000",	// (doesn't work)
-// "activityBar.activeFocusBorder":	"#ff0000",	// (doesn't work)
-// "activityBarTop.activeBackground":		"#99999900",	// (doesn't work)
-// "activityBarTop.activeBorder": "#ff0000",	// (doesn't work)
-
-
-// "sideBar.border": "#00ff00", // (doesn't work)
-// "sideBarSectionHeader.background": "#ff00ff", // (doesn't work)
-// "sideBarActivityBarTop.border": "#FF00FF", // ?
-
-
-// "profileBadge.background": "#ff0000", // ?
-// "profileBadge.foreground": "#ff0000", // ?
-
-
-		// "tab.lastPinnedBorder":				"#ff0000",	// (doesn't work)
-// "tab.selectedBorderTop":				"#ff00ff",	// (doesn't work)
-
-// "tab.activeBorderTop":				"#ff0000",	// ?
-// "tab.unfocusedActiveBorderTop":		"#ff0000",	// ?
-
-// "tab.activeBackground":				"#ff0000",	// (doesn't work)
-// "tab.inactiveBackground":			"#ff0000",	// (doesn't work)
-// "tab.unfocusedActiveBackground":		"#ff0000",	// (doesn't work)
-// "tab.unfocusedInactiveBackground":	"#ff0000",	// (doesn't work)
-// "tab.unfocusedActiveForeground":		"#ff0000",	// (doesn't work)
-// "tab.unfocusedInactiveForeground":	"#ff0000",	// (doesn't work)
-// "tab.hoverBackground":				"#ff0000",	// (doesn't work)
-// "tab.unfocusedHoverBackground":		"#ff0000",	// (doesn't work)
-// "tab.hoverForeground":				"#ff0000",	// (doesn't work)
-// "tab.unfocusedHoverForeground":		"#ff0000",	// (doesn't work)
-
-// "tab.activeModifiedBorder":				"#ff0000",	// (doesn't work)
-// "tab.inactiveModifiedBorder":			"#ff0000",	// (doesn't work)
-// "tab.unfocusedActiveModifiedBorder":		"#ff0000",	// (doesn't work)
-// "tab.unfocusedInactiveModifiedBorder":	"#ff0000",	// (doesn't work)
-
-// "editorPane.background":					"#ff0000",	// (doesn't work)
-
-// "editorGroupHeader.tabsBorder":			"#2f2f2f",		// BR (around tab) (doesn't work?)
-// "editorGroupHeader.noTabsBackground":	"#ff0000",	// ?
-// "editorGroup.focusedEmptyBorder":		"#ff0000",	// ?
-
-// "tab.activeForeground":			"#aea79f",	// FG (not active - auto darker) <--
-
-// "tab.selectedBackground": "#e95420",	// BG (selected tabs) (doesn't work)
-// "tab.selectedForeground": "#ffffff",	// FG (selected tabs) (doesn't work)
-
-
-// "panelSectionHeader.background":	"#00ff00", // ?
-// "panelSectionHeader.border":		"#00ff00", // ?
-
-// "panelTitle.activeForeground":	"#00ff00", // ?
-// "panelTitle.activeBorder":		"#00ff00", // ?
-
-
-// // Wskaźnik Remote (lewy dolny róg: WSL, SSH, Dev Containers)
-// "statusBarItem.remoteBackground": "#00ffff",
-// "statusBarItem.remoteForeground": "#00ffff",
-// "statusBarItem.remoteHoverBackground": "#00ffff",
-// "statusBarItem.remoteHoverForeground": "#00ffff",
-
-// // Błędy i ostrzeżenia na pasku stanu (overwritten somehow, no effect)
-// "statusBarItem.errorBackground": "#C7162B",
-// "statusBarItem.errorForeground": "#ffffff",
-// "statusBarItem.errorHoverBackground": "#ffffff",
-// "statusBarItem.errorHoverForeground": "#C7162B",
-
-// "statusBarItem.warningBackground": "#EFB328",
-// "statusBarItem.warningForeground": "#000000",
-// "statusBarItem.warningHoverBackground": "#ffffff",
-// "statusBarItem.warningHoverForeground": "#000000",
-
-// // Tryb offline (overwritten somehow, no effect)
-// "statusBarItem.offlineBackground": "#ff0000",
-// "statusBarItem.offlineForeground": "#7f7f7f",
-// "statusBarItem.offlineHoverBackground": "#ffffff",
-// "statusBarItem.offlineHoverForeground": "#000000",
-
-// "statusBar.border":			"#ff0000", // (doesn't work)
-// "statusBar.noFolderBorder":	"#ff0000", // (doesn't work)
-// "statusBar.debuggingBorder":	"#00ff00", // (doesn't work)
-
-
-// "titleBar.border": "#00ff00", // (doesn't work)
-
-
-// "menu.selectionBackground":	"#00ff00",	// (overwritten)
-// "menu.selectionForeground":	"#00ff00",	// (overwritten)
-// "menu.selectionBorder":		"#00ff00",	// (overwritten)
-
-
-// "commandCenter.background":			"#ff0000",	// (overwritten / doesn't work)
-// "commandCenter.activeBackground":	"#ff0000",	// (doesn't work)
-// "commandCenter.activeBorder":		"#ff0000",	// (doesn't work)
-// "commandCenter.inactiveBorder":		"#1f1f1f",	// (doesn't work)
-// "commandCenter.inactiveForeground":	"#ff0000",	// (doesn't work)
-// "commandCenter.debuggingBackground":	"#ff0000",	// (doesn't work)
-
-
-// "notificationToast.border":	"#00ff00",
-
-
-
-// "quickInputTitle.background":	"#ff0000",	// ?
-// "pickerGroup.foreground":		"#ff0000",	// ?
-
-
-// "walkThrough.embeddedEditorBackground": "#ff0000", // ?
-
-
-// "settings.headerBorder":			"#ff00ff",	// (doesn't work)
-// "settings.dropdownListBorder":	"#00ff00",	// (doesn't work)
-
-
-
-
-
-// "minimap.selectionOccurrenceHighlight": "#ff00ff",
-// "minimap.infoHighlight": "#ff00ff", // ???
-// "minimap.chatEditHighlight": "#00ff00", // ???
-
-// "editorMinimap.inlineChatInserted": "#00ff00", // ???
-
-
-// "debugToolBar.border": "#00ff00",
-// "editor.stackFrameHighlightBackground": "#e5e2b13f",
-// "editor.focusedStackFrameHighlightBackground": "#00ff00",
-// "editor.inlineValuesForeground": "#00ff00",
-// "editor.inlineValuesBackground": "#00ff00",
-// "debugView.exceptionLabelForeground": "#00ff00",
-// "debugView.exceptionLabelBackground": "#00ff00",
-// "debugView.stateLabelForeground": "#00ff00",
-// "debugView.stateLabelBackground": "#00ff00",
-// "debugTokenExpression.error": "#00ff00",
-// "debugTokenExpression.type": "#00ff00",
-
-// "debugIcon.breakpointStackframeForeground": "#00ff00", // ???
-
-// "debugConsole.sourceForeground": "#00ff00", // ???
-// "debugConsoleInputIcon.foreground": "#00ff00" // ???
-
-
-
-
-
-// "git.blame.editorDecorationForeground": "#ff00ff" 		 //  ???
-
-// "scmGraph.historyItemBaseRefColor": "#ff00ff",
-
-// "diffEditor.move.border": "#ff00ff",
-// "diffEditor.moveActive.border": "#ff00ff",
-// "diffEditor.unchangedRegionBackground": "#ff00ff",
-// "diffEditor.unchangedRegionForeground": "#ff00ff",
-// "diffEditor.unchangedRegionShadow": "#ff00ff",
-// "diffEditor.unchangedCodeBackground": "#ff00ff",
-
-// "merge.commonHeaderBackground": "#ff00ff",
-// "merge.commonContentBackground": "#ff00ff",
-// "mergeEditor.change.background": "#ff00ff",
-// "mergeEditor.change.wordBackground": "#ff00ff",
-// "mergeEditor.changeBase.background": "#ff00ff",
-// "mergeEditor.changeBase.wordBackground": "#ff00ff",
-// "mergeEditor.conflict.handled.minimapOverViewRuler": "#ff00ff",
-// "mergeEditor.conflict.handled.unfocused": "#ff00ff",
-// "mergeEditor.conflict.handled.focused": "#ff00ff",
-// "mergeEditor.conflict.unhandled.minimapOverViewRuler": "#ff00ff",
-// "mergeEditor.conflict.unhandled.unfocused": "#ff00ff",
-// "mergeEditor.conflict.unhandled.focused": "#ff00ff",
-// "mergeEditor.conflictingLines.background": "#ff00ff"
-
-
-
-
-
-// "editorRuler.foreground":					"#7f7f7f",		// EditorRuler___________________, FG, ----------, -"unused' (???)
-// "editor.linkedEditingBackground":			"#e954207f",	// Editor________________________, BG, __[accent], -"unused"
-// "editorCodeLens.foreground":				"#373737",		// EditorCodeLens________________, FG, _____[3rd], -"unused"
-
-// "editorOverviewRuler.rangeHighlightForeground": "#ff00ff",
-// "editorOverviewRuler.selectionHighlightForeground": "#ff00ff",
-// "editorOverviewRuler.wordHighlightForeground": "#ff00ff",
-// "editorOverviewRuler.wordHighlightStrongForeground": "#ff00ff",
-// "editorOverviewRuler.wordHighlightTextForeground": "#ff00ff",
-// "editorOverviewRuler.bracketMatchForeground": "#ff00ff",
-// "editorOverviewRuler.inlineChatInserted": "#ff00ff",
-// "editorOverviewRuler.inlineChatRemoved": "#ff00ff",
-// "editorOverviewRuler.commentDraftForeground": "#ff00ff",
-
-// "editorHint.foreground": "#ff00ff",
-// "editorHint.border": "#99999900",
-
-// "editorCommentsWidget.resolvedBorder": "#ff0000",
-// "editorCommentsWidget.unresolvedBorder": "#ff0000",
-// "editorCommentsWidget.rangeBackground": "#ff0000",
-// "editorCommentsWidget.rangeActiveBackground": "#ff0000",
-// "editorCommentsWidget.replyInputBackground": "#ff0000",
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// GAUGE COLORS
-// "gauge.background": "#ff00ff",
-// "gauge.foreground": "#ff00ff",
-// "gauge.border": "#ff00ff",
-// "gauge.warningBackground": "#ff00ff",
-// "gauge.warningForeground": "#ff00ff",
-// "gauge.errorBackground": "#ff00ff",
-// "gauge.errorForeground": "#ff00ff",
-
-// COMMENTS VIEW COLORS
-// "commentsView.resolvedIcon": "#ff00ff",
-// "commentsView.unresolvedIcon": "#ff00ff"
-
-
-
-
-// UNUSED
-
-// "inlineEdit.gutterIndicator.primaryBorder": "#ff00ff",
-// "inlineEdit.gutterIndicator.primaryForeground": "#ff00ff",
-// "inlineEdit.gutterIndicator.primaryBackground": "#ff00ff",
-// "inlineEdit.gutterIndicator.secondaryBorder": "#ff00ff",
-// "inlineEdit.gutterIndicator.secondaryForeground": "#ff00ff",
-// "inlineEdit.gutterIndicator.secondaryBackground": "#ff00ff",
-// "inlineEdit.gutterIndicator.successfulBorder": "#ff00ff",
-// "inlineEdit.gutterIndicator.successfulForeground": "#ff00ff",
-// "inlineEdit.gutterIndicator.successfulBackground": "#ff00ff",
-// "inlineEdit.gutterIndicator.background": "#ff00ff",
-// "inlineEdit.originalBackground": "#ff00ff",
-// "inlineEdit.modifiedBackground": "#ff00ff",
-// "inlineEdit.originalChangedLineBackground": "#ff00ff",
-// "inlineEdit.originalChangedTextBackground": "#ff00ff",
-// "inlineEdit.modifiedChangedLineBackground": "#ff00ff",
-// "inlineEdit.modifiedChangedTextBackground": "#ff00ff",
-// "inlineEdit.originalBorder": "#ff00ff",
-// "inlineEdit.modifiedBorder": "#ff00ff",
-// "inlineEdit.tabWillAcceptModifiedBorder": "#ff00ff",
-// "inlineEdit.tabWillAcceptOriginalBorder": "#ff0000"
-
-
-// "editor.placeholder.foreground": "#ff00ff",
-// "editor.compositionBorder": "#ff00ff",
-// "editorGutter.commentRangeForeground": "#ff00ff",
-// "editorGutter.commentGlyphForeground": "#ff00ff",
-// "editorGutter.commentUnresolvedGlyphForeground": "#ff00ff",
-// "editorGutter.commentDraftGlyphForeground": "#ff00ff",
-// "editorGutter.itemGlyphForeground": "#ff00ff",
-// "editorGutter.itemBackground": "#ff00ff",
-
-
-
-
-
-
-
+// GAUGE COLORS					... (X)
+// COMMENTS VIEW COLORS			... (X)
+
+// TESTING COLORS				... (X)
+// INTEGRATED TERMINAL			... (X)
+// MARKDOWN						... (X)
+// CHART COLORS					... (X)
+// PORTS COLORS					... (X)
+// CHAT COLORS					... (X)
+// AGENT SESSIONS COLORS		... (X)
+// PANEL CHAT COLORS			... (X)
+// INLINE CHAT COLORS			... (X)
+
+
+
+// Activity Bar & Profile
+// "activityBar.foreground":					"#ffffff",		// (overwritten by 'modernActivityBar')
+// "activityBar.background":					"#ff0000",		// (overwritten by 'modernActivityBar')
+// "activityBar.activeBorder":					"#ff0000",		// (doesn't work)
+// "activityBar.activeFocusBorder":				"#ff0000",		// (doesn't work)
+// "activityBar.border":						"#ff0000",		// (doesn't work)
+// "activityBarTop.activeBackground":			"#99999900",	// (doesn't work)
+// "activityBarTop.activeBorder":				"#ff0000",		// (doesn't work)
+// "activityBarTop.background":					"#000000",		// (doesn't work)
+// "activityErrorBadge.background":				"#ff0000",
+// "activityErrorBadge.foreground":				"#ff0000",
+// "activityWarningBadge.background":			"#ff0000",
+// "activityWarningBadge.foreground":			"#ff0000",
+// "modernActivityBarItem.activeBackground":	"#00ff00",		// (doesn't work)
+// "profileBadge.background":					"#ff0000",		// ???
+// "profileBadge.foreground":					"#ff0000",		// ???
+
+// Checkbox, Radio & Input Validation
+// "checkbox.selectBackground":				"#ff0000",	// ???
+// "checkbox.selectBorder":					"#ff0000",	// ???
+// "inputValidation.errorBackground":		"#ff0000",
+// "inputValidation.errorBorder":			"#ff0000",
+// "inputValidation.errorForeground":		"#ff0000",
+// "inputValidation.infoBackground":		"#ff0000",
+// "inputValidation.infoBorder":			"#ff0000",
+// "inputValidation.infoForeground":		"#ff0000",
+// "inputValidation.warningBackground":		"#ff0000",
+// "inputValidation.warningBorder":			"#ff0000",
+// "inputValidation.warningForeground":		"#ff0000",
+// "radio.activeBackground":				"#ff0000",
+// "radio.activeBorder":					"#ff0000",
+// "radio.activeForeground":				"#ff0000",
+// "radio.inactiveBackground":				"#ff0000",
+// "radio.inactiveBorder":					"#ff0000",
+// "radio.inactiveForeground":				"#ff0000",
+// "radio.inactiveHoverBackground":			"#ff0000",
+
+// Debug & Inline Values
+// "debugConsole.sourceForeground":					"#00ff00",	// ???
+// "debugConsoleInputIcon.foreground":				"#00ff00",	// ???
+// "debugIcon.breakpointForeground":				"#00ff00",
+// "debugIcon.breakpointStackframeForeground":		"#ff0000",	// ???
+// "debugTokenExpression.error":					"#00ff00",
+// "debugTokenExpression.type":						"#00ff00",
+// "debugToolBar.border":							"#00ff00",
+// "debugView.exceptionLabelBackground":			"#00ff00",
+// "debugView.exceptionLabelForeground":			"#00ff00",
+// "debugView.stateLabelBackground":				"#00ff00",
+// "debugView.stateLabelForeground":				"#00ff00",
+// "editor.focusedStackFrameHighlightBackground":	"#00ff00",
+// "editor.inlineValuesBackground":					"#ff0000",
+// "editor.inlineValuesForeground":					"#00ff00",
+// "editor.stackFrameHighlightBackground":			"#e5e2b13f",
+
+// Editor, Gutter, Overview Ruler & Comments
+// "editor.compositionBorder":								"#ff00ff",
+// "editor.linkedEditingBackground":						"#e954207f",	// ???
+// "editor.placeholder.foreground":							"#ff00ff",
+// "editorActionList.background":							"#ff0000",		// ???
+// "editorActionList.focusBackground":						"#ff0000",		// ???
+// "editorActionList.focusForeground":						"#ff0000",		// ???
+// "editorActionList.foreground":							"#ff0000",		// ???
+// "editorCodeLens.foreground":								"#373737",		// ???
+// "editorCommentsWidget.rangeActiveBackground":			"#ff0000",
+// "editorCommentsWidget.rangeBackground":					"#ff0000",
+// "editorCommentsWidget.replyInputBackground":				"#ff0000",
+// "editorCommentsWidget.resolvedBorder":					"#ff0000",
+// "editorCommentsWidget.unresolvedBorder":					"#ff0000",
+// "editorGroup.focusedEmptyBorder":						"#ff0000",		// ???
+// "editorGroupHeader.noTabsBackground":					"#ff0000",		// ???
+// "editorGroupHeader.tabsBorder":							"#2f2f2f",		// (doesn't work)
+// "editorGutter.commentDraftGlyphForeground":				"#ff00ff",
+// "editorGutter.commentGlyphForeground":					"#ff00ff",
+// "editorGutter.commentRangeForeground":					"#ff00ff",
+// "editorGutter.commentUnresolvedGlyphForeground":			"#ff00ff",
+// "editorGutter.itemBackground":							"#ff00ff",
+// "editorGutter.itemGlyphForeground":						"#ff00ff",
+// "editorHint.border":										"#99999900",
+// "editorHint.foreground":									"#ff00ff",
+// "editorMinimap.inlineChatInserted":						"#00ff00",		// ???
+// "editorOverviewRuler.bracketMatchForeground":			"#ff00ff",
+// "editorOverviewRuler.commentDraftForeground":			"#ff00ff",
+// "editorOverviewRuler.inlineChatInserted":				"#ff00ff",
+// "editorOverviewRuler.inlineChatRemoved":					"#ff00ff",
+// "editorOverviewRuler.rangeHighlightForeground":			"#ff00ff",
+// "editorOverviewRuler.selectionHighlightForeground":		"#ff00ff",
+// "editorOverviewRuler.wordHighlightForeground":			"#ff00ff",
+// "editorOverviewRuler.wordHighlightStrongForeground":		"#ff00ff",
+// "editorOverviewRuler.wordHighlightTextForeground":		"#ff00ff",
+// "editorPane.background":									"#ff0000",		// (doesn't work)
+// "editorRuler.foreground":								"#7f7f7f",		// ???
+
+// Extensions & MCP
+// "extensionBadge.remoteBackground":		"#00ff00",
+// "extensionBadge.remoteForeground":		"#00ff00",
+// "extensionIcon.privateForeground":		"#00ff00",
+// "mcpIcon.starForeground":				"#00ff00",
+
+// Git, Diff & Merge
+// "diffEditor.move.border":								"#ff00ff",
+// "diffEditor.moveActive.border":							"#ff00ff",
+// "diffEditor.unchangedCodeBackground":					"#ff00ff",
+// "diffEditor.unchangedRegionBackground":					"#ff00ff",
+// "diffEditor.unchangedRegionForeground":					"#ff00ff",
+// "diffEditor.unchangedRegionShadow":						"#ff00ff",
+// "git.blame.editorDecorationForeground":					"#ff00ff",	// ???
+// "merge.commonContentBackground":							"#ff00ff",
+// "merge.commonHeaderBackground":							"#ff00ff",
+// "mergeEditor.change.background":							"#ff00ff",
+// "mergeEditor.change.wordBackground":						"#ff00ff",
+// "mergeEditor.changeBase.background":						"#ff00ff",
+// "mergeEditor.changeBase.wordBackground":					"#ff00ff",
+// "mergeEditor.conflict.handled.focused":					"#ff00ff",
+// "mergeEditor.conflict.handled.minimapOverViewRuler":		"#ff00ff",
+// "mergeEditor.conflict.handled.unfocused":				"#ff00ff",
+// "mergeEditor.conflict.unhandled.focused":				"#ff00ff",
+// "mergeEditor.conflict.unhandled.minimapOverViewRuler":	"#ff00ff",
+// "mergeEditor.conflict.unhandled.unfocused":				"#ff00ff",
+// "mergeEditor.conflictingLines.background":				"#ff00ff"
+// "scmGraph.historyItemBaseRefColor":						"#ff00ff",
+
+// Inline Edit
+// "inlineEdit.gutterIndicator.background":				"#ff00ff",
+// "inlineEdit.gutterIndicator.primaryBackground":		"#ff00ff",
+// "inlineEdit.gutterIndicator.primaryBorder":			"#ff00ff",
+// "inlineEdit.gutterIndicator.primaryForeground":		"#ff00ff",
+// "inlineEdit.gutterIndicator.secondaryBackground":	"#ff00ff",
+// "inlineEdit.gutterIndicator.secondaryBorder":		"#ff00ff",
+// "inlineEdit.gutterIndicator.secondaryForeground":	"#ff00ff",
+// "inlineEdit.gutterIndicator.successfulBackground":	"#ff00ff",
+// "inlineEdit.gutterIndicator.successfulBorder":		"#ff00ff",
+// "inlineEdit.gutterIndicator.successfulForeground":	"#ff00ff",
+// "inlineEdit.modifiedBackground":						"#ff00ff",
+// "inlineEdit.modifiedBorder":							"#ff00ff",
+// "inlineEdit.modifiedChangedLineBackground":			"#ff00ff",
+// "inlineEdit.modifiedChangedTextBackground":			"#ff00ff",
+// "inlineEdit.originalBackground":						"#ff00ff",
+// "inlineEdit.originalBorder":							"#ff00ff",
+// "inlineEdit.originalChangedLineBackground":			"#ff00ff",
+// "inlineEdit.originalChangedTextBackground":			"#ff00ff",
+// "inlineEdit.tabWillAcceptModifiedBorder":			"#ff00ff",
+// "inlineEdit.tabWillAcceptOriginalBorder":			"#ff0000",
+
+// List & List Filter
+// "list.deemphasizedForeground":			"#00ff00",	// ???
+// "list.dropBetweenBackground":			"#00ff00",	// ???
+// "list.filterMatchBackground":			"#00ff00",	// ???
+// "list.filterMatchBorder":				"#00ff00",	// ???
+// "list.focusHighlightForeground":			"#f0f0f0",	// ???
+// "list.highlightForeground":				"#ff0000",	// ???
+// "list.invalidItemForeground":			"default",	// ???
+// "listFilterWidget.background":			"#00ff00",	// ???
+// "listFilterWidget.noMatchesOutline":		"#00ff00",	// ???
+// "listFilterWidget.outline":				"#00ff00",	// ???
+// "listFilterWidget.shadow":				"#00ff00",	// ???
+
+// Minimap
+// "minimap.chatEditHighlight":					"#00ff00",	// ???
+// "minimap.infoHighlight":						"#ff00ff",	// ???
+// "minimap.selectionOccurrenceHighlight":		"#ff00ff",	// ???
+
+// Notebook
+// "notebook.cellInsertionIndicator":					"#ff00ff",
+// "notebook.cellStatusBarItemHoverBackground":			"#ff00ff",
+// "notebook.inactiveSelectedCellBorder":				"#ff00ff",
+// "notebook.outputContainerBorderColor":				"#ff00ff",
+// "notebook.selectedCellBackground":					"#ff00ff",
+// "notebook.selectedCellBorder":						"#ff00ff",
+// "notebook.symbolHighlightBackground":				"#ff00ff",
+// "notebookEditorOverviewRuler.runningCellForeground":	"#ff00ff",
+// "notebookStatusRunningIcon.foreground":				"#ff00ff",
+
+// Panel, Side Bar & Settings
+// "panelSectionHeader.background":				"#00ff00",	// ???
+// "panelSectionHeader.border":					"#00ff00",	// ???
+// "panelTitle.activeBorder":					"#00ff00",	// ???
+// "panelTitle.activeForeground":				"#00ff00",	// ???
+// "sideBarActivityBarTop.border":				"#FF00FF",	// ???
+// "settings.dropdownListBorder":				"#00ff00",	// (doesn't work)
+// "settings.headerBorder":						"#ff00ff",	// (doesn't work)
+// "sideBar.border":							"#00ff00",	// (doesn't work)
+// "sideBarSectionHeader.background":			"#ff00ff",	// (doesn't work)
+
+// Quick Input, Picker & Walkthrough
+// "pickerGroup.foreground":					"#ff0000",	// ???
+// "quickInputTitle.background":				"#ff0000",	// ???
+// "walkThrough.embeddedEditorBackground":		"#ff0000",	// ???
+
+// Status Bar, Title Bar, Menu & Command Center
+// "statusBarItem.errorBackground":				"#C7162B",
+// "statusBarItem.errorForeground":				"#ffffff",
+// "statusBarItem.errorHoverBackground":		"#ffffff",
+// "statusBarItem.errorHoverForeground":		"#C7162B",
+// "statusBarItem.offlineBackground":			"#ff0000",
+// "statusBarItem.offlineForeground":			"#7f7f7f",
+// "statusBarItem.offlineHoverBackground":		"#ffffff",
+// "statusBarItem.offlineHoverForeground":		"#000000",
+// "statusBarItem.remoteBackground":			"#00ffff",
+// "statusBarItem.remoteForeground":			"#00ffff",
+// "statusBarItem.remoteHoverBackground":		"#00ffff",
+// "statusBarItem.remoteHoverForeground":		"#00ffff",
+// "statusBarItem.warningBackground":			"#EFB328",
+// "statusBarItem.warningForeground":			"#000000",
+// "statusBarItem.warningHoverBackground":		"#ffffff",
+// "statusBarItem.warningHoverForeground":		"#000000",
+// "commandCenter.activeBackground":			"#ff0000",	// (doesn't work)
+// "commandCenter.activeBorder":				"#ff0000",	// (doesn't work)
+// "commandCenter.debuggingBackground":			"#ff0000",	// (doesn't work)
+// "commandCenter.inactiveBorder":				"#1f1f1f",	// (doesn't work)
+// "commandCenter.inactiveForeground":			"#ff0000",	// (doesn't work)
+// "statusBar.border":							"#ff0000",	// (doesn't work)
+// "statusBar.debuggingBorder":					"#00ff00",	// (doesn't work)
+// "statusBar.noFolderBorder":					"#ff0000",	// (doesn't work)
+// "titleBar.border":							"#00ff00",	// (doesn't work)
+// "commandCenter.background":					"#ff0000",	// (overwritten / doesn't work)
+// "menu.selectionBackground":					"#00ff00",	// (overwritten)
+// "menu.selectionBorder":						"#00ff00",	// (overwritten)
+// "menu.selectionForeground":					"#00ff00",	// (overwritten)
+
+// Tabs & Modern Editor Tabs
+// "modernEditorTab.activeActionBackground":	"#ff0000",	// ???
+// "modernEditorTab.activeHoverBackground":		"#ff0000",	// ???
+// "modernEditorTab.hoverBackground":			"#ff0000",	// ???
+// "modernEditorTab.inactiveBackground":		"#ff0000",	// ???
+// "modernEditorTab.selectedActionBackground":	"#ff0000",	// ???
+// "tab.activeBorderTop":						"#ff0000",	// ???
+// "tab.unfocusedActiveBorderTop":				"#ff0000",	// ???
+// "tab.activeForeground":						"#aea79f",	// FG (not active - auto darker) <--
+// "tab.selectedBackground":					"#e95420",	// (doesn't work)
+// "tab.selectedForeground":					"#ffffff",	// (doesn't work)
+// "tab.activeBackground":						"#ff0000",	// (doesn't work)
+// "tab.activeModifiedBorder":					"#ff0000",	// (doesn't work)
+// "tab.hoverBackground":						"#ff0000",	// (doesn't work)
+// "tab.hoverForeground":						"#ff0000",	// (doesn't work)
+// "tab.inactiveBackground":					"#ff0000",	// (doesn't work)
+// "tab.inactiveModifiedBorder":				"#ff0000",	// (doesn't work)
+// "tab.lastPinnedBorder":						"#ff0000",	// (doesn't work)
+// "tab.selectedBorderTop":						"#ff00ff",	// (doesn't work)
+// "tab.unfocusedActiveBackground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedActiveForeground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedActiveModifiedBorder":			"#ff0000",	// (doesn't work)
+// "tab.unfocusedHoverBackground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedHoverForeground":				"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveBackground":			"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveForeground":			"#ff0000",	// (doesn't work)
+// "tab.unfocusedInactiveModifiedBorder":		"#ff0000",	// (doesn't work)
+
+// Text & Code Block
+// "textCodeBlock.background":					"#00FF00",	// ???
+// "textPreformat.border":						"#ff00ff",	// ???
+// "textSeparator.foreground":					"#00ff00",	// ???
