@@ -1,13 +1,12 @@
 {
-	// selection?
-	
-	// debugIcon.startForeground
-
-	// zaznaczanie ikonek, typu np tylko obramowka (LIST)
 	
 	// ======================
 	// INFORMATION
 	// ======================
+	// _____[new]	#7fff00cf
+	// [modified]	#00ffffcf
+	// __[delete]	#ff007fcf
+	// ---
 	// _____[web]	#00cfff
 	// ---
 	// ___[error]	#ff0000cf
@@ -16,12 +15,10 @@
 	// ---
 	// __[accent]	#e95420
 	// _____[2nd]	#aea79f
-	// ___[hover]	#2f2f2f
-	// __[active]	#373737
-	//
-	// [disabled]	#4f4f4f
-	// __[border]	#2f2f2f
 	// ____[bg-2]	#1f1f1f
+	// __[border]	#2f2f2f
+	// _____[3rd]	#373737
+	// [disabled]	#4f4f4f
 	// ----------	#99999900
 
 	// ----------------------
@@ -29,10 +26,6 @@
 	// ======================
 	// GIT
 	// ======================
-	// _____[new]	#7fff00cf
-	// [modified]	#00ffffcf
-	// __[delete]	#ff007fcf
-	// ---
 	// ____[BLUE]	#007fff
 	// __[YELLOW]	#ffaf00
 	// __[ORANGE]	#ff6f00
@@ -176,7 +169,7 @@
 
 		"list.hoverBackground":					"#2f2f2f",		// List__________________________, BG, __[border], -"hover"
 		"list.hoverForeground":					"#ffffff",		// List__________________________, FG, __________, -"hover"
-		"list.focusAndSelectionOutline":		"#aea79f",		// List__________________________, FG, _____[2nd], -"focus; keyboard movement"
+		"list.focusAndSelectionOutline":		"#aea79f",		// aea79f List__________________________, FG, _____[2nd], -"focus; keyboard movement"
 		"list.dropBackground":					"#e95420bf",	// List__________________________, BG, __[accent], -"drop"
 
 		"list.activeSelectionBackground":		"#373737",		// List__________________________, BG, _____[3rd], -"active"
@@ -189,8 +182,8 @@
 		"list.inactiveFocusBackground":			"#99999900",	// List__________________________, FG, ----------, -"focus; inactive"
 		"list.focusForeground":					"#ffffff",		// List__________________________, FG, __________, -"focus"
 		"list.inactiveSelectionIconForeground":	"#ffffff",		// List__________________________, FG, __________, -"focus; arrow icons"
-		"list.focusOutline":					"#aea79f7f",	// List__________________________, BR, _____[2nd], -"focus"
-		"list.inactiveFocusOutline":			"#99999900",	// List__________________________, BR, ----------, -"focus; inactive"
+		"list.focusOutline":					"#aea79f7f",	// aea79f7f List__________________________, BR, _____[2nd], -"focus"
+		"list.inactiveFocusOutline":			"#99999900",	// 99999900 List__________________________, BR, ----------, -"focus; inactive"
 		
 		"list.errorForeground":					"#ff0000cf",	// List__________________________, FG, ___[error],
         "list.warningForeground":				"#ffff00cf",	// List__________________________, FG, _[warning],
@@ -816,6 +809,13 @@
         
 	},
 
+	"semanticTokenColors": {
+		"enabled": true,
+        "rules": {
+            "*.decorator": "#cf9363",
+            "module": "#ffffff",
+        }
+	},
 	"tokenColors": [
 		{
 		"name": "Comments",
@@ -831,9 +831,12 @@
 		"name": "Variables",
 		"scope": [
 				"variable",
-				"variable.other",				// normal variables
-				"variable.other.property",		// properties and class variables
-				"variable.other.enummember"		// enum variables
+				"variable.other",						// normal variables
+				"variable.other.property",				// properties and class variables
+				"variable.other.enummember",			// enum variables
+
+				// Python
+				"meta.function-call.arguments"			// function arguments
 			],
 			"settings": {
 				"foreground": "#ffffff"
@@ -844,26 +847,35 @@
 		"scope": [
 				"punctuation.section",
 				"punctuation.definition",
-				"punctuation.definition.directive",	// #include, #define
-				"keyword.control.directive",		// # in #include
+				"punctuation.definition.directive",		// #include, #define
+				"keyword.control.directive",			// # in #include
 
-				"storage.type",						// 'enum', 'class', 'struct', 'public', 'private'
+				"storage.type",							// 'enum', 'class', 'struct', 'public', 'private'
 				"support.type",
 
-				"entity.name.namespace",			// std::
-				"punctuation.terminator",			// ;
+				"entity.name.namespace",				// std::
+				"punctuation.terminator",				// ;
 
-				"punctuation.separator",			// :: : . ->
-				"keyword.operator.arithmetic",		// +-*/
-				"keyword.operator.assignment",		// = += -=
-				"keyword.operator.increment",		// ++
+				"punctuation.separator",				// :: : . ->
+				"keyword.operator.arithmetic",			// +-*/
+				"keyword.operator.assignment",			// = += -=
+				"keyword.operator.increment",			// ++
 				
-				"keyword.operator.comparison",		// == != < > <= >=
-				"keyword.operator.logical",			// && ||
-				"keyword.operator.ternary",			// ? :
+				"keyword.operator.comparison",			// == != < > <= >=
+				"keyword.operator.logical",				// && ||
+				"keyword.operator.ternary",				// ? :
+
+				"keyword.other.unit",					// 0x, f
 
 				"entity.name.type",
 				"entity.other.inherited-class",
+
+				// Python
+				"meta.function.parameters",				// function parameters
+				"meta.function.python",					// function output type
+				"storage.type.format.python",			// :.f
+				"entity.name.function.decorator.python",// @decorator
+				"storage.type.number.python",			// 0xFF
 			],
 			"settings": {
 				"foreground": "#cf9363"
@@ -872,7 +884,11 @@
 		{
 			"name": "CHERRY",
 			"scope": [
-				"entity.name.function",	// function name
+				"entity.name.function",					// function name
+
+				// Python
+				"meta.function-call",					// function name
+				"support.function.magic.python",		// function __init__
 			],
 			"settings": {
 				"foreground": "#b5327c"
@@ -881,12 +897,16 @@
 		{
 			"name": "LEAVES",
 			"scope": [
-				"constant.numeric",					// numbers
-				"constant.language",				// true nullptr
+				"constant.numeric",						// numbers
+				"constant.language",					// true nullptr
 				"constant.character",
 				"string",
-				"punctuation.definition.string",	// string " ", < >
-				"keyword.other.unit",				// 0x, f			
+				"punctuation.definition.string",		// string " ", < >
+				
+				// Python
+				"string.quoted.docstring.multi.python",	// """ COMMENT """
+				"storage.type.string.python",			// f string
+				"string.regexp"		
 			],
 			"settings": {
 				"foreground": "#4bbd9b"
@@ -895,20 +915,26 @@
 		{
 			"name": "RAIN",
 			"scope": [
-				"keyword.control",				// if for return
-				"keyword.operator.new",			// new
-				"keyword.operator.delete",		// delete
-				"keyword.other",				// using, default
-				"variable.language",			// this, self, super
-				"storage.modifier",				// virtual, const, static, *
-				"keyword.operator.bitwise",		// &
-				"constant.character.escape",	// \n \t but as character
+				"keyword.control",						// if for return
+				"keyword.operator.new",					// new
+				"keyword.operator.delete",				// delete
+				"keyword.other",						// using, default
+				"variable.language",					// this, self, super
+				"storage.modifier",						// virtual, const, static, *
+				"keyword.operator.bitwise",				// &
+				"constant.character.escape",			// \n \t but as character
 
 				"punctuation.section.parens.begin.bracket.round",
 				"punctuation.section.parens.end.bracket.round",
 				
 				"storage.type.modifier.access",
 				"punctuation.separator.colon.access",
+
+				// Python
+				"keyword.operator.unpacking.parameter.python",	// * **
+				"keyword.operator.unpacking.arguments.python",	// * **
+				"constant.other.ellipsis.python",				// '...'
+				"storage.type.function.async.python",			// async
 			],
 			"settings": {
 				"foreground": "#4a7bb5"
