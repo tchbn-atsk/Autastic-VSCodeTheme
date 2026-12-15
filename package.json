@@ -2,7 +2,7 @@
   "name": "autastic",
   "displayName": "[Au]tastic",
   "description": "Minimalistic, high-contrast, dark theme for VSCode",
-  "version": "0.1.9",
+  "version": "0.2.0",
   "icon": "icon.png",
   "license": "MIT",
 
@@ -30,9 +30,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "[Au]tastic",
+        "label": "[Au]tastic - Ubuntu Orange",
         "uiTheme": "vs-dark",
-        "path": "./themes/tchbn-atsk-color-theme.json"
+        "path": "./themes/autastic-ubuntu-orange.json"
+      },
+      {
+        "label": "[Au]tastic - Kainé Turquoise",
+        "uiTheme": "vs-dark",
+        "path": "./themes/autastic-kaine-turquoise.json"
       }
     ]
   }
