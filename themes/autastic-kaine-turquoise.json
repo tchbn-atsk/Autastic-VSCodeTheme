@@ -886,7 +886,8 @@
 
 				// Python
 				"meta.function-call",					// function name
-				"support.function.magic.python"			// function __init__
+				"support.function.magic.python",		// function __init__
+				"entity.name.function.preprocessor"
 			],
 			"settings": {
 				"foreground": "#b5327c"

@@ -810,7 +810,7 @@
         "notebookStatusSuccessIcon.foreground":			"#7fff00cf",	// Notebook______________________, FG, _____[new],
         "notebookScrollbarSlider.activeBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
         "notebookScrollbarSlider.background":			"default",		 // Notebook:ScrollBar____________, BG, __________,
-        "notebookScrollbarSlider.hoverBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
+        "notebookScrollbarSlider.hoverBackground":		"default"		 // Notebook:ScrollBar____________, BG, __________,
         
 	},
 
@@ -818,7 +818,7 @@
 		"enabled": true,
         "rules": {
             "*.decorator": "#cf9363",
-            "module": "#ffffff",
+            "module": "#ffffff"
         }
 	},
 	"tokenColors": [
@@ -826,7 +826,7 @@
 		"name": "Comments",
 		"scope": [
 				"comment",
-				"punctuation.definition.comment",
+				"punctuation.definition.comment"
 			],
 			"settings": {
 				"foreground": "#2f2f2f"
@@ -880,7 +880,7 @@
 				"meta.function.python",					// function output type
 				"storage.type.format.python",			// :.f
 				"entity.name.function.decorator.python",// @decorator
-				"storage.type.number.python",			// 0xFF
+				"storage.type.number.python"			// 0xFF
 			],
 			"settings": {
 				"foreground": "#cf9363"
@@ -894,6 +894,7 @@
 				// Python
 				"meta.function-call",					// function name
 				"support.function.magic.python",		// function __init__
+				"entity.name.function.preprocessor"
 			],
 			"settings": {
 				"foreground": "#b5327c"
@@ -939,7 +940,7 @@
 				"keyword.operator.unpacking.parameter.python",	// * **
 				"keyword.operator.unpacking.arguments.python",	// * **
 				"constant.other.ellipsis.python",				// '...'
-				"storage.type.function.async.python",			// async
+				"storage.type.function.async.python"			// async
 			],
 			"settings": {
 				"foreground": "#4a7bb5"
