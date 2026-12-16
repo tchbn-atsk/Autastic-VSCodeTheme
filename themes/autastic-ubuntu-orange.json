@@ -13,7 +13,7 @@
 	// _[warning]	#ffff00cf
 	// ____[info]	#007fffcf
 	// ---
-	// __[accent]	#e95420
+	// __[accent]	#4390c0
 	// _____[2nd]	#aea79f
 	// ____[bg-2]	#1f1f1f
 	// __[border]	#2f2f2f
@@ -50,7 +50,7 @@
 	// 'Root'		#cf9363
 	// ----------------------
 
-	"name": "[Au]tastic - Ubuntu Orange",
+	"name": "[Au]tastic - Kainé Turquoise",
 	"type": "dark",
 	"colors": {
 
@@ -117,7 +117,7 @@
 		"textPreformat.background":					"#1f1f1f",	// Text:Preformat________________, BG, ____[bg-2],
 
         "extensionIcon.starForeground":				"#e9aa4c",	// ExtensionIcon:Star____________, __, __________,
-        "extensionIcon.verifiedForeground":			"#19B6EE",	// ExtensionIcon:Verified________, __, __________,
+        "extensionIcon.verifiedForeground":			"#00cfff",	// ExtensionIcon:Verified________, __, _____[web],
         "extensionIcon.sponsorForeground":			"#FF5370",	// ExtensionIcon:Heart___________, __, __________,
 		"extensionIcon.preReleaseForeground":		"#e9aa4c", // ExtensionIcon:PreRelease______, __, __________,
 
@@ -178,7 +178,7 @@
 		"list.inactiveSelectionBackground":		"#373737",		// List__________________________, BG, _____[3rd], -"inactive"
 		"list.activeSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"active"
 		"list.inactiveSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"inactive"
-		"list.activeSelectionIconForeground":	"#ffffff", 	// List__________________________, FG, __________, -"active: arrow icons"
+		"list.activeSelectionIconForeground":	"#ffffff", 		// List__________________________, FG, __________, -"active: arrow icons"
 		
 		"list.focusBackground":					"#2f2f2f",		// List__________________________, BG, __[border], -"focus"
 		"list.inactiveFocusBackground":			"#99999900",	// List__________________________, FG, ----------, -"focus; inactive"
@@ -187,6 +187,9 @@
 		"list.focusOutline":					"#aea79f7f",	// aea79f7f List__________________________, BR, _____[2nd], -"focus"
 		"list.inactiveFocusOutline":			"#99999900",	// 99999900 List__________________________, BR, ----------, -"focus; inactive"
 		
+		"list.highlightForeground":				"#ffffff",
+		"list.focusHighlightForeground":		"#ffffff",
+
 		"list.errorForeground":					"#ff0000cf",	// List__________________________, FG, ___[error],
         "list.warningForeground":				"#ffff00cf",	// List__________________________, FG, _[warning],
 
@@ -337,7 +340,7 @@
         "quickInput.background":				"#1f1f1f",	// QuickInput____________________, BG, ____[bg-2],
         "pickerGroup.border":					"#2f2f2f",	// PickerGroup___________________, BG, __[border], -"menu separator"
         "quickInputList.focusBackground":		"#e95420",	// QuickInput____________________, BG, __[accent], -"focus"
-        "quickInputList.focusForeground":		"#ffffff",	// QuickInput____________________, FG, __________, -"focus"
+        "quickInputList.focusForeground":		"default",	 // QuickInput____________________, FG, __________, -"focus"
         "quickInputList.focusIconForeground":	"#ffffff",	// QuickInput____________________, FG, __________, -"focus; icon"
         "quickInput.foreground": 				"default",	 // QuickInput____________________, FG, __________,
 
@@ -1485,8 +1488,6 @@
 // "list.dropBetweenBackground":			"#00ff00",	// ???
 // "list.filterMatchBackground":			"#00ff00",	// ???
 // "list.filterMatchBorder":				"#00ff00",	// ???
-// "list.focusHighlightForeground":			"#f0f0f0",	// ???
-// "list.highlightForeground":				"#ff0000",	// ???
 // "list.invalidItemForeground":			"default",	// ???
 // "listFilterWidget.background":			"#00ff00",	// ???
 // "listFilterWidget.noMatchesOutline":		"#00ff00",	// ???

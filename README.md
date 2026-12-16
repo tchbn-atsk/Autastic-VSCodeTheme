@@ -1,21 +1,18 @@
 # [Au]tastic
 
-*Minimalistic, high-contrast dark theme for VSCode.*
+*Minimalistic, high-contrast, dark theme for VSCode.*
 
 The core idea behind `[Au]tastic` is to reduce visual noise and avoid sensory overload. In recent time I struggled with focus, so I decided to build my own minimal, high-contrast theme that keeps attention where it belongs.
 
-Right now there are **Ubuntu Orange** and **Kainé Turquoise** editions.
-
-> The theme is actively maintained and refined.
-
-![Preview](screenshot_cpp.png)
+Available variants at the moment: **Ubuntu Orange** and **Kainé Turquoise**.
 
 
 ## Supported Languages
+#### C/C++
+![Preview](./preview_cpp.png)
 
-- **Supported:** 
-    - C/C++,
-    - Python (*new*).
+#### Python (*new*)
+![Preview](./preview_py.png)
 
 
 ## Skipped colors

@@ -117,7 +117,7 @@
 		"textPreformat.background":					"#1f1f1f",	// Text:Preformat________________, BG, ____[bg-2],
 
         "extensionIcon.starForeground":				"#e9aa4c",	// ExtensionIcon:Star____________, __, __________,
-        "extensionIcon.verifiedForeground":			"#19B6EE",	// ExtensionIcon:Verified________, __, __________,
+        "extensionIcon.verifiedForeground":			"#00cfff",	// ExtensionIcon:Verified________, __, _____[web],
         "extensionIcon.sponsorForeground":			"#FF5370",	// ExtensionIcon:Heart___________, __, __________,
 		"extensionIcon.preReleaseForeground":		"#e9aa4c", // ExtensionIcon:PreRelease______, __, __________,
 
@@ -178,7 +178,7 @@
 		"list.inactiveSelectionBackground":		"#373737",		// List__________________________, BG, _____[3rd], -"inactive"
 		"list.activeSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"active"
 		"list.inactiveSelectionForeground":		"#ffffff",		// List__________________________, FG, __________, -"inactive"
-		"list.activeSelectionIconForeground":	"#ffffff", 	// List__________________________, FG, __________, -"active: arrow icons"
+		"list.activeSelectionIconForeground":	"#ffffff", 		// List__________________________, FG, __________, -"active: arrow icons"
 		
 		"list.focusBackground":					"#2f2f2f",		// List__________________________, BG, __[border], -"focus"
 		"list.inactiveFocusBackground":			"#99999900",	// List__________________________, FG, ----------, -"focus; inactive"
@@ -187,6 +187,9 @@
 		"list.focusOutline":					"#aea79f7f",	// aea79f7f List__________________________, BR, _____[2nd], -"focus"
 		"list.inactiveFocusOutline":			"#99999900",	// 99999900 List__________________________, BR, ----------, -"focus; inactive"
 		
+		"list.highlightForeground":				"#ffffff",
+		"list.focusHighlightForeground":		"#ffffff",
+
 		"list.errorForeground":					"#ff0000cf",	// List__________________________, FG, ___[error],
         "list.warningForeground":				"#ffff00cf",	// List__________________________, FG, _[warning],
 
@@ -337,7 +340,7 @@
         "quickInput.background":				"#1f1f1f",	// QuickInput____________________, BG, ____[bg-2],
         "pickerGroup.border":					"#2f2f2f",	// PickerGroup___________________, BG, __[border], -"menu separator"
         "quickInputList.focusBackground":		"#4390c0",	// QuickInput____________________, BG, __[accent], -"focus"
-        "quickInputList.focusForeground":		"#ffffff",	// QuickInput____________________, FG, __________, -"focus"
+        "quickInputList.focusForeground":		"default",	 // QuickInput____________________, FG, __________, -"focus"
         "quickInputList.focusIconForeground":	"#ffffff",	// QuickInput____________________, FG, __________, -"focus; icon"
         "quickInput.foreground": 				"default",	 // QuickInput____________________, FG, __________,
 
@@ -807,23 +810,16 @@
         "notebookStatusSuccessIcon.foreground":			"#7fff00cf",	// Notebook______________________, FG, _____[new],
         "notebookScrollbarSlider.activeBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
         "notebookScrollbarSlider.background":			"default",		 // Notebook:ScrollBar____________, BG, __________,
-        "notebookScrollbarSlider.hoverBackground":		"default",		 // Notebook:ScrollBar____________, BG, __________,
+        "notebookScrollbarSlider.hoverBackground":		"default"		 // Notebook:ScrollBar____________, BG, __________,
         
 	},
 
-	"semanticTokenColors": {
-		"enabled": true,
-        "rules": {
-            "*.decorator": "#cf9363",
-            "module": "#ffffff",
-        }
-	},
 	"tokenColors": [
 		{
 		"name": "Comments",
 		"scope": [
 				"comment",
-				"punctuation.definition.comment",
+				"punctuation.definition.comment"
 			],
 			"settings": {
 				"foreground": "#2f2f2f"
@@ -877,7 +873,7 @@
 				"meta.function.python",					// function output type
 				"storage.type.format.python",			// :.f
 				"entity.name.function.decorator.python",// @decorator
-				"storage.type.number.python",			// 0xFF
+				"storage.type.number.python"			// 0xFF
 			],
 			"settings": {
 				"foreground": "#cf9363"
@@ -890,7 +886,7 @@
 
 				// Python
 				"meta.function-call",					// function name
-				"support.function.magic.python",		// function __init__
+				"support.function.magic.python"			// function __init__
 			],
 			"settings": {
 				"foreground": "#b5327c"
@@ -936,7 +932,7 @@
 				"keyword.operator.unpacking.parameter.python",	// * **
 				"keyword.operator.unpacking.arguments.python",	// * **
 				"constant.other.ellipsis.python",				// '...'
-				"storage.type.function.async.python",			// async
+				"storage.type.function.async.python"			// async
 			],
 			"settings": {
 				"foreground": "#4a7bb5"
@@ -1314,8 +1310,13 @@
 				"fontStyle": "underline"
 			}
 		}
-	]
+	],
+	"semanticTokenColors": {
+		"*.decorator": "#cf9363",
+		"module": "#ffffff"
+	}
 }
+
 
 // ==========================================================================================
 // UNUSED -----------------------------------------------------------------------------------
@@ -1485,8 +1486,6 @@
 // "list.dropBetweenBackground":			"#00ff00",	// ???
 // "list.filterMatchBackground":			"#00ff00",	// ???
 // "list.filterMatchBorder":				"#00ff00",	// ???
-// "list.focusHighlightForeground":			"#f0f0f0",	// ???
-// "list.highlightForeground":				"#ff0000",	// ???
 // "list.invalidItemForeground":			"default",	// ???
 // "listFilterWidget.background":			"#00ff00",	// ???
 // "listFilterWidget.noMatchesOutline":		"#00ff00",	// ???
