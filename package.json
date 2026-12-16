@@ -1,4 +1,23 @@
 {
+  // https://dev.azure.com/tchbn-atsk/
+  // https://marketplace.visualstudio.com/manage
+
+  // sudo npm install -g vsce
+  // vsce login USER
+  // TOKEN
+
+  // vsce package
+  // vsce publish
+
+  // git init
+  // git add.
+  // git status
+  // git commit -m "message"
+  // git branch -m main
+  // git remote add origin "[github-link]'
+  // git pull origin main --allow-unrelated-historeis --no-rebase
+  // git push -u origin main
+
   "name": "autastic",
   "displayName": "[Au]tastic",
   "description": "Minimalistic, high-contrast, dark theme for VSCode",
